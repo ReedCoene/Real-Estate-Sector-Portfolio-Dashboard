@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T00:35:00.146854+00:00",
+  "last_updated": "2026-12-26T00:25:34.445259+00:00",
   "market_date": "December 25, 2026",
   "sectors": {
     "healthcare": {
@@ -12,7 +12,7 @@
           "prev_close": 39.63,
           "pct_change": 0.58,
           "market_cap": 10270245888,
-          "dividend_yield": 4.05,
+          "dividend_yield": 3.91,
           "fifty_two_week_high": 43.62,
           "fifty_two_week_low": 34.74,
           "next_earnings": "2027-02-18"
@@ -24,7 +24,7 @@
           "prev_close": 262.81,
           "pct_change": 1.52,
           "market_cap": 195734437888,
-          "dividend_yield": 1.34,
+          "dividend_yield": 1.27,
           "fifty_two_week_high": 266.83,
           "fifty_two_week_low": 181.47,
           "next_earnings": "2027-02-09"
@@ -36,7 +36,7 @@
           "prev_close": 91.75,
           "pct_change": 1.5,
           "market_cap": 49249005568,
-          "dividend_yield": 2.32,
+          "dividend_yield": 2.23,
           "fifty_two_week_high": 101.6,
           "fifty_two_week_low": 73.82,
           "next_earnings": "2027-02-03"
@@ -48,7 +48,7 @@
           "prev_close": 20.67,
           "pct_change": 1.55,
           "market_cap": 15239133184,
-          "dividend_yield": 6.12,
+          "dividend_yield": 5.81,
           "fifty_two_week_high": 22.95,
           "fifty_two_week_low": 15.7,
           "next_earnings": "2027-02-01"
@@ -60,7 +60,7 @@
           "prev_close": 65.04,
           "pct_change": 1.95,
           "market_cap": 15388456960,
-          "dividend_yield": 1.58,
+          "dividend_yield": 1.51,
           "fifty_two_week_high": 66.32,
           "fifty_two_week_low": 44.81,
           "next_earnings": "2027-02-25"
@@ -72,7 +72,7 @@
           "prev_close": 39.4,
           "pct_change": 1.93,
           "market_cap": 6994291200,
-          "dividend_yield": 7.31,
+          "dividend_yield": 7.17,
           "fifty_two_week_high": 59.76,
           "fifty_two_week_low": 37.4,
           "next_earnings": "2027-01-25"
@@ -84,7 +84,7 @@
           "prev_close": 20.8,
           "pct_change": 0.96,
           "market_cap": 7288690688,
-          "dividend_yield": 4.75,
+          "dividend_yield": 4.57,
           "fifty_two_week_high": 22.04,
           "fifty_two_week_low": 16.31,
           "next_earnings": "2027-02-11"
@@ -96,7 +96,7 @@
           "prev_close": 22.4,
           "pct_change": 1.12,
           "market_cap": 5933426688,
-          "dividend_yield": 5.47,
+          "dividend_yield": 5.3,
           "fifty_two_week_high": 22.77,
           "fifty_two_week_low": 17.54,
           "next_earnings": "2027-02-11"
@@ -108,7 +108,7 @@
           "prev_close": 64.89,
           "pct_change": 1.05,
           "market_cap": 3220171008,
-          "dividend_yield": 6.04,
+          "dividend_yield": 5.73,
           "fifty_two_week_high": 91.38,
           "fifty_two_week_low": 59.05,
           "next_earnings": "2027-02-25"
@@ -120,7 +120,7 @@
           "prev_close": 48.9,
           "pct_change": 0.76,
           "market_cap": 15679272960,
-          "dividend_yield": 5.67,
+          "dividend_yield": 5.52,
           "fifty_two_week_high": 52.39,
           "fifty_two_week_low": 42.18,
           "next_earnings": "2027-02-04"
@@ -132,7 +132,7 @@
           "prev_close": 44.42,
           "pct_change": 1.58,
           "market_cap": 2535367936,
-          "dividend_yield": 5.31,
+          "dividend_yield": 5.05,
           "fifty_two_week_high": 46.92,
           "fifty_two_week_low": 33.86,
           "next_earnings": "2027-02-23"
@@ -156,7 +156,7 @@
           "prev_close": 15.84,
           "pct_change": 0.25,
           "market_cap": 456381408,
-          "dividend_yield": 10.33,
+          "dividend_yield": 10.19,
           "fifty_two_week_high": 19.165,
           "fifty_two_week_low": 12.58,
           "next_earnings": "2027-02-16"
@@ -168,7 +168,7 @@
           "prev_close": 38.57,
           "pct_change": -0.03,
           "market_cap": 535972032,
-          "dividend_yield": 8.34,
+          "dividend_yield": 7.83,
           "fifty_two_week_high": 46.3,
           "fifty_two_week_low": 35.6,
           "next_earnings": "2027-02-24"
@@ -180,7 +180,7 @@
           "prev_close": 12.2,
           "pct_change": -2.95,
           "market_cap": 672823232,
-          "dividend_yield": 5.83,
+          "dividend_yield": 5.74,
           "fifty_two_week_high": 14.75,
           "fifty_two_week_low": 11.278,
           "next_earnings": "2027-02-18"
@@ -236,6 +236,17 @@
           "company": "Welltower",
           "source": "WELL",
           "category": "reit",
+          "title": "5 Stocks That Historically Rally After Christmas",
+          "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 16:32:57 +0000",
+          "summary": "We analyzed 15 years of data across 434 S&amp;P 500 stocks to identify five that often rally after Christmas and assess their chances heading into 2027.",
+          "is_signal": false
+        },
+        {
+          "ticker": "WELL",
+          "company": "Welltower",
+          "source": "WELL",
+          "category": "reit",
           "title": "Missed Welltower (WELL)'s Run? Here's What Early Buyers Saw",
           "link": "https://finance.yahoo.com/real-estate/articles/missed-welltower-well-run-heres-201651611.html?.tsrc=rss",
           "published": "Thu, 24 Dec 2026 20:16:51 +0000",
@@ -262,17 +273,6 @@
           "link": "https://247wallst.com/investing/2026/12/23/forget-nvidia-welltower-the-stock-that-rents-to-grandma-just-closed-at-another-record/?.tsrc=rss",
           "published": "Wed, 23 Dec 2026 20:02:37 +0000",
           "summary": "While chip stocks stumbled, a landlord to retirees quietly notched back-to-back record closes on the back of 20% income growth. But with Treasuries now paying far more than its dividend, one February report could decide whether the premium holds.",
-          "is_signal": true
-        },
-        {
-          "ticker": "WELL",
-          "company": "Welltower",
-          "source": "WELL",
-          "category": "reit",
-          "title": "Mizuho names top healthcare REIT picks for 2027",
-          "link": "https://finance.yahoo.com/healthcare/articles/mizuho-names-top-healthcare-reit-184648704.html?.tsrc=rss",
-          "published": "Wed, 23 Dec 2026 18:46:48 +0000",
-          "summary": "Investing.com -- Mizuho analyst Vikram Malhotra outlined his 2027 outlook for healthcare REITs in a note to clients dated December 21, 2026, naming Welltower Inc (NYSE:WELL) and CareTrust REIT, Inc (NYSE:CTRE) as top picks for the year ahead. The note projects an average total return of 17% for the \u2026",
           "is_signal": true
         },
         {
@@ -324,6 +324,17 @@
           "company": "Healthpeak Properties",
           "source": "DOC",
           "category": "reit",
+          "title": "A $300,000 Portfolio in Clearway Energy, Healthpeak and National Health Investors Pays $17,317 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/a-300000-portfolio-in-clearway-energy-healthpeak-and-national-health-investors-pays-17798-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261225-wgh6hjp3&.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 22:24:44 +0000",
+          "summary": "Key TakeawaysA $300,000 portfolio split evenly across Clearway Energy, Healthpeak Properties and National Health Investors pays about $17,300 a year in dividends at today\u2019s prices, a 5. 8% yield.",
+          "is_signal": true
+        },
+        {
+          "ticker": "DOC",
+          "company": "Healthpeak Properties",
+          "source": "DOC",
+          "category": "reit",
           "title": "A $1,200,000 Portfolio in National Health Investors, Enterprise Products and Healthpeak Pays $69,657 a Year in Dividends. Here\u2019s What Happens if One Cuts",
           "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-national-health-investors-enterprise-products-and-healthpeak-pays-71799-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-52g248r2&.tsrc=rss",
           "published": "Thu, 24 Dec 2026 23:50:47 +0000",
@@ -351,17 +362,6 @@
           "published": "Tue, 22 Dec 2026 11:01:45 +0000",
           "summary": "Though Healthpeak Properties has outpaced the broader Nasdaq Composite over the past year, Wall Street analysts remain cautiously optimistic about the stock\u2019s prospects.",
           "is_signal": false
-        },
-        {
-          "ticker": "DOC",
-          "company": "Healthpeak Properties",
-          "source": "DOC",
-          "category": "reit",
-          "title": "A $300,000 Portfolio in International Paper, Clearway Energy and Healthpeak Pays $18,308 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-          "link": "https://www.tikr.com/blog/a-300000-portfolio-in-international-paper-clearway-energy-and-healthpeak-pays-18266-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261219-hqq7jj6w&.tsrc=rss",
-          "published": "Sun, 20 Dec 2026 00:20:49 +0000",
-          "summary": "Key TakeawaysA hypothetical $300,000 portfolio split evenly across International Paper, Clearway Energy and Healthpeak Properties pays about $1,530 a month in dividends at today\u2019s prices, a 6. 1% yield.",
-          "is_signal": true
         },
         {
           "ticker": "AHR",
@@ -544,6 +544,17 @@
           "company": "National Health Investors",
           "source": "NHI",
           "category": "reit",
+          "title": "A $300,000 Portfolio in Clearway Energy, Healthpeak and National Health Investors Pays $17,317 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/a-300000-portfolio-in-clearway-energy-healthpeak-and-national-health-investors-pays-17798-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261225-wgh6hjp3&.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 22:24:44 +0000",
+          "summary": "Key TakeawaysA $300,000 portfolio split evenly across Clearway Energy, Healthpeak Properties and National Health Investors pays about $17,300 a year in dividends at today\u2019s prices, a 5. 8% yield.",
+          "is_signal": true
+        },
+        {
+          "ticker": "NHI",
+          "company": "National Health Investors",
+          "source": "NHI",
+          "category": "reit",
           "title": "A $1,200,000 Portfolio in National Health Investors, Enterprise Products and Healthpeak Pays $69,657 a Year in Dividends. Here\u2019s What Happens if One Cuts",
           "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-national-health-investors-enterprise-products-and-healthpeak-pays-71799-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-52g248r2&.tsrc=rss",
           "published": "Thu, 24 Dec 2026 23:50:47 +0000",
@@ -571,17 +582,6 @@
           "published": "Tue, 22 Dec 2026 15:40:03 +0000",
           "summary": "PEB vs. NHI: Which Stock Is the Better Value Option?",
           "is_signal": false
-        },
-        {
-          "ticker": "NHI",
-          "company": "National Health Investors",
-          "source": "NHI",
-          "category": "reit",
-          "title": "A 67-Year-Old With $350,000 in Altria, National Health Investors and Edison International Collects $1,712 a Month in Dividends. How Safe Is Each Check?",
-          "link": "https://www.tikr.com/blog/a-67-year-old-with-350000-in-altria-national-health-investors-and-edison-international-collects-1720-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261221-4vmqfh3c&.tsrc=rss",
-          "published": "Mon, 21 Dec 2026 21:08:02 +0000",
-          "summary": "Key TakeawaysA hypothetical $350,000 portfolio split evenly across Altria, National Health Investors and Edison International pays about $20,500 a year in dividends, or about $1,710 a month. Edison International\u2019s dividend has the most room on its own measure, at 51% of normalized EPS in fiscal 2025\u2026",
-          "is_signal": true
         },
         {
           "ticker": "OHI",
@@ -1114,6 +1114,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Openstreetmap.org",
+          "category": "broad",
+          "title": "Carta abierta para Bremen.",
+          "link": "https://www.openstreetmap.org/user/Luna%20Delgado%203333/diary/409888",
+          "published": "2026-12-24T23:20:26Z",
+          "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
@@ -1208,17 +1219,6 @@
           "link": "https://biztoc.com/x/72011c87340d6e8a",
           "published": "2026-12-15T16:25:24Z",
           "summary": "3 Healthcare REITs That Turn Nursing Home Rent Into Retirement Income\nIncome investors nearing retirement want a yield that holds up when the economy turns, and three landlords in the nursing home industry are making a case for theirs. Sabra Health Care REIT \u2026",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Diario EL PAIS Uruguay",
-          "category": "broad",
-          "title": "Global Dairy Trade cerr\u00f3 con una baja del 3% en su segunda venta de diciembre",
-          "link": "https://rurales.elpais.com.uy/lecheria/global-dairy-trade-cerro-con-una-baja-del-3-en-su-segunda-venta-de-diciembre",
-          "published": "2026-12-15T15:52:25Z",
-          "summary": "La \u00faltima licitaci\u00f3n tradicional del a\u00f1o registr\u00f3 bajas en las leches en polvo, la manteca y el Cheddar, con un valor promedio general se ubic\u00f3 en US$ 3.902 por tonelada. El queso Mozzarella subi\u00f3 levemente.",
           "is_signal": false
         },
         {
@@ -1786,7 +1786,7 @@
           "prev_close": 23.66,
           "pct_change": -1.1,
           "market_cap": 3885521152,
-          "dividend_yield": 14.25,
+          "dividend_yield": 13.68,
           "fifty_two_week_high": 32.595,
           "fifty_two_week_low": 21.07,
           "next_earnings": "2027-02-25"
@@ -1798,7 +1798,7 @@
           "prev_close": 278.26,
           "pct_change": 1.38,
           "market_cap": 19465453568,
-          "dividend_yield": 3.83,
+          "dividend_yield": 3.67,
           "fifty_two_week_high": 303.35,
           "fifty_two_week_low": 238.46,
           "next_earnings": "2027-02-03"
@@ -1810,7 +1810,7 @@
           "prev_close": 121.38,
           "pct_change": 1.78,
           "market_cap": 14691773440,
-          "dividend_yield": 5.21,
+          "dividend_yield": 4.97,
           "fifty_two_week_high": 144.41,
           "fifty_two_week_low": 111.71,
           "next_earnings": "2027-02-03"
@@ -1822,7 +1822,7 @@
           "prev_close": 37.97,
           "pct_change": 1.95,
           "market_cap": 14051295232,
-          "dividend_yield": 4.68,
+          "dividend_yield": 4.5,
           "fifty_two_week_high": 42.0,
           "fifty_two_week_low": 33.1,
           "next_earnings": "2027-02-10"
@@ -1834,7 +1834,7 @@
           "prev_close": 100.18,
           "pct_change": 1.58,
           "market_cap": 10183091200,
-          "dividend_yield": 4.35,
+          "dividend_yield": 4.17,
           "fifty_two_week_high": 119.81,
           "fifty_two_week_low": 94.9,
           "next_earnings": "2027-02-04"
@@ -1846,7 +1846,7 @@
           "prev_close": 15.78,
           "pct_change": 1.65,
           "market_cap": 3878654720,
-          "dividend_yield": 4.72,
+          "dividend_yield": 4.49,
           "fifty_two_week_high": 17.79,
           "fifty_two_week_low": 14.33,
           "next_earnings": "2027-02-10"
@@ -1858,7 +1858,7 @@
           "prev_close": 60.01,
           "pct_change": 1.68,
           "market_cap": 2105252480,
-          "dividend_yield": 5.3,
+          "dividend_yield": 5.05,
           "fifty_two_week_high": 69.61,
           "fifty_two_week_low": 52.0,
           "next_earnings": "2027-02-16"
@@ -1882,7 +1882,7 @@
           "prev_close": 16.26,
           "pct_change": 3.51,
           "market_cap": 868491968,
-          "dividend_yield": 13.87,
+          "dividend_yield": 12.6,
           "fifty_two_week_high": 31.935,
           "fifty_two_week_low": 13.83,
           "next_earnings": "2027-02-23"
@@ -1894,7 +1894,7 @@
           "prev_close": 33.74,
           "pct_change": 1.54,
           "market_cap": 13965504512,
-          "dividend_yield": 4.0,
+          "dividend_yield": 3.85,
           "fifty_two_week_high": 35.07,
           "fifty_two_week_low": 27.22,
           "next_earnings": "2027-02-18"
@@ -1906,7 +1906,7 @@
           "prev_close": 27.75,
           "pct_change": 1.95,
           "market_cap": 16361552896,
-          "dividend_yield": 4.57,
+          "dividend_yield": 4.38,
           "fifty_two_week_high": 30.893,
           "fifty_two_week_low": 24.25,
           "next_earnings": "2027-02-17"
@@ -1918,7 +1918,7 @@
           "prev_close": 123.32,
           "pct_change": 1.34,
           "market_cap": 15508500480,
-          "dividend_yield": 3.79,
+          "dividend_yield": 3.58,
           "fifty_two_week_high": 137.85,
           "fifty_two_week_low": 109.77,
           "next_earnings": "2027-02-23"
@@ -1927,10 +1927,10 @@
           "name": "Equity LifeStyle Properties",
           "ticker": "ELS",
           "price": 63.78,
-          "prev_close": 63.47,
-          "pct_change": 0.49,
+          "prev_close": 62.93,
+          "pct_change": 1.36,
           "market_cap": 12834571264,
-          "dividend_yield": 3.54,
+          "dividend_yield": 3.4,
           "fifty_two_week_high": 69.0,
           "fifty_two_week_low": 57.46,
           "next_earnings": "2027-01-27"
@@ -1942,7 +1942,7 @@
           "prev_close": 14.51,
           "pct_change": 1.1,
           "market_cap": 1257657472,
-          "dividend_yield": 6.36,
+          "dividend_yield": 6.14,
           "fifty_two_week_high": 16.77,
           "fifty_two_week_low": 13.81,
           "next_earnings": "2027-02-24"
@@ -1954,7 +1954,7 @@
           "prev_close": 63.32,
           "pct_change": -0.25,
           "market_cap": 15025778688,
-          "dividend_yield": 3.03,
+          "dividend_yield": 3.17,
           "fifty_two_week_high": 124.16,
           "fifty_two_week_low": 61.26,
           "next_earnings": "2027-03-11"
@@ -2198,6 +2198,17 @@
           "company": "UDR Inc",
           "source": "UDR",
           "category": "reit",
+          "title": "An $850,000 Portfolio in AT&T, ONEOK and UDR Pays $38,379 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/an-850000-portfolio-in-att-oneok-and-udr-pays-39895-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261225-7gp9prj5&.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 20:02:40 +0000",
+          "summary": "Key TakeawaysA hypothetical $850,000 portfolio split evenly across AT&amp;T, ONEOK and UDR pays $38,379 a year in dividends at today\u2019s prices, a 4. 5% yield.",
+          "is_signal": true
+        },
+        {
+          "ticker": "UDR",
+          "company": "UDR Inc",
+          "source": "UDR",
+          "category": "reit",
           "title": "A 67-Year-Old With $750,000 in ONEOK, UDR and Lincoln National Collects $2,898 a Month in Dividends. How Safe Is Each Check?",
           "link": "https://www.tikr.com/blog/a-67-year-old-with-750000-in-oneok-udr-and-lincoln-national-collects-2920-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261223-m99mv55x&.tsrc=rss",
           "published": "Wed, 23 Dec 2026 14:07:15 +0000",
@@ -2224,17 +2235,6 @@
           "link": "https://www.fool.com/earnings/takeaways/2026/12/21/udr-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
           "published": "Mon, 21 Dec 2026 18:25:02 +0000",
           "summary": "UDR shifted about 25% of its fourth-quarter lease expirations into higher-demand months, reducing its exposure during weaker-demand periods.",
-          "is_signal": true
-        },
-        {
-          "ticker": "UDR",
-          "company": "UDR Inc",
-          "source": "UDR",
-          "category": "reit",
-          "title": "An $850,000 Portfolio in Nike, UGI and UDR Pays $40,091 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-          "link": "https://www.tikr.com/blog/an-850000-portfolio-in-nike-ugi-and-udr-pays-40091-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261218-94fgj7cq&.tsrc=rss",
-          "published": "Wed, 16 Dec 2026 21:13:26 +0000",
-          "summary": "Key TakeawaysAn $850,000 portfolio split evenly across Nike, UGI and UDR pays about $40,100 a year in dividends at today\u2019s prices, or about $3,340 a month. Nike\u2019s dividend is the least covered of the three: it took 115% of free cash flow over the twelve months to Aug.",
           "is_signal": true
         },
         {
@@ -2726,6 +2726,17 @@
           "company": "Lennar",
           "source": "LEN",
           "category": "reit",
+          "title": "Michael Burry Found a Homebuilder at 0.6 Times Book. It\u2019s Not Lennar",
+          "link": "https://247wallst.com/investing/2026/12/25/michael-burry-found-a-homebuilder-at-0-6-times-book-its-not-lennar/?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 13:03:39 +0000",
+          "summary": "The investor who bet against subprime has quietly bought into a housebuilder, and he says it will emerge from the downturn stronger. Its buybacks, hidden risks, and one U.S. rival's shrinking profits reveal why this bet might beat Lennar.",
+          "is_signal": true
+        },
+        {
+          "ticker": "LEN",
+          "company": "Lennar",
+          "source": "LEN",
+          "category": "reit",
           "title": "Should Weaker Outlook Require Action From Lennar (LEN) Investors?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/weaker-outlook-require-action-lennar-071357225.html?.tsrc=rss",
           "published": "Thu, 24 Dec 2026 07:13:57 +0000",
@@ -2752,17 +2763,6 @@
           "link": "https://finance.yahoo.com/real-estate/articles/lennar-profit-outlook-cut-weaker-163514958.html?.tsrc=rss",
           "published": "Tue, 22 Dec 2026 16:35:14 +0000",
           "summary": "Lennar (LEN, LEN.B) will have fewer projected home deliveries and lower average selling prices in fi",
-          "is_signal": true
-        },
-        {
-          "ticker": "LEN",
-          "company": "Lennar",
-          "source": "LEN",
-          "category": "reit",
-          "title": "Lennar Faces Weaker Demand, Margin Pressure, Morgan Stanley Says",
-          "link": "https://finance.yahoo.com/real-estate/articles/lennar-faces-weaker-demand-margin-160125448.html?.tsrc=rss",
-          "published": "Tue, 22 Dec 2026 16:01:25 +0000",
-          "summary": "Lennar (LEN) faces continued earnings pressure from weaker demand and deteriorating home sales margi",
           "is_signal": true
         },
         {
@@ -3032,6 +3032,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Openstreetmap.org",
+          "category": "broad",
+          "title": "Carta abierta para Bremen.",
+          "link": "https://www.openstreetmap.org/user/Luna%20Delgado%203333/diary/409888",
+          "published": "2026-12-24T23:20:26Z",
+          "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
@@ -3126,17 +3137,6 @@
           "link": "https://biztoc.com/x/72011c87340d6e8a",
           "published": "2026-12-15T16:25:24Z",
           "summary": "3 Healthcare REITs That Turn Nursing Home Rent Into Retirement Income\nIncome investors nearing retirement want a yield that holds up when the economy turns, and three landlords in the nursing home industry are making a case for theirs. Sabra Health Care REIT \u2026",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Diario EL PAIS Uruguay",
-          "category": "broad",
-          "title": "Global Dairy Trade cerr\u00f3 con una baja del 3% en su segunda venta de diciembre",
-          "link": "https://rurales.elpais.com.uy/lecheria/global-dairy-trade-cerro-con-una-baja-del-3-en-su-segunda-venta-de-diciembre",
-          "published": "2026-12-15T15:52:25Z",
-          "summary": "La \u00faltima licitaci\u00f3n tradicional del a\u00f1o registr\u00f3 bajas en las leches en polvo, la manteca y el Cheddar, con un valor promedio general se ubic\u00f3 en US$ 3.902 por tonelada. El queso Mozzarella subi\u00f3 levemente.",
           "is_signal": false
         },
         {
@@ -3645,7 +3645,7 @@
           "prev_close": 65.06,
           "pct_change": 0.61,
           "market_cap": 7184037376,
-          "dividend_yield": 3.6,
+          "dividend_yield": 3.48,
           "fifty_two_week_high": 78.94,
           "fifty_two_week_low": 57.95,
           "next_earnings": "2027-02-03"
@@ -3657,7 +3657,7 @@
           "prev_close": 131.7,
           "pct_change": 1.02,
           "market_cap": 129350926336,
-          "dividend_yield": 3.32,
+          "dividend_yield": 3.22,
           "fifty_two_week_high": 153.35,
           "fifty_two_week_low": 122.18,
           "next_earnings": "2027-01-21"
@@ -3669,7 +3669,7 @@
           "prev_close": 201.69,
           "pct_change": 0.74,
           "market_cap": 10926470144,
-          "dividend_yield": 3.56,
+          "dividend_yield": 3.45,
           "fifty_two_week_high": 226.71,
           "fifty_two_week_low": 176.7,
           "next_earnings": "2027-02-03"
@@ -3681,7 +3681,7 @@
           "prev_close": 37.13,
           "pct_change": 1.08,
           "market_cap": 8172577792,
-          "dividend_yield": 4.89,
+          "dividend_yield": 4.64,
           "fifty_two_week_high": 41.6,
           "fifty_two_week_low": 32.14,
           "next_earnings": "2027-02-03"
@@ -3693,7 +3693,7 @@
           "prev_close": 30.97,
           "pct_change": 1.84,
           "market_cap": 7846521856,
-          "dividend_yield": 7.06,
+          "dividend_yield": 6.75,
           "fifty_two_week_high": 45.75,
           "fifty_two_week_low": 29.155,
           "next_earnings": "2027-03-03"
@@ -3705,7 +3705,7 @@
           "prev_close": 57.16,
           "pct_change": 0.86,
           "market_cap": 7899421696,
-          "dividend_yield": 3.6,
+          "dividend_yield": 3.47,
           "fifty_two_week_high": 69.88,
           "fifty_two_week_low": 53.0,
           "next_earnings": "2027-02-10"
@@ -3717,7 +3717,7 @@
           "prev_close": 37.64,
           "pct_change": 0.72,
           "market_cap": 7459343360,
-          "dividend_yield": 4.24,
+          "dividend_yield": 4.09,
           "fifty_two_week_high": 42.61,
           "fifty_two_week_low": 35.14,
           "next_earnings": "2027-02-10"
@@ -3729,7 +3729,7 @@
           "prev_close": 15.8,
           "pct_change": 0.44,
           "market_cap": 4553077248,
-          "dividend_yield": 6.2,
+          "dividend_yield": 5.8,
           "fifty_two_week_high": 16.92,
           "fifty_two_week_low": 10.7,
           "next_earnings": "2027-02-18"
@@ -3741,7 +3741,7 @@
           "prev_close": 44.47,
           "pct_change": 1.01,
           "market_cap": 1238482944,
-          "dividend_yield": 17.29,
+          "dividend_yield": 16.92,
           "fifty_two_week_high": 65.38,
           "fifty_two_week_low": 42.45,
           "next_earnings": "2027-02-22"
@@ -3753,7 +3753,7 @@
           "prev_close": 6.18,
           "pct_change": 0.65,
           "market_cap": 416633216,
-          "dividend_yield": 4.74,
+          "dividend_yield": 4.82,
           "fifty_two_week_high": 9.43,
           "fifty_two_week_low": 5.13,
           "next_earnings": "2027-02-17"
@@ -3809,6 +3809,17 @@
           "company": "Prologis",
           "source": "PLD",
           "category": "reit",
+          "title": "How Many Shares of Prologis, Rexford Industrial Realty or Public Storage Pay $1,000 a Month in Dividends?",
+          "link": "https://www.tikr.com/blog/how-many-shares-of-prologis-rexford-industrial-realty-or-public-storage-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261225-2q48m5ww&.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 23:02:34 +0000",
+          "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about 2,804 shares of Prologis (about $373,000), about 6,897 shares of Rexford Industrial Realty (about $258,800) or 1,000 shares of Public Storage (about $327,200). Rexford\u2019s 4.",
+          "is_signal": true
+        },
+        {
+          "ticker": "PLD",
+          "company": "Prologis",
+          "source": "PLD",
+          "category": "reit",
           "title": "Prologis (PLD) Beats Stock Market Upswing: What Investors Need to Know",
           "link": "https://finance.yahoo.com/markets/stocks/articles/prologis-pld-beats-stock-market-220001573.html?.tsrc=rss",
           "published": "Thu, 24 Dec 2026 22:00:01 +0000",
@@ -3836,17 +3847,6 @@
           "published": "Thu, 24 Dec 2026 11:32:00 +0000",
           "summary": "LONDON, December 24, 2026-- FORM 8.3",
           "is_signal": false
-        },
-        {
-          "ticker": "PLD",
-          "company": "Prologis",
-          "source": "PLD",
-          "category": "reit",
-          "title": "Tower and Industrial REITs That Lagged in 2026: Are the Dividends Still Safe?",
-          "link": "https://247wallst.com/investing/2026/12/23/tower-and-industrial-reits-that-lagged-in-2026-are-the-dividends-still-safe/?.tsrc=rss",
-          "published": "Wed, 23 Dec 2026 18:00:50 +0000",
-          "summary": "A cell tower landlord and two warehouse giants watched the market leave them behind this year, yet their cash flow kept climbing. One of them even changed how often it pays you. Which payout has the most room to spare?",
-          "is_signal": true
         },
         {
           "ticker": "EGP",
@@ -3897,6 +3897,17 @@
           "company": "Rexford Industrial",
           "source": "REXR",
           "category": "reit",
+          "title": "How Many Shares of Prologis, Rexford Industrial Realty or Public Storage Pay $1,000 a Month in Dividends?",
+          "link": "https://www.tikr.com/blog/how-many-shares-of-prologis-rexford-industrial-realty-or-public-storage-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261225-2q48m5ww&.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 23:02:34 +0000",
+          "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about 2,804 shares of Prologis (about $373,000), about 6,897 shares of Rexford Industrial Realty (about $258,800) or 1,000 shares of Public Storage (about $327,200). Rexford\u2019s 4.",
+          "is_signal": true
+        },
+        {
+          "ticker": "REXR",
+          "company": "Rexford Industrial",
+          "source": "REXR",
+          "category": "reit",
           "title": "How Many Shares of Rexford Industrial Realty, Prologis or Public Storage Pay $1,000 a Month in Dividends?",
           "link": "https://www.tikr.com/blog/how-many-shares-of-rexford-industrial-realty-prologis-or-public-storage-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261219-3j7m39q4&.tsrc=rss",
           "published": "Sat, 19 Dec 2026 14:37:42 +0000",
@@ -3924,17 +3935,6 @@
           "published": "Mon, 07 Dec 2026 11:08:10 +0000",
           "summary": "Rexford Industrial Realty has seen its share price decline over several time frames, which puts fresh focus on what investors are really paying for in terms of future cash flows. With the stock now trading at US$36.78, the key issue is whether that tag lines up with the cash the business is expected\u2026",
           "is_signal": false
-        },
-        {
-          "ticker": "REXR",
-          "company": "Rexford Industrial",
-          "source": "REXR",
-          "category": "reit",
-          "title": "A $1,200,000 Portfolio in AT&T, Rexford Industrial Realty and Kimberly-Clark Pays $56,963 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-          "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-att-rexford-industrial-realty-and-kimberly-clark-pays-57314-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261206-cqc6m32r&.tsrc=rss",
-          "published": "Sun, 06 Dec 2026 12:50:29 +0000",
-          "summary": "Key TakeawaysA $1,200,000 portfolio split evenly across AT&amp;T, Rexford Industrial Realty and Kimberly-Clark pays $56,963 a year in dividends, about $4,750 a month. AT&amp;T\u2019s dividend is the best covered, at 44% of free cash flow over the last twelve months, but the company plans to keep it at $1\u2026",
-          "is_signal": true
         },
         {
           "ticker": "LINE",
@@ -4029,6 +4029,17 @@
           "company": "STAG Industrial",
           "source": "STAG",
           "category": "reit",
+          "title": "A $600,000 Portfolio in STAG Industrial, First American Financial and U.S. Bancorp Pays $24,382 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/a-600000-portfolio-in-stag-industrial-first-american-financial-and-u-s-bancorp-pays-24940-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261225-39jm259g&.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 20:34:34 +0000",
+          "summary": "Key TakeawaysA hypothetical $600,000 portfolio split evenly across STAG Industrial, First American Financial and U. S.",
+          "is_signal": true
+        },
+        {
+          "ticker": "STAG",
+          "company": "STAG Industrial",
+          "source": "STAG",
+          "category": "reit",
           "title": "A $400,000 Portfolio in PepsiCo, Franklin Templeton and STAG Industrial Yields 4.2% in Dividends. Here\u2019s What Happens if One Cuts",
           "link": "https://www.tikr.com/blog/a-400000-portfolio-in-pepsico-franklin-templeton-and-stag-industrial-yields-4-3-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-5hg3v9vw&.tsrc=rss",
           "published": "Thu, 24 Dec 2026 20:50:54 +0000",
@@ -4056,17 +4067,6 @@
           "published": "Wed, 23 Dec 2026 12:41:00 +0000",
           "summary": "Three REITs pair recurring rental income with dividend coverage and balance-sheet flexibility as investors weigh 2027 rate risks.",
           "is_signal": true
-        },
-        {
-          "ticker": "STAG",
-          "company": "STAG Industrial",
-          "source": "STAG",
-          "category": "reit",
-          "title": "STAG Industrial (STAG) Stock May Be 27% Below Fair Value On Rental Cash Flow",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/stag-industrial-stag-stock-may-032308875.html?.tsrc=rss",
-          "published": "Fri, 18 Dec 2026 03:23:08 +0000",
-          "summary": "STAG Industrial has delivered a modest 5.9% gain over the past three years, which leaves investors asking whether the current US$36.53 share price is backed by the cash the business is expected to generate. With a Discounted Cash Flow (DCF) intrinsic value estimate available, the focus turns squarel\u2026",
-          "is_signal": false
         },
         {
           "ticker": "COLD",
@@ -4458,6 +4458,28 @@
           "company": null,
           "source": "The Loadstar",
           "category": "industrial",
+          "title": "NYK Line: new CEO named",
+          "link": "https://theloadstar.com/nyk-line-new-ceo-named/",
+          "published": "Fri, 25 Dec 2026 08:55:00 +0000",
+          "summary": "<p>Takuji Banno takes over as president and CEO of Japan&#8217;s NYK Line from 1 April 2027.<br />\nOther changes disclosed here y&#8217;day were announced:<br />\n&#8220;To further promote the NYK Group&#8217;s sustainable growth and enhance its corporate value through the steady execution of the nex\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "The Loadstar",
+          "category": "industrial",
+          "title": "Scan Global: The freight market paradox heading into 2027",
+          "link": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/",
+          "published": "Fri, 25 Dec 2026 08:20:37 +0000",
+          "summary": "<p>The Scan Global team writes:<br />\n&#8220;As we approach the end of 2026, the global economy has once again proven remarkably resilient against an array of geopolitical and macroeconomic headwinds. Accordingly, demand levels have also exceeded even the most optimistic expectations.<br />\n&#8220;C\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "The Loadstar",
+          "category": "industrial",
           "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
           "link": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/",
           "published": "Thu, 24 Dec 2026 10:00:06 +0000",
@@ -4484,28 +4506,6 @@
           "link": "https://theloadstar.com/the-loadstar-christmas-quiz-2026/",
           "published": "Thu, 24 Dec 2026 09:30:02 +0000",
           "summary": "<p>As is traditional, The Loadstar is now on a skeleton crew until 4 January, and we will only be publishing once or twice a day until then.<br />\nBut, as is also traditional this time of year, we\u2019ve condensed 2026\u2019s year of supply chain news into 12 quick quiz questions to test you on the goings on\u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "The Loadstar",
-          "category": "industrial",
-          "title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
-          "link": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026/",
-          "published": "Thu, 24 Dec 2026 09:00:50 +0000",
-          "summary": "<p>In mid-August, as Asia-Europe container freight rates entered their fifth consecutive week of decline, MSC was preparing to introduce a new freight all kinds (FAK) rate of $7,800 per 40ft on shipments to North Europe. Maersk, meanwhile, had just cancelled a planned peak season surcharge (PSS) on \u2026",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "The Loadstar",
-          "category": "industrial",
-          "title": "Asian port congestion restricts capacity released by Suez transit returns",
-          "link": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/",
-          "published": "Wed, 23 Dec 2026 13:18:44 +0000",
-          "summary": "<p>Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal.<br />\nHaving started 2026 with uncertainty as to when we would see a f\u2026",
           "is_signal": true
         },
         {
@@ -4621,6 +4621,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Openstreetmap.org",
+          "category": "broad",
+          "title": "Carta abierta para Bremen.",
+          "link": "https://www.openstreetmap.org/user/Luna%20Delgado%203333/diary/409888",
+          "published": "2026-12-24T23:20:26Z",
+          "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
@@ -4715,17 +4726,6 @@
           "link": "https://biztoc.com/x/72011c87340d6e8a",
           "published": "2026-12-15T16:25:24Z",
           "summary": "3 Healthcare REITs That Turn Nursing Home Rent Into Retirement Income\nIncome investors nearing retirement want a yield that holds up when the economy turns, and three landlords in the nursing home industry are making a case for theirs. Sabra Health Care REIT \u2026",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Diario EL PAIS Uruguay",
-          "category": "broad",
-          "title": "Global Dairy Trade cerr\u00f3 con una baja del 3% en su segunda venta de diciembre",
-          "link": "https://rurales.elpais.com.uy/lecheria/global-dairy-trade-cerro-con-una-baja-del-3-en-su-segunda-venta-de-diciembre",
-          "published": "2026-12-15T15:52:25Z",
-          "summary": "La \u00faltima licitaci\u00f3n tradicional del a\u00f1o registr\u00f3 bajas en las leches en polvo, la manteca y el Cheddar, con un valor promedio general se ubic\u00f3 en US$ 3.902 por tonelada. El queso Mozzarella subi\u00f3 levemente.",
           "is_signal": false
         },
         {
@@ -5037,7 +5037,7 @@
           "prev_close": 22.78,
           "pct_change": 0.53,
           "market_cap": 6756814336,
-          "dividend_yield": 2.92,
+          "dividend_yield": 2.97,
           "fifty_two_week_high": 26.68,
           "fifty_two_week_low": 17.62,
           "next_earnings": "2027-02-18"
@@ -5049,7 +5049,7 @@
           "prev_close": 222.38,
           "pct_change": 0.56,
           "market_cap": 84647813120,
-          "dividend_yield": 4.15,
+          "dividend_yield": 4.11,
           "fifty_two_week_high": 238.5,
           "fifty_two_week_low": 177.88,
           "next_earnings": "2027-02-01"
@@ -5061,7 +5061,7 @@
           "prev_close": 45.68,
           "pct_change": 0.66,
           "market_cap": 1422657408,
-          "dividend_yield": 5.13,
+          "dividend_yield": 5.44,
           "fifty_two_week_high": 60.4,
           "fifty_two_week_low": 34.1,
           "next_earnings": "2027-02-11"
@@ -5073,7 +5073,7 @@
           "prev_close": 24.85,
           "pct_change": 0.76,
           "market_cap": 16638795776,
-          "dividend_yield": 4.57,
+          "dividend_yield": 4.47,
           "fifty_two_week_high": 26.65,
           "fifty_two_week_low": 19.97,
           "next_earnings": "2027-02-11"
@@ -5085,7 +5085,7 @@
           "prev_close": 72.95,
           "pct_change": 0.85,
           "market_cap": 13754887168,
-          "dividend_yield": 4.38,
+          "dividend_yield": 4.35,
           "fifty_two_week_high": 83.66,
           "fifty_two_week_low": 67.35,
           "next_earnings": "2027-02-04"
@@ -5097,7 +5097,7 @@
           "prev_close": 109.49,
           "pct_change": 0.83,
           "market_cap": 9554895872,
-          "dividend_yield": 4.26,
+          "dividend_yield": 4.2,
           "fifty_two_week_high": 128.21,
           "fifty_two_week_low": 98.33,
           "next_earnings": "2027-02-12"
@@ -5109,7 +5109,7 @@
           "prev_close": 29.62,
           "pct_change": 0.44,
           "market_cap": 9129451520,
-          "dividend_yield": 4.47,
+          "dividend_yield": 4.44,
           "fifty_two_week_high": 32.86,
           "fifty_two_week_low": 25.4,
           "next_earnings": "2027-02-03"
@@ -5121,7 +5121,7 @@
           "prev_close": 24.17,
           "pct_change": 0.54,
           "market_cap": 4939569152,
-          "dividend_yield": 4.82,
+          "dividend_yield": 4.77,
           "fifty_two_week_high": 29.92,
           "fifty_two_week_low": 22.58,
           "next_earnings": "2027-02-16"
@@ -5133,7 +5133,7 @@
           "prev_close": 39.67,
           "pct_change": 0.63,
           "market_cap": 5644687872,
-          "dividend_yield": 3.54,
+          "dividend_yield": 3.46,
           "fifty_two_week_high": 44.375,
           "fifty_two_week_low": 34.575,
           "next_earnings": "2027-02-04"
@@ -5145,7 +5145,7 @@
           "prev_close": 36.99,
           "pct_change": 0.27,
           "market_cap": 4433674752,
-          "dividend_yield": 3.41,
+          "dividend_yield": 3.37,
           "fifty_two_week_high": 42.53,
           "fifty_two_week_low": 31.13,
           "next_earnings": "2027-02-23"
@@ -5157,7 +5157,7 @@
           "prev_close": 19.91,
           "pct_change": 0.9,
           "market_cap": 2945349888,
-          "dividend_yield": 4.11,
+          "dividend_yield": 3.98,
           "fifty_two_week_high": 23.03,
           "fifty_two_week_low": 17.96,
           "next_earnings": "2027-02-09"
@@ -5169,7 +5169,7 @@
           "prev_close": 29.36,
           "pct_change": 1.29,
           "market_cap": 3611155456,
-          "dividend_yield": 2.28,
+          "dividend_yield": 2.29,
           "fifty_two_week_high": 32.15,
           "fifty_two_week_low": 22.84,
           "next_earnings": "2027-02-08"
@@ -5181,7 +5181,7 @@
           "prev_close": 19.91,
           "pct_change": 1.05,
           "market_cap": 2770155520,
-          "dividend_yield": 4.24,
+          "dividend_yield": 4.18,
           "fifty_two_week_high": 24.11,
           "fifty_two_week_low": 18.495,
           "next_earnings": "2027-02-17"
@@ -5193,13 +5193,24 @@
           "prev_close": 30.56,
           "pct_change": 0.62,
           "market_cap": 2397836800,
-          "dividend_yield": 3.33,
+          "dividend_yield": 3.25,
           "fifty_two_week_high": 37.22,
           "fifty_two_week_low": 27.75,
           "next_earnings": "2027-02-09"
         }
       },
       "news": [
+        {
+          "ticker": "MAC",
+          "company": "Macerich",
+          "source": "MAC",
+          "category": "reit",
+          "title": "Should Westland Mall Purchase Require Action From Macerich (MAC) Investors?",
+          "link": "https://finance.yahoo.com/real-estate/articles/westland-mall-purchase-require-action-010937365.html?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 01:09:37 +0000",
+          "summary": "Macerich disclosed that a controlled joint venture acquired Westland Mall in Hialeah, Florida, for about US$125 million, including a nearby parking parcel, through an off market, lender directed sale at a discount to the existing mortgage. The purchase brings Macerich a 654,000 square foot regional \u2026",
+          "is_signal": true
+        },
         {
           "ticker": "MAC",
           "company": "Macerich",
@@ -5231,17 +5242,6 @@
           "link": "https://www.bisnow.com/news/denver/retail/retail-properties-near-broomfield-flatiron-crossing-sell-slated-for-redevelopment?.tsrc=rss",
           "published": "Thu, 17 Dec 2026 00:51:42 +0000",
           "summary": "Wall Development Group bought three retail properties near Broomfield's FlatIron Crossing, with plans to redevelop two vacant buildings.",
-          "is_signal": true
-        },
-        {
-          "ticker": "MAC",
-          "company": "Macerich",
-          "source": "MAC",
-          "category": "reit",
-          "title": "Why Is Macerich (MAC) Down 4% Since Last Earnings Report?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-macerich-mac-down-4-153022403.html?.tsrc=rss",
-          "published": "Fri, 04 Dec 2026 15:30:22 +0000",
-          "summary": "Macerich (MAC) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
           "is_signal": true
         },
         {
@@ -5425,6 +5425,17 @@
           "company": "Federal Realty Investment Trust",
           "source": "FRT",
           "category": "reit",
+          "title": "Meet 5 of the Highest-Yielding Dividend Kings (and My Top Buy Before 2027)",
+          "link": "https://www.fool.com/investing/2026/12/25/meet-5-highest-yielding-dividend-kings-my-top-buy-before-2027/?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 11:03:01 +0000",
+          "summary": "Among the five highest-yielding Dividend Kings, only one stands out as a solid buy ahead of 2027.",
+          "is_signal": true
+        },
+        {
+          "ticker": "FRT",
+          "company": "Federal Realty Investment Trust",
+          "source": "FRT",
+          "category": "reit",
           "title": "Federal Realty Investment Trust Announces Fourth Quarter 2026 Earnings Release Date and Conference Call Information",
           "link": "https://finance.yahoo.com/real-estate/articles/federal-realty-investment-trust-announces-210500456.html?.tsrc=rss",
           "published": "Mon, 21 Dec 2026 21:05:00 +0000",
@@ -5452,17 +5463,6 @@
           "published": "Mon, 30 Nov 2026 15:40:04 +0000",
           "summary": "EPR vs. FRT: Which Stock Is the Better Value Option?",
           "is_signal": false
-        },
-        {
-          "ticker": "FRT",
-          "company": "Federal Realty Investment Trust",
-          "source": "FRT",
-          "category": "reit",
-          "title": "Federal Realty Stock: Analyst Estimates & Ratings",
-          "link": "https://www.barchart.com/story/news/8931703/federal-realty-stock-analyst-estimates-ratings?.tsrc=rss",
-          "published": "Fri, 20 Nov 2026 09:43:06 +0000",
-          "summary": "Federal Realty has outperformed the broader market, with rising FFO, raised guidance, accretive acquisitions, and moderately bullish analyst sentiment.",
-          "is_signal": true
         },
         {
           "ticker": "BRX",
@@ -5557,6 +5557,17 @@
           "company": "Phillips Edison & Company",
           "source": "PECO",
           "category": "reit",
+          "title": "Phillips Edison (PECO) Stock Looks Reasonable On Its 42% Five Year Run",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/phillips-edison-peco-stock-looks-091041127.html?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 09:10:41 +0000",
+          "summary": "Phillips Edison has delivered a 42.3% share price gain over the past 5 years, which naturally raises a simple question for anyone looking at the stock today. Are the cash flows of this grocery-anchored retail landlord strong and reliable enough to support where the market now values it? Over 5 years\u2026",
+          "is_signal": true
+        },
+        {
+          "ticker": "PECO",
+          "company": "Phillips Edison & Company",
+          "source": "PECO",
+          "category": "reit",
           "title": "Phillips Edison Targets 2027 Growth and $1 Billion Retail Portfolio Despite Interest Costs",
           "link": "https://www.marketbeat.com/instant-alerts/event-phillips-edison-targets-2027-growth-and-1-billion-retail-portfolio-despite-interest-costs-2026-12-19/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
           "published": "Sat, 19 Dec 2026 18:12:13 +0000",
@@ -5583,17 +5594,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/phillips-edison-company-declares-monthly-210500889.html?.tsrc=rss",
           "published": "Tue, 10 Nov 2026 21:05:00 +0000",
           "summary": "CINCINNATI, Nov. 10, 2026 (GLOBE NEWSWIRE) -- Phillips Edison & Company, Inc. (Nasdaq: PECO) (\u201cPECO\u201d or the \u201cCompany\u201d), one of the nation\u2019s largest owners and operators of high-quality, grocery-anchored neighborhood shopping centers, today announced that the Company\u2019s Board of Directors declared mon\u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "PECO",
-          "company": "Phillips Edison & Company",
-          "source": "PECO",
-          "category": "reit",
-          "title": "Phillips Edison: 3 Key Takeaways for Long-Term Investors",
-          "link": "https://www.fool.com/earnings/takeaways/2026/11/04/phillips-edison-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-          "published": "Wed, 04 Nov 2026 15:28:12 +0000",
-          "summary": "Debt maturities pushed to 2030 give management room to fund acquisitions while maintaining balance sheet strength.",
           "is_signal": true
         },
         {
@@ -5645,6 +5645,17 @@
           "company": "Acadia Realty Trust",
           "source": "AKR",
           "category": "reit",
+          "title": "Acadia Realty Trust (AKR) Stock May Be 32% Undervalued On Cash Flow",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/acadia-realty-trust-akr-stock-120904843.html?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 12:09:04 +0000",
+          "summary": "Acadia Realty Trust has delivered a 29.4% share price gain over the past three years, which naturally puts the focus on whether the current US$20.09 price still lines up with the cash the business is expected to generate. The question now is how that recent run squares with what Acadia Realty Trust\u2019\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": "AKR",
+          "company": "Acadia Realty Trust",
+          "source": "AKR",
+          "category": "reit",
           "title": "Is Acadia Realty Trust (AKR) Trading Below Fair Value On Cash Flow?",
           "link": "https://finance.yahoo.com/real-estate/articles/acadia-realty-trust-akr-trading-060959152.html?.tsrc=rss",
           "published": "Fri, 27 Nov 2026 06:09:59 +0000",
@@ -5674,14 +5685,14 @@
           "is_signal": true
         },
         {
-          "ticker": "AKR",
-          "company": "Acadia Realty Trust",
-          "source": "AKR",
+          "ticker": "CURB",
+          "company": "Curbline Properties",
+          "source": "CURB",
           "category": "reit",
-          "title": "Acadia Realty: 3 Key Takeaways for Long-Term Investors",
-          "link": "https://www.fool.com/earnings/takeaways/2026/11/02/acadia-realty-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-          "published": "Mon, 02 Nov 2026 21:59:01 +0000",
-          "summary": "Direct-to-consumer retailers are competing fiercely for Acadia's urban storefronts, a structural tailwind that justifies the company's disciplined acquisition strategy.",
+          "title": "Curbline Properties (CURB) Stock Looks Fully Valued On Current Earnings",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/curbline-properties-curb-stock-looks-080928700.html?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 08:09:28 +0000",
+          "summary": "Curbline Properties has put up a solid 31.0% share price gain over the past year, which naturally puts a spotlight on whether that climb is backed by its underlying earnings. With the stock last closing at US$29.74, the question for investors is how well that market price lines up with what the busi\u2026",
           "is_signal": true
         },
         {
@@ -5715,17 +5726,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/does-curbline-properties-curb-already-011424826.html?.tsrc=rss",
           "published": "Wed, 25 Nov 2026 01:14:24 +0000",
           "summary": "Curbline Properties has logged a solid share price run so far this year, which puts a spotlight on whether the current valuation is properly supported by its earnings power. With investors weighing fresh investment activity against that rising price, the key issue is how much profit the business is \u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "CURB",
-          "company": "Curbline Properties",
-          "source": "CURB",
-          "category": "reit",
-          "title": "Curbline Properties Announces Fourth Quarter 2026 Investment Update",
-          "link": "https://finance.yahoo.com/real-estate/articles/curbline-properties-announces-fourth-quarter-210500100.html?.tsrc=rss",
-          "published": "Mon, 16 Nov 2026 21:05:00 +0000",
-          "summary": "NEW YORK, November 16, 2026--Curbline Properties Corp. (NYSE: CURB), an owner of convenience centers in suburban, high household income communities, announced today an update on fourth quarter and full year 2026 investment activity.",
           "is_signal": true
         },
         {
@@ -5984,6 +5984,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Openstreetmap.org",
+          "category": "broad",
+          "title": "Carta abierta para Bremen.",
+          "link": "https://www.openstreetmap.org/user/Luna%20Delgado%203333/diary/409888",
+          "published": "2026-12-24T23:20:26Z",
+          "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
@@ -6078,17 +6089,6 @@
           "link": "https://biztoc.com/x/72011c87340d6e8a",
           "published": "2026-12-15T16:25:24Z",
           "summary": "3 Healthcare REITs That Turn Nursing Home Rent Into Retirement Income\nIncome investors nearing retirement want a yield that holds up when the economy turns, and three landlords in the nursing home industry are making a case for theirs. Sabra Health Care REIT \u2026",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Diario EL PAIS Uruguay",
-          "category": "broad",
-          "title": "Global Dairy Trade cerr\u00f3 con una baja del 3% en su segunda venta de diciembre",
-          "link": "https://rurales.elpais.com.uy/lecheria/global-dairy-trade-cerro-con-una-baja-del-3-en-su-segunda-venta-de-diciembre",
-          "published": "2026-12-15T15:52:25Z",
-          "summary": "La \u00faltima licitaci\u00f3n tradicional del a\u00f1o registr\u00f3 bajas en las leches en polvo, la manteca y el Cheddar, con un valor promedio general se ubic\u00f3 en US$ 3.902 por tonelada. El queso Mozzarella subi\u00f3 levemente.",
           "is_signal": false
         },
         {
@@ -6592,7 +6592,7 @@
           "prev_close": 20.03,
           "pct_change": -0.9,
           "market_cap": 1964573696,
-          "dividend_yield": 2.77,
+          "dividend_yield": 2.82,
           "fifty_two_week_high": 22.71,
           "fifty_two_week_low": 13.915,
           "next_earnings": "2027-02-23"
@@ -6616,7 +6616,7 @@
           "prev_close": 129.34,
           "pct_change": -0.36,
           "market_cap": 8890716160,
-          "dividend_yield": 3.74,
+          "dividend_yield": 3.88,
           "fifty_two_week_high": 142.66,
           "fifty_two_week_low": 89.6,
           "next_earnings": "2027-02-22"
@@ -6628,7 +6628,7 @@
           "prev_close": 18.64,
           "pct_change": -0.38,
           "market_cap": 4384425472,
-          "dividend_yield": 5.1,
+          "dividend_yield": 5.17,
           "fifty_two_week_high": 20.555,
           "fifty_two_week_low": 11.355,
           "next_earnings": "2027-02-22"
@@ -6640,7 +6640,7 @@
           "prev_close": 16.1,
           "pct_change": 0.06,
           "market_cap": 3255543296,
-          "dividend_yield": 6.12,
+          "dividend_yield": 6.21,
           "fifty_two_week_high": 17.52,
           "fifty_two_week_low": 10.14,
           "next_earnings": "2027-02-24"
@@ -6652,7 +6652,7 @@
           "prev_close": 14.04,
           "pct_change": -0.21,
           "market_cap": 2876815104,
-          "dividend_yield": 4.47,
+          "dividend_yield": 4.57,
           "fifty_two_week_high": 15.17,
           "fifty_two_week_low": 8.9,
           "next_earnings": "2027-02-24"
@@ -6664,7 +6664,7 @@
           "prev_close": 12.07,
           "pct_change": 0.33,
           "market_cap": 2138323840,
-          "dividend_yield": 2.9,
+          "dividend_yield": 2.97,
           "fifty_two_week_high": 13.74,
           "fifty_two_week_low": 8.69,
           "next_earnings": "2027-02-25"
@@ -6688,7 +6688,7 @@
           "prev_close": 11.68,
           "pct_change": 0.51,
           "market_cap": 1797483136,
-          "dividend_yield": 4.99,
+          "dividend_yield": 5.11,
           "fifty_two_week_high": 13.4,
           "fifty_two_week_low": 7.15,
           "next_earnings": "2027-02-25"
@@ -6700,7 +6700,7 @@
           "prev_close": 6.9,
           "pct_change": -1.16,
           "market_cap": 1013236736,
-          "dividend_yield": 4.55,
+          "dividend_yield": 4.69,
           "fifty_two_week_high": 7.53,
           "fifty_two_week_low": 3.98,
           "next_earnings": "2027-02-25"
@@ -6712,13 +6712,24 @@
           "prev_close": 12.78,
           "pct_change": 0.23,
           "market_cap": 634575424,
-          "dividend_yield": 3.04,
+          "dividend_yield": 3.12,
           "fifty_two_week_high": 16.61,
           "fifty_two_week_low": 6.69,
           "next_earnings": "2027-02-24"
         }
       },
       "news": [
+        {
+          "ticker": "XHR",
+          "company": "Xenia Hotels & Resorts",
+          "source": "XHR",
+          "category": "reit",
+          "title": "Xenia Hotels And Resorts (XHR) Stock Looks Reasonable Following Its 59% Run",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/xenia-hotels-resorts-xhr-stock-110712583.html?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 11:07:12 +0000",
+          "summary": "Xenia Hotels & Resorts has delivered a strong run for long term holders, yet recent short term weakness raises a sharper question for you as an investor. With the share price now reflecting a mix of optimism and caution, the key issue is whether the current valuation lines up with the cash the busin\u2026",
+          "is_signal": true
+        },
         {
           "ticker": "XHR",
           "company": "Xenia Hotels & Resorts",
@@ -6750,17 +6761,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/xenia-hotels-resorts-holders-bought-121217100.html?.tsrc=rss",
           "published": "Thu, 26 Nov 2026 12:12:17 +0000",
           "summary": "If you had paused on 25 November 2025 and asked whether upgraded amenities and exposure to tech hubs were enough to outweigh softer leisure trends and climate concerns at Xenia Hotels & Resorts, the answer was anything but clear. Holding Xenia Hotels & Resorts over the past year would have returned \u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "XHR",
-          "company": "Xenia Hotels & Resorts",
-          "source": "XHR",
-          "category": "reit",
-          "title": "Xenia Hotels & Resorts Declares Dividend For Fourth Quarter 2026",
-          "link": "https://finance.yahoo.com/real-estate/articles/xenia-hotels-resorts-declares-dividend-113000289.html?.tsrc=rss",
-          "published": "Fri, 13 Nov 2026 11:30:00 +0000",
-          "summary": "Xenia Hotels & Resorts, Inc. (NYSE: XHR) (\"Xenia\" or the \"Company\") today announced that its Board of Directors authorized a cash dividend of $0.14 per share of the Company's common stock for the fourth quarter 2026. The dividend will be paid on January 15, 2027 to all holders of record of the Compa\u2026",
           "is_signal": true
         },
         {
@@ -6900,6 +6900,17 @@
           "company": "Park Hotels & Resorts",
           "source": "PK",
           "category": "reit",
+          "title": "Is Park Hotels & Resorts (PK) Stock Undervalued Right Now?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/park-hotels-resorts-pk-stock-134004631.html?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 13:40:04 +0000",
+          "summary": "Here at Zacks, our focus is on the proven Zacks Rank system, which emphasizes earnings estimates and estimate revisions to find great stocks. Nevertheless, we are always paying attention to the latest value, growth, and momentum trends to underscore strong picks.",
+          "is_signal": true
+        },
+        {
+          "ticker": "PK",
+          "company": "Park Hotels & Resorts",
+          "source": "PK",
+          "category": "reit",
           "title": "Park Hotels & Resorts Inc. Announces Fourth Quarter and Full Year 2026 Earnings Conference Call on February 25, 2027",
           "link": "https://finance.yahoo.com/real-estate/articles/park-hotels-resorts-inc-announces-211500383.html?.tsrc=rss",
           "published": "Wed, 23 Dec 2026 21:15:00 +0000",
@@ -6927,17 +6938,6 @@
           "published": "Mon, 21 Dec 2026 10:31:00 +0000",
           "summary": "PK, PANL and HMN made it to the Zacks Rank #1 (Strong Buy) income stocks list on December 21, 2026.",
           "is_signal": false
-        },
-        {
-          "ticker": "PK",
-          "company": "Park Hotels & Resorts",
-          "source": "PK",
-          "category": "reit",
-          "title": "Should Value Investors Buy Park Hotels & Resorts (PK) Stock?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-park-hotels-134003138.html?.tsrc=rss",
-          "published": "Tue, 08 Dec 2026 13:40:03 +0000",
-          "summary": "Here at Zacks, our focus is on the proven Zacks Rank system, which emphasizes earnings estimates and estimate revisions to find great stocks. Nevertheless, we are always paying attention to the latest value, growth, and momentum trends to underscore strong picks.",
-          "is_signal": true
         },
         {
           "ticker": "DRH",
@@ -7206,6 +7206,61 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Hotel Management",
+          "category": "hospitality",
+          "title": "Delight guests and drive revenue with OnStream",
+          "link": "https://www.hotelmanagement.net/resource/delight-guests-and-drive-revenue-onstream-1",
+          "published": "Tue, 22 Dec 2026 18:54:05 +0000",
+          "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Delight guests and drive revenue with OnStream</span>\n\n            <div class=\"clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item\"><p>OnStream helps you tailor in-ro\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Hotel Management",
+          "category": "hospitality",
+          "title": "Hotel Management's 2026 top lists",
+          "link": "https://www.hotelmanagement.net/resource/hotel-managements-2026-top-lists",
+          "published": "Tue, 22 Dec 2026 18:47:28 +0000",
+          "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Hotel Management's 2026 top lists</span>\n\n            <div class=\"clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item\"><p><a href=\"https://www.hotelmanagement.net/pre\u2026",
+          "is_signal": true
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Hotel Management",
+          "category": "hospitality",
+          "title": "149-Unit Resort Opportunity at Jiminy Peak",
+          "link": "https://www.hotelmanagement.net/resource/149-unit-resort-opportunity-jiminy-peak",
+          "published": "Tue, 15 Dec 2026 15:41:03 +0000",
+          "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">149-Unit Resort Opportunity at Jiminy Peak</span>\n\n            <div class=\"clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item\"><p>Hilco Global is accepting bids unti\u2026",
+          "is_signal": true
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Hotel Management",
+          "category": "hospitality",
+          "title": "What next for AI and the hotel sector?",
+          "link": "https://www.hotelmanagement.net/resource/what-next-aia-and-hotel-sector",
+          "published": "Mon, 14 Dec 2026 17:48:47 +0000",
+          "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">What next for AI and the hotel sector?</span>\n\n            <div class=\"clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item\"><p><a href=\"https://www.hotelmanagement.ne\u2026",
+          "is_signal": true
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Hotel Management",
+          "category": "hospitality",
+          "title": "The Modern Hotel Stay: High-Tech Convenience, Human Connection",
+          "link": "https://www.hotelmanagement.net/resource/modern-hotel-stay-high-tech-convenience-human-connection",
+          "published": "Fri, 11 Dec 2026 20:15:28 +0000",
+          "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">The Modern Hotel Stay: High-Tech Convenience, Human Connection</span>\n\n            <div class=\"clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item\"><p>Explore how hot\u2026",
+          "is_signal": true
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Skift",
           "category": "hospitality",
           "title": "What Serena Hotels Reveals About Hospitality as Infrastructure",
@@ -7371,6 +7426,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Openstreetmap.org",
+          "category": "broad",
+          "title": "Carta abierta para Bremen.",
+          "link": "https://www.openstreetmap.org/user/Luna%20Delgado%203333/diary/409888",
+          "published": "2026-12-24T23:20:26Z",
+          "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
@@ -7465,17 +7531,6 @@
           "link": "https://biztoc.com/x/72011c87340d6e8a",
           "published": "2026-12-15T16:25:24Z",
           "summary": "3 Healthcare REITs That Turn Nursing Home Rent Into Retirement Income\nIncome investors nearing retirement want a yield that holds up when the economy turns, and three landlords in the nursing home industry are making a case for theirs. Sabra Health Care REIT \u2026",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Diario EL PAIS Uruguay",
-          "category": "broad",
-          "title": "Global Dairy Trade cerr\u00f3 con una baja del 3% en su segunda venta de diciembre",
-          "link": "https://rurales.elpais.com.uy/lecheria/global-dairy-trade-cerro-con-una-baja-del-3-en-su-segunda-venta-de-diciembre",
-          "published": "2026-12-15T15:52:25Z",
-          "summary": "La \u00faltima licitaci\u00f3n tradicional del a\u00f1o registr\u00f3 bajas en las leches en polvo, la manteca y el Cheddar, con un valor promedio general se ubic\u00f3 en US$ 3.902 por tonelada. El queso Mozzarella subi\u00f3 levemente.",
           "is_signal": false
         },
         {
@@ -7875,7 +7930,7 @@
           "prev_close": 28.68,
           "pct_change": 1.08,
           "market_cap": 6402386944,
-          "dividend_yield": 4.71,
+          "dividend_yield": 4.55,
           "fifty_two_week_high": 34.73,
           "fifty_two_week_low": 24.62,
           "next_earnings": "2027-02-10"
@@ -7887,7 +7942,7 @@
           "prev_close": 59.1,
           "pct_change": 1.4,
           "market_cap": 57153974272,
-          "dividend_yield": 5.62,
+          "dividend_yield": 5.5,
           "fifty_two_week_high": 67.94,
           "fifty_two_week_low": 53.15,
           "next_earnings": "2027-02-23"
@@ -7899,7 +7954,7 @@
           "prev_close": 41.31,
           "pct_change": 0.87,
           "market_cap": 8081893376,
-          "dividend_yield": 6.17,
+          "dividend_yield": 5.95,
           "fifty_two_week_high": 50.0,
           "fifty_two_week_low": 39.15,
           "next_earnings": "2027-02-11"
@@ -7911,7 +7966,7 @@
           "prev_close": 73.1,
           "pct_change": 1.31,
           "market_cap": 9661026304,
-          "dividend_yield": 4.56,
+          "dividend_yield": 4.39,
           "fifty_two_week_high": 82.08,
           "fifty_two_week_low": 64.34,
           "next_earnings": "2027-02-09"
@@ -7923,7 +7978,7 @@
           "prev_close": 22.71,
           "pct_change": 0.92,
           "market_cap": 2518242560,
-          "dividend_yield": 6.76,
+          "dividend_yield": 6.62,
           "fifty_two_week_high": 26.86,
           "fifty_two_week_low": 20.86,
           "next_earnings": "2027-02-10"
@@ -7932,10 +7987,10 @@
           "name": "Getty Realty",
           "ticker": "GTY",
           "price": 28.16,
-          "prev_close": 28.37,
-          "pct_change": -0.74,
+          "prev_close": 27.87,
+          "pct_change": 1.04,
           "market_cap": 1890203776,
-          "dividend_yield": 7.24,
+          "dividend_yield": 7.1,
           "fifty_two_week_high": 36.83,
           "fifty_two_week_low": 27.08,
           "next_earnings": "2027-02-10"
@@ -7947,7 +8002,7 @@
           "prev_close": 19.08,
           "pct_change": 1.42,
           "market_cap": 2438789376,
-          "dividend_yield": 4.82,
+          "dividend_yield": 4.65,
           "fifty_two_week_high": 22.47,
           "fifty_two_week_low": 16.18,
           "next_earnings": "2027-02-09"
@@ -7959,7 +8014,7 @@
           "prev_close": 65.61,
           "pct_change": 1.08,
           "market_cap": 15261458432,
-          "dividend_yield": 5.98,
+          "dividend_yield": 5.79,
           "fifty_two_week_high": 77.22,
           "fifty_two_week_low": 62.19,
           "next_earnings": "2027-02-09"
@@ -7971,7 +8026,7 @@
           "prev_close": 23.77,
           "pct_change": 1.35,
           "market_cap": 26525151232,
-          "dividend_yield": 7.8,
+          "dividend_yield": 7.64,
           "fifty_two_week_high": 30.485,
           "fifty_two_week_low": 22.425,
           "next_earnings": "2027-02-24"
@@ -7983,7 +8038,7 @@
           "prev_close": 37.27,
           "pct_change": 1.18,
           "market_cap": 11290238976,
-          "dividend_yield": 8.78,
+          "dividend_yield": 8.7,
           "fifty_two_week_high": 49.95,
           "fifty_two_week_low": 35.905,
           "next_earnings": "2027-02-18"
@@ -8039,6 +8094,28 @@
           "company": "Realty Income",
           "source": "O",
           "category": "reit",
+          "title": "Realty Income Corporation (O) is Attracting Investor Attention: Here is What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/realty-income-corporation-o-attracting-130005559.html?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 13:00:05 +0000",
+          "summary": "Realty Income Corp. (O) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+          "is_signal": false
+        },
+        {
+          "ticker": "O",
+          "company": "Realty Income",
+          "source": "O",
+          "category": "reit",
+          "title": "Realty Income (O) Could Be 4% Undervalued As It Plans Its UPREIT Shift",
+          "link": "https://finance.yahoo.com/real-estate/articles/realty-income-o-could-4-020819822.html?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 02:08:19 +0000",
+          "summary": "Realty Income (O) just put a major corporate plumbing project on the calendar. The REIT plans to shift into an Umbrella Partnership REIT structure on January 1, 2027, reshaping how its real estate platform is organized. Investor attention has already been building around Realty Income this year, wit\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": "O",
+          "company": "Realty Income",
+          "source": "O",
+          "category": "reit",
           "title": "A 67-Year-Old With $350,000 in T. Rowe Price, Verizon and Realty Income Collects $1,596 a Month in Dividends. How Safe Is Each Check?",
           "link": "https://www.tikr.com/blog/a-67-year-old-with-350000-in-t-rowe-price-verizon-and-realty-income-collects-1630-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261224-68h7j8qx&.tsrc=rss",
           "published": "Thu, 24 Dec 2026 21:50:58 +0000",
@@ -8054,28 +8131,6 @@
           "link": "https://finance.yahoo.com/real-estate/articles/realty-incomes-net-lease-portfolio-124500118.html?.tsrc=rss",
           "published": "Thu, 24 Dec 2026 12:45:00 +0000",
           "summary": "Realty Income's extensive net lease portfolio limits property expenses, supporting stable cash flows and durable growth.",
-          "is_signal": true
-        },
-        {
-          "ticker": "O",
-          "company": "Realty Income",
-          "source": "O",
-          "category": "reit",
-          "title": "An $850,000 Portfolio in Realty Income, Omega Healthcare and Verizon Pays $47,314 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-          "link": "https://www.tikr.com/blog/an-850000-portfolio-in-realty-income-omega-healthcare-and-verizon-pays-48057-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-hh63jgw3&.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 11:20:54 +0000",
-          "summary": "Key TakeawaysA hypothetical $850,000 portfolio split evenly across Realty Income, Omega Healthcare Investors and Verizon pays about $47,300 a year in dividends at today\u2019s prices, or about $3,940 a month. Verizon and Realty Income cover their dividends comfortably, with Verizon paying out 52% of its \u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "O",
-          "company": "Realty Income",
-          "source": "O",
-          "category": "reit",
-          "title": "A $1,200,000 Portfolio in Avista, Realty Income and T. Rowe Price Yields Nearly 5.5% in Dividends. Here\u2019s What Happens if One Cuts",
-          "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-avista-realty-income-and-t-rowe-price-yields-over-5-5-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261223-m9mmp27v&.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 00:20:46 +0000",
-          "summary": "Key TakeawaysA hypothetical $1,200,000 portfolio split evenly across Avista, Realty Income and T. Rowe Price pays about $65,800 a year in dividends at today\u2019s prices, or about $5,480 a month.",
           "is_signal": true
         },
         {
@@ -8435,28 +8490,6 @@
           "company": null,
           "source": "Connect CRE",
           "category": "netlease",
-          "title": "Chicago/Midwest People & Company News, week of January 4, 2027",
-          "link": "https://www.connectcre.com/stories/chicago-midwest-people-company-news-week-of-january-4-2027/",
-          "published": "Thu, 24 Dec 2026 18:50:36 +0000",
-          "summary": "<p><img src=\"https://www.connectcre.com/wp-content/uploads/2024/03/People-Companies_Chicago-1.webp\" /></p>\n<p>Oak Brook-based CenterPoint Properties has named Mikki Columbus senior vice president of development for its East Region team based in Saddle Brook, New Jersey. She previously led capital de\u2026",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Connect CRE",
-          "category": "netlease",
-          "title": "IRG, PREP Funds Acquire 55-Acre Industrial Park in Ohio",
-          "link": "https://www.connectcre.com/stories/irg-prep-funds-acquire-55-acre-industrial-park-in-ohio/",
-          "published": "Thu, 24 Dec 2026 18:30:44 +0000",
-          "summary": "<p><img src=\"https://www.connectcre.com/wp-content/uploads/2026/12/2001-Courtright-Road.png\" /></p>\n<p>Industrial Realty Group and PREP Funds announced the acquisition of a 55-acre industrial park at 2001 Courtright Road in Columbus, Ohio. IRG and PREP Funds will redevelop the 225,000-square-foot bu\u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Connect CRE",
-          "category": "netlease",
           "title": "Turnbridge and LIFE Partner on Luxury Resort Development in La Quinta",
           "link": "https://www.connectcre.com/stories/turnbridge-and-life-partner-on-luxury-resort-development-in-la-quinta/",
           "published": "Thu, 24 Dec 2026 18:25:51 +0000",
@@ -8468,10 +8501,10 @@
           "company": null,
           "source": "Connect CRE",
           "category": "netlease",
-          "title": "Lee & Associates of Illinois Completes Sale of Office Building in Des Plaines",
-          "link": "https://www.connectcre.com/stories/lee-associates-of-illinois-completes-sale-of-office-building-in-des-plaines/",
-          "published": "Thu, 24 Dec 2026 18:18:08 +0000",
-          "summary": "<p><img src=\"https://www.connectcre.com/wp-content/uploads/2026/12/1111Touhy.png\" /></p>\n<p>Lee &#38; Associates of Illinois is pleased to announce the sale of 1111 E. Touhy Avenue, a 151,189-square-foot, five-story office building in the O\u2019Hare submarket of suburban Chicago. The property sold for $\u2026",
+          "title": "Prologis Purchases 85K-SF Industrial Portfolio Near LAX",
+          "link": "https://www.connectcre.com/stories/prologis-purchases-85k-sf-industrial-portfolio-near-lax/",
+          "published": "Thu, 24 Dec 2026 18:09:55 +0000",
+          "summary": "<p><img src=\"https://www.connectcre.com/wp-content/uploads/2026/12/9000-Bellanca-LA_1600x900.jpg\" /></p>\n<p>Prologis has acquired Aviation Logistics Center, an 85,000-square-foot industrial portfolio near Los Angeles International Airport, from Hackman Capital Partners. The price was not disclosed. \u2026",
           "is_signal": true
         },
         {
@@ -8479,10 +8512,32 @@
           "company": null,
           "source": "Connect CRE",
           "category": "netlease",
-          "title": "Prologis Purchases 85K-SF Industrial Portfolio Near LAX",
-          "link": "https://www.connectcre.com/stories/prologis-purchases-85k-sf-industrial-portfolio-near-lax/",
-          "published": "Thu, 24 Dec 2026 18:09:55 +0000",
-          "summary": "<p><img src=\"https://www.connectcre.com/wp-content/uploads/2026/12/9000-Bellanca-LA_1600x900.jpg\" /></p>\n<p>Prologis has acquired Aviation Logistics Center, an 85,000-square-foot industrial portfolio near Los Angeles International Airport, from Hackman Capital Partners. The price was not disclosed. \u2026",
+          "title": "Weidner Pays $96.3M for Seattle Apartment Tower, 26% Below Prior Sale",
+          "link": "https://www.connectcre.com/stories/weidner-pays-96-3m-for-seattle-apartment-tower-26-below-prior-sale/",
+          "published": "Thu, 24 Dec 2026 17:58:59 +0000",
+          "summary": "<p><img src=\"https://www.connectcre.com/wp-content/uploads/2026/12/1915-Second-Ave-Seattle_907x510.jpg\" /></p>\n<p>Weidner Apartment Homes acquired Viktoria Apartments, a 249-unit luxury residential tower in Seattle\u2019s Belltown neighborhood, for $96.3 million ($386,747/unit). The property was sold by \u2026",
+          "is_signal": true
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Connect CRE",
+          "category": "netlease",
+          "title": "Pierce County Housing Authority Acquires 107-Unit Apartment Property for $17.94M",
+          "link": "https://www.connectcre.com/stories/pierce-county-housing-authority-acquires-107-unit-apartment-property-for-17-94m/",
+          "published": "Thu, 24 Dec 2026 17:56:53 +0000",
+          "summary": "<p><img src=\"https://www.connectcre.com/wp-content/uploads/2026/12/7515-44th-Street-West-Tacoma-WA_1600x900.jpg\" /></p>\n<p>Pierce County Housing Authority acquired Boulder Park, a 107-unit apartment community in University Place, WA, for $17.94 million. The purchase, which expands the authority\u2019s af\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Connect CRE",
+          "category": "netlease",
+          "title": "Fully Leased San Diego Retail Center Trades for $7.9M",
+          "link": "https://www.connectcre.com/stories/fully-leased-san-diego-retail-center-trades-for-7-9m/",
+          "published": "Thu, 24 Dec 2026 17:37:42 +0000",
+          "summary": "<p><img src=\"https://www.connectcre.com/wp-content/uploads/2026/12/6061-El-Cajon-Blvd-San-Diego_907x510.jpg\" /></p>\n<p>AZTEC A1 LLC acquired a fully leased, 20,790-square-foot retail center in San Diego from LOG Realty LLC for $7.9 million. The transaction works out to approximately $380 per square \u2026",
           "is_signal": true
         },
         {
@@ -8598,6 +8653,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Openstreetmap.org",
+          "category": "broad",
+          "title": "Carta abierta para Bremen.",
+          "link": "https://www.openstreetmap.org/user/Luna%20Delgado%203333/diary/409888",
+          "published": "2026-12-24T23:20:26Z",
+          "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
@@ -8692,17 +8758,6 @@
           "link": "https://biztoc.com/x/72011c87340d6e8a",
           "published": "2026-12-15T16:25:24Z",
           "summary": "3 Healthcare REITs That Turn Nursing Home Rent Into Retirement Income\nIncome investors nearing retirement want a yield that holds up when the economy turns, and three landlords in the nursing home industry are making a case for theirs. Sabra Health Care REIT \u2026",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Diario EL PAIS Uruguay",
-          "category": "broad",
-          "title": "Global Dairy Trade cerr\u00f3 con una baja del 3% en su segunda venta de diciembre",
-          "link": "https://rurales.elpais.com.uy/lecheria/global-dairy-trade-cerro-con-una-baja-del-3-en-su-segunda-venta-de-diciembre",
-          "published": "2026-12-15T15:52:25Z",
-          "summary": "La \u00faltima licitaci\u00f3n tradicional del a\u00f1o registr\u00f3 bajas en las leches en polvo, la manteca y el Cheddar, con un valor promedio general se ubic\u00f3 en US$ 3.902 por tonelada. El queso Mozzarella subi\u00f3 levemente.",
           "is_signal": false
         },
         {
@@ -9142,7 +9197,7 @@
           "prev_close": 189.05,
           "pct_change": 1.86,
           "market_cap": 20109699072,
-          "dividend_yield": 2.72,
+          "dividend_yield": 2.6,
           "fifty_two_week_high": 224.46,
           "fifty_two_week_low": 156.6,
           "next_earnings": "2027-03-01"
@@ -9154,7 +9209,7 @@
           "prev_close": 201.18,
           "pct_change": 1.55,
           "market_cap": 94742249472,
-          "dividend_yield": 3.65,
+          "dividend_yield": 3.5,
           "fifty_two_week_high": 204.29,
           "fifty_two_week_low": 160.06,
           "next_earnings": "2027-02-23"
@@ -9166,7 +9221,7 @@
           "prev_close": 90.51,
           "pct_change": 1.52,
           "market_cap": 39097466880,
-          "dividend_yield": 4.82,
+          "dividend_yield": 4.63,
           "fifty_two_week_high": 95.07,
           "fifty_two_week_low": 65.32,
           "next_earnings": "2027-02-03"
@@ -9234,6 +9289,17 @@
           "company": "American Tower",
           "source": "AMT",
           "category": "reit",
+          "title": "American Tower Stock Is Up 10 Days in a Row, Tying Its Longest Streak Ever",
+          "link": "https://247wallst.com/investing/2026/12/25/american-tower-stock-is-up-10-days-in-a-row-tying-its-longest-streak-ever/?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 17:43:39 +0000",
+          "summary": "A $525 million Dish settlement is landing just as this tower giant chases a record, yet the last three streaks this long all ended badly. What happens next may hinge on one Monday close and a rival's very different deal.",
+          "is_signal": true
+        },
+        {
+          "ticker": "AMT",
+          "company": "American Tower",
+          "source": "AMT",
+          "category": "reit",
           "title": "How a Roth IRA Could Protect Thousands in Annual Dividends From These 2 Tower REITs",
           "link": "https://247wallst.com/investing/2026/12/15/how-a-roth-ira-could-protect-thousands-in-annual-dividends-from-these-2-tower-reits/?.tsrc=rss",
           "published": "Tue, 15 Dec 2026 15:17:40 +0000",
@@ -9260,17 +9326,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/american-tower-amt-stock-may-110857528.html?.tsrc=rss",
           "published": "Sat, 12 Dec 2026 11:08:57 +0000",
           "summary": "American Tower has delivered mixed share returns in recent years, with the stock now around US$189, which puts fresh attention on whether that price still lines up with the cash the business is expected to generate. For investors watching this tower landlord, the key issue is whether its current mar\u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "AMT",
-          "company": "American Tower",
-          "source": "AMT",
-          "category": "reit",
-          "title": "American Tower (AMT) Could Be 17% Undervalued After Chair Change And Dividend Reaffirmed",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/american-tower-amt-could-17-100910876.html?.tsrc=rss",
-          "published": "Sat, 12 Dec 2026 10:09:10 +0000",
-          "summary": "American Tower (AMT) just paired a leadership shakeup with a cash decision that matters to income focused investors. The board named Kenneth R. Frank as chair and reaffirmed a quarterly dividend of $1.79 per share. American Tower\u2019s recent governance and dividend updates come after a mixed stretch fo\u2026",
           "is_signal": true
         },
         {
@@ -9322,6 +9377,17 @@
           "company": "Uniti Group",
           "source": "UNIT",
           "category": "reit",
+          "title": "Why Uniti Group (UNIT) Fell Even As Sales Rose",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-uniti-group-unit-fell-200833547.html?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 20:08:33 +0000",
+          "summary": "Uniti Group has just wrapped up a year packed with headlines, from a planned merger with Windstream to fresh concerns over heavy debt and refinancing. Investors who held Uniti Group over the past year are down 41.6%, including dividends. If you were weighing a position back on 24 December 2025, that\u2026",
+          "is_signal": true
+        },
+        {
+          "ticker": "UNIT",
+          "company": "Uniti Group",
+          "source": "UNIT",
+          "category": "reit",
           "title": "Uniti Group (UNIT) Stock Still Looks Undervalued As Shares Fell 75%",
           "link": "https://finance.yahoo.com/markets/stocks/articles/uniti-group-unit-stock-still-081124286.html?.tsrc=rss",
           "published": "Fri, 18 Dec 2026 08:11:24 +0000",
@@ -9351,15 +9417,59 @@
           "is_signal": true
         },
         {
-          "ticker": "UNIT",
-          "company": "Uniti Group",
-          "source": "UNIT",
-          "category": "reit",
-          "title": "Why Elliott Backed the Uniti (UNIT) and Windstream Merger",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-elliott-backed-uniti-unit-035820511.html?.tsrc=rss",
-          "published": "Fri, 04 Dec 2026 03:58:20 +0000",
-          "summary": "Uniti Group Inc. (NASDAQ:UNIT) holds seventh place in 10 Best Stocks to Buy for 2027 According to Billionaire Singer. Elliott Investment Management\u2019s November 16 filing put Paul Singer\u2019s holdings in focus as investors look toward 2027. The billionaire founded Elliott in 1977 after earning his law de\u2026",
+          "ticker": null,
+          "company": null,
+          "source": "Fierce Wireless",
+          "category": "towers",
+          "title": "<a href=\"https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other\" hreflang=\"en\">2026 in Review: SpaceX disrupts like no other</a>",
+          "link": "https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other",
+          "published": "Dec 23, 2026 11:53am",
+          "summary": "SpaceX started 2026 courting wireless carriers and ended it promising to take their customers.",
           "is_signal": true
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Fierce Wireless",
+          "category": "towers",
+          "title": "<a href=\"https://www.fierce-network.com/broadband/bead-once-so-promising-close-digital-divide-gets-weird-2026\" hreflang=\"en\">BEAD, once so promising to close the digital divide, gets weird in 2026</a>",
+          "link": "https://www.fierce-network.com/broadband/bead-once-so-promising-close-digital-divide-gets-weird-2026",
+          "published": "Dec 22, 2026 12:49pm",
+          "summary": "The year started with SpaceX complaining about BEAD performance requirements and ended with SpaceX calling for the cancellation of the BEAD program.",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Fierce Wireless",
+          "category": "towers",
+          "title": "<a href=\"https://www.fierce-network.com/wireless/opinion-ring-holidays-6-maybe-7-network-milestones\" hreflang=\"en\">Opinion: Ring in the holidays with 6 (maybe 7) network milestones</a>",
+          "link": "https://www.fierce-network.com/wireless/opinion-ring-holidays-6-maybe-7-network-milestones",
+          "published": "Dec 17, 2026 1:54pm",
+          "summary": "A misprinted phone number, a talking satellite, a Christmas broadcast from the moon and other holiday moments when the network brought holiday cheer.",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Fierce Wireless",
+          "category": "towers",
+          "title": "<a href=\"https://www.fierce-network.com/wireless/ast-spacemobile-wins-first-spot-big-3-jv\" hreflang=\"en\">AST SpaceMobile wins first spot with Big 3 JV</a>",
+          "link": "https://www.fierce-network.com/wireless/ast-spacemobile-wins-first-spot-big-3-jv",
+          "published": "Dec 22, 2026 1:40pm",
+          "summary": "The joint venture formed by AT&amp;T, T-Mobile and Verizon has agreed in principle to a new partnership with AST SpaceMobile as its first strategic direct-to-device (D2D) satellite partner.",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Fierce Wireless",
+          "category": "towers",
+          "title": "<a href=\"https://www.fierce-network.com/wireless/intel-bets-cpus-can-carry-ai-ran-while-nvidia-pushes-gpus\" hreflang=\"en\">Intel bets CPUs can carry AI-RAN while Nvidia pushes GPUs</a>",
+          "link": "https://www.fierce-network.com/wireless/intel-bets-cpus-can-carry-ai-ran-while-nvidia-pushes-gpus",
+          "published": "Dec 17, 2026 8:12pm",
+          "summary": "Intel says its Xeon CPUs can carry AI-RAN today, but can the vRAN leader hold off Nvidia and AMD?",
+          "is_signal": false
         },
         {
           "ticker": null,
@@ -9584,6 +9694,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Openstreetmap.org",
+          "category": "broad",
+          "title": "Carta abierta para Bremen.",
+          "link": "https://www.openstreetmap.org/user/Luna%20Delgado%203333/diary/409888",
+          "published": "2026-12-24T23:20:26Z",
+          "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
@@ -9678,17 +9799,6 @@
           "link": "https://biztoc.com/x/72011c87340d6e8a",
           "published": "2026-12-15T16:25:24Z",
           "summary": "3 Healthcare REITs That Turn Nursing Home Rent Into Retirement Income\nIncome investors nearing retirement want a yield that holds up when the economy turns, and three landlords in the nursing home industry are making a case for theirs. Sabra Health Care REIT \u2026",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Diario EL PAIS Uruguay",
-          "category": "broad",
-          "title": "Global Dairy Trade cerr\u00f3 con una baja del 3% en su segunda venta de diciembre",
-          "link": "https://rurales.elpais.com.uy/lecheria/global-dairy-trade-cerro-con-una-baja-del-3-en-su-segunda-venta-de-diciembre",
-          "published": "2026-12-15T15:52:25Z",
-          "summary": "La \u00faltima licitaci\u00f3n tradicional del a\u00f1o registr\u00f3 bajas en las leches en polvo, la manteca y el Cheddar, con un valor promedio general se ubic\u00f3 en US$ 3.902 por tonelada. El queso Mozzarella subi\u00f3 levemente.",
           "is_signal": false
         },
         {
@@ -10052,7 +10162,7 @@
           "prev_close": 63.24,
           "pct_change": 0.96,
           "market_cap": 11533937664,
-          "dividend_yield": 4.46,
+          "dividend_yield": 4.39,
           "fifty_two_week_high": 74.94,
           "fifty_two_week_low": 49.72,
           "next_earnings": "2027-01-26"
@@ -10064,7 +10174,7 @@
           "prev_close": 3.06,
           "pct_change": 0.65,
           "market_cap": 525328448,
-          "dividend_yield": 10.85,
+          "dividend_yield": 10.39,
           "fifty_two_week_high": 3.35,
           "fifty_two_week_low": 2.47,
           "next_earnings": "2027-02-03"
@@ -10076,7 +10186,7 @@
           "prev_close": 31.47,
           "pct_change": 1.11,
           "market_cap": 3686435328,
-          "dividend_yield": 4.06,
+          "dividend_yield": 4.02,
           "fifty_two_week_high": 38.9,
           "fifty_two_week_low": 27.06,
           "next_earnings": "2027-02-04"
@@ -10088,7 +10198,7 @@
           "prev_close": 29.77,
           "pct_change": 0.94,
           "market_cap": 4947000832,
-          "dividend_yield": 4.37,
+          "dividend_yield": 4.26,
           "fifty_two_week_high": 32.95,
           "fifty_two_week_low": 21.03,
           "next_earnings": "2027-02-04"
@@ -10100,7 +10210,7 @@
           "prev_close": 20.89,
           "pct_change": 0.38,
           "market_cap": 1027651776,
-          "dividend_yield": 8.77,
+          "dividend_yield": 8.58,
           "fifty_two_week_high": 25.96,
           "fifty_two_week_low": 20.25,
           "next_earnings": "2027-02-22"
@@ -10112,7 +10222,7 @@
           "prev_close": 5.53,
           "pct_change": -0.72,
           "market_cap": 1594345088,
-          "dividend_yield": 2.52,
+          "dividend_yield": 2.55,
           "fifty_two_week_high": 6.91,
           "fifty_two_week_low": 3.93,
           "next_earnings": "2027-02-23"
@@ -10122,7 +10232,7 @@
           "ticker": "FSP",
           "price": 0.36,
           "prev_close": 0.35,
-          "pct_change": 3.71,
+          "pct_change": 2.86,
           "market_cap": 37756252,
           "dividend_yield": 0,
           "fifty_two_week_high": 0.98,
@@ -10136,7 +10246,7 @@
           "prev_close": 28.64,
           "pct_change": 1.4,
           "market_cap": 3262137856,
-          "dividend_yield": 7.04,
+          "dividend_yield": 6.89,
           "fifty_two_week_high": 35.44,
           "fifty_two_week_low": 20.45,
           "next_earnings": "2027-02-09"
@@ -10160,7 +10270,7 @@
           "prev_close": 33.69,
           "pct_change": 1.22,
           "market_cap": 4004790784,
-          "dividend_yield": 6.48,
+          "dividend_yield": 6.33,
           "fifty_two_week_high": 40.85,
           "fifty_two_week_low": 27.36,
           "next_earnings": "2027-02-08"
@@ -10172,7 +10282,7 @@
           "prev_close": 2.55,
           "pct_change": 3.53,
           "market_cap": 150598048,
-          "dividend_yield": 3.35,
+          "dividend_yield": 3.03,
           "fifty_two_week_high": 3.05,
           "fifty_two_week_low": 1.89,
           "next_earnings": "2027-03-04"
@@ -10196,13 +10306,24 @@
           "prev_close": 52.29,
           "pct_change": 0.25,
           "market_cap": 4026822400,
-          "dividend_yield": 4.93,
+          "dividend_yield": 4.71,
           "fifty_two_week_high": 60.09,
           "fifty_two_week_low": 34.77,
           "next_earnings": "2027-01-27"
         }
       },
       "news": [
+        {
+          "ticker": "BXP",
+          "company": "BXP",
+          "source": "BXP",
+          "category": "reit",
+          "title": "Is BXP (BXP) Stock Reasonable Based On Future Cash Flow?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bxp-bxp-stock-reasonable-based-100537346.html?.tsrc=rss",
+          "published": "Fri, 25 Dec 2026 10:05:37 +0000",
+          "summary": "Boston Properties has delivered a mixed ride for shareholders over the past few years, and the question now is whether the current US$63.85 share price lines up with the cash the business is expected to generate. With the market already reacting over several timeframes, you need to know if BXP stock\u2026",
+          "is_signal": false
+        },
         {
           "ticker": "BXP",
           "company": "BXP",
@@ -10235,17 +10356,6 @@
           "published": "Thu, 03 Dec 2026 15:16:53 +0000",
           "summary": "Office towers are still half-empty in places, yet three landlords keep mailing quarterly checks. One slashed its payout, one faces a tenant exodus, and one has a mortgage reset looming. Which risks might your dividends be hiding?",
           "is_signal": true
-        },
-        {
-          "ticker": "BXP",
-          "company": "BXP",
-          "source": "BXP",
-          "category": "reit",
-          "title": "Boston Properties (BXP) Stock May Be Below Fair Value On Cash Flow",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/boston-properties-bxp-stock-may-181300449.html?.tsrc=rss",
-          "published": "Thu, 26 Nov 2026 18:13:00 +0000",
-          "summary": "Boston Properties, Inc. (BXP) has delivered a 31.2% share price gain over the past three years, yet the real question for you today is whether that market price lines up with the cash the business is expected to generate. With the stock last closing at US$64.02, the focus turns to what its cash flow\u2026",
-          "is_signal": false
         },
         {
           "ticker": "BDN",
@@ -10943,6 +11053,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Openstreetmap.org",
+          "category": "broad",
+          "title": "Carta abierta para Bremen.",
+          "link": "https://www.openstreetmap.org/user/Luna%20Delgado%203333/diary/409888",
+          "published": "2026-12-24T23:20:26Z",
+          "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
@@ -11037,17 +11158,6 @@
           "link": "https://biztoc.com/x/72011c87340d6e8a",
           "published": "2026-12-15T16:25:24Z",
           "summary": "3 Healthcare REITs That Turn Nursing Home Rent Into Retirement Income\nIncome investors nearing retirement want a yield that holds up when the economy turns, and three landlords in the nursing home industry are making a case for theirs. Sabra Health Care REIT \u2026",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Diario EL PAIS Uruguay",
-          "category": "broad",
-          "title": "Global Dairy Trade cerr\u00f3 con una baja del 3% en su segunda venta de diciembre",
-          "link": "https://rurales.elpais.com.uy/lecheria/global-dairy-trade-cerro-con-una-baja-del-3-en-su-segunda-venta-de-diciembre",
-          "published": "2026-12-15T15:52:25Z",
-          "summary": "La \u00faltima licitaci\u00f3n tradicional del a\u00f1o registr\u00f3 bajas en las leches en polvo, la manteca y el Cheddar, con un valor promedio general se ubic\u00f3 en US$ 3.902 por tonelada. El queso Mozzarella subi\u00f3 levemente.",
           "is_signal": false
         },
         {
@@ -11259,7 +11369,7 @@
           "prev_close": 39.63,
           "pct_change": 0.58,
           "market_cap": 10270245888,
-          "dividend_yield": 4.05,
+          "dividend_yield": 3.91,
           "fifty_two_week_high": 43.62,
           "fifty_two_week_low": 34.74,
           "next_earnings": "2027-02-18"
@@ -11271,7 +11381,7 @@
           "prev_close": 262.81,
           "pct_change": 1.52,
           "market_cap": 195734437888,
-          "dividend_yield": 1.34,
+          "dividend_yield": 1.27,
           "fifty_two_week_high": 266.83,
           "fifty_two_week_low": 181.47,
           "next_earnings": "2027-02-09"
@@ -11283,7 +11393,7 @@
           "prev_close": 91.75,
           "pct_change": 1.5,
           "market_cap": 49249005568,
-          "dividend_yield": 2.32,
+          "dividend_yield": 2.23,
           "fifty_two_week_high": 101.6,
           "fifty_two_week_low": 73.82,
           "next_earnings": "2027-02-03"
@@ -11295,7 +11405,7 @@
           "prev_close": 20.67,
           "pct_change": 1.55,
           "market_cap": 15239133184,
-          "dividend_yield": 6.12,
+          "dividend_yield": 5.81,
           "fifty_two_week_high": 22.95,
           "fifty_two_week_low": 15.7,
           "next_earnings": "2027-02-01"
@@ -11307,7 +11417,7 @@
           "prev_close": 65.04,
           "pct_change": 1.95,
           "market_cap": 15388456960,
-          "dividend_yield": 1.58,
+          "dividend_yield": 1.51,
           "fifty_two_week_high": 66.32,
           "fifty_two_week_low": 44.81,
           "next_earnings": "2027-02-25"
@@ -11319,7 +11429,7 @@
           "prev_close": 39.4,
           "pct_change": 1.93,
           "market_cap": 6994291200,
-          "dividend_yield": 7.31,
+          "dividend_yield": 7.17,
           "fifty_two_week_high": 59.76,
           "fifty_two_week_low": 37.4,
           "next_earnings": "2027-01-25"
@@ -11331,7 +11441,7 @@
           "prev_close": 20.8,
           "pct_change": 0.96,
           "market_cap": 7288690688,
-          "dividend_yield": 4.75,
+          "dividend_yield": 4.57,
           "fifty_two_week_high": 22.04,
           "fifty_two_week_low": 16.31,
           "next_earnings": "2027-02-11"
@@ -11343,7 +11453,7 @@
           "prev_close": 22.4,
           "pct_change": 1.12,
           "market_cap": 5933426688,
-          "dividend_yield": 5.47,
+          "dividend_yield": 5.3,
           "fifty_two_week_high": 22.77,
           "fifty_two_week_low": 17.54,
           "next_earnings": "2027-02-11"
@@ -11355,7 +11465,7 @@
           "prev_close": 64.89,
           "pct_change": 1.05,
           "market_cap": 3220171008,
-          "dividend_yield": 6.04,
+          "dividend_yield": 5.73,
           "fifty_two_week_high": 91.38,
           "fifty_two_week_low": 59.05,
           "next_earnings": "2027-02-25"
@@ -11367,7 +11477,7 @@
           "prev_close": 48.9,
           "pct_change": 0.76,
           "market_cap": 15679272960,
-          "dividend_yield": 5.67,
+          "dividend_yield": 5.52,
           "fifty_two_week_high": 52.39,
           "fifty_two_week_low": 42.18,
           "next_earnings": "2027-02-04"
@@ -11379,7 +11489,7 @@
           "prev_close": 44.42,
           "pct_change": 1.58,
           "market_cap": 2535367936,
-          "dividend_yield": 5.31,
+          "dividend_yield": 5.05,
           "fifty_two_week_high": 46.92,
           "fifty_two_week_low": 33.86,
           "next_earnings": "2027-02-23"
@@ -11403,7 +11513,7 @@
           "prev_close": 15.84,
           "pct_change": 0.25,
           "market_cap": 456381408,
-          "dividend_yield": 10.33,
+          "dividend_yield": 10.19,
           "fifty_two_week_high": 19.165,
           "fifty_two_week_low": 12.58,
           "next_earnings": "2027-02-16"
@@ -11415,7 +11525,7 @@
           "prev_close": 38.57,
           "pct_change": -0.03,
           "market_cap": 535972032,
-          "dividend_yield": 8.34,
+          "dividend_yield": 7.83,
           "fifty_two_week_high": 46.3,
           "fifty_two_week_low": 35.6,
           "next_earnings": "2027-02-24"
@@ -11427,7 +11537,7 @@
           "prev_close": 12.2,
           "pct_change": -2.95,
           "market_cap": 672823232,
-          "dividend_yield": 5.83,
+          "dividend_yield": 5.74,
           "fifty_two_week_high": 14.75,
           "fifty_two_week_low": 11.278,
           "next_earnings": "2027-02-18"
@@ -11439,7 +11549,7 @@
           "prev_close": 23.66,
           "pct_change": -1.1,
           "market_cap": 3885521152,
-          "dividend_yield": 14.25,
+          "dividend_yield": 13.68,
           "fifty_two_week_high": 32.595,
           "fifty_two_week_low": 21.07,
           "next_earnings": "2027-02-25"
@@ -11451,7 +11561,7 @@
           "prev_close": 278.26,
           "pct_change": 1.38,
           "market_cap": 19465453568,
-          "dividend_yield": 3.83,
+          "dividend_yield": 3.67,
           "fifty_two_week_high": 303.35,
           "fifty_two_week_low": 238.46,
           "next_earnings": "2027-02-03"
@@ -11463,7 +11573,7 @@
           "prev_close": 121.38,
           "pct_change": 1.78,
           "market_cap": 14691773440,
-          "dividend_yield": 5.21,
+          "dividend_yield": 4.97,
           "fifty_two_week_high": 144.41,
           "fifty_two_week_low": 111.71,
           "next_earnings": "2027-02-03"
@@ -11475,7 +11585,7 @@
           "prev_close": 37.97,
           "pct_change": 1.95,
           "market_cap": 14051295232,
-          "dividend_yield": 4.68,
+          "dividend_yield": 4.5,
           "fifty_two_week_high": 42.0,
           "fifty_two_week_low": 33.1,
           "next_earnings": "2027-02-10"
@@ -11487,7 +11597,7 @@
           "prev_close": 100.18,
           "pct_change": 1.58,
           "market_cap": 10183091200,
-          "dividend_yield": 4.35,
+          "dividend_yield": 4.17,
           "fifty_two_week_high": 119.81,
           "fifty_two_week_low": 94.9,
           "next_earnings": "2027-02-04"
@@ -11499,7 +11609,7 @@
           "prev_close": 15.78,
           "pct_change": 1.65,
           "market_cap": 3878654720,
-          "dividend_yield": 4.72,
+          "dividend_yield": 4.49,
           "fifty_two_week_high": 17.79,
           "fifty_two_week_low": 14.33,
           "next_earnings": "2027-02-10"
@@ -11511,7 +11621,7 @@
           "prev_close": 60.01,
           "pct_change": 1.68,
           "market_cap": 2105252480,
-          "dividend_yield": 5.3,
+          "dividend_yield": 5.05,
           "fifty_two_week_high": 69.61,
           "fifty_two_week_low": 52.0,
           "next_earnings": "2027-02-16"
@@ -11535,7 +11645,7 @@
           "prev_close": 16.26,
           "pct_change": 3.51,
           "market_cap": 868491968,
-          "dividend_yield": 13.87,
+          "dividend_yield": 12.6,
           "fifty_two_week_high": 31.935,
           "fifty_two_week_low": 13.83,
           "next_earnings": "2027-02-23"
@@ -11547,7 +11657,7 @@
           "prev_close": 33.74,
           "pct_change": 1.54,
           "market_cap": 13965504512,
-          "dividend_yield": 4.0,
+          "dividend_yield": 3.85,
           "fifty_two_week_high": 35.07,
           "fifty_two_week_low": 27.22,
           "next_earnings": "2027-02-18"
@@ -11559,7 +11669,7 @@
           "prev_close": 27.75,
           "pct_change": 1.95,
           "market_cap": 16361552896,
-          "dividend_yield": 4.57,
+          "dividend_yield": 4.38,
           "fifty_two_week_high": 30.893,
           "fifty_two_week_low": 24.25,
           "next_earnings": "2027-02-17"
@@ -11571,7 +11681,7 @@
           "prev_close": 123.32,
           "pct_change": 1.34,
           "market_cap": 15508500480,
-          "dividend_yield": 3.79,
+          "dividend_yield": 3.58,
           "fifty_two_week_high": 137.85,
           "fifty_two_week_low": 109.77,
           "next_earnings": "2027-02-23"
@@ -11580,10 +11690,10 @@
           "name": "Equity LifeStyle Properties",
           "ticker": "ELS",
           "price": 63.78,
-          "prev_close": 63.47,
-          "pct_change": 0.49,
+          "prev_close": 62.93,
+          "pct_change": 1.36,
           "market_cap": 12834571264,
-          "dividend_yield": 3.54,
+          "dividend_yield": 3.4,
           "fifty_two_week_high": 69.0,
           "fifty_two_week_low": 57.46,
           "next_earnings": "2027-01-27"
@@ -11595,7 +11705,7 @@
           "prev_close": 14.51,
           "pct_change": 1.1,
           "market_cap": 1257657472,
-          "dividend_yield": 6.36,
+          "dividend_yield": 6.14,
           "fifty_two_week_high": 16.77,
           "fifty_two_week_low": 13.81,
           "next_earnings": "2027-02-24"
@@ -11607,7 +11717,7 @@
           "prev_close": 63.32,
           "pct_change": -0.25,
           "market_cap": 15025778688,
-          "dividend_yield": 3.03,
+          "dividend_yield": 3.17,
           "fifty_two_week_high": 124.16,
           "fifty_two_week_low": 61.26,
           "next_earnings": "2027-03-11"
@@ -11631,7 +11741,7 @@
           "prev_close": 65.06,
           "pct_change": 0.61,
           "market_cap": 7184037376,
-          "dividend_yield": 3.6,
+          "dividend_yield": 3.48,
           "fifty_two_week_high": 78.94,
           "fifty_two_week_low": 57.95,
           "next_earnings": "2027-02-03"
@@ -11643,7 +11753,7 @@
           "prev_close": 131.7,
           "pct_change": 1.02,
           "market_cap": 129350926336,
-          "dividend_yield": 3.32,
+          "dividend_yield": 3.22,
           "fifty_two_week_high": 153.35,
           "fifty_two_week_low": 122.18,
           "next_earnings": "2027-01-21"
@@ -11655,7 +11765,7 @@
           "prev_close": 201.69,
           "pct_change": 0.74,
           "market_cap": 10926470144,
-          "dividend_yield": 3.56,
+          "dividend_yield": 3.45,
           "fifty_two_week_high": 226.71,
           "fifty_two_week_low": 176.7,
           "next_earnings": "2027-02-03"
@@ -11667,7 +11777,7 @@
           "prev_close": 37.13,
           "pct_change": 1.08,
           "market_cap": 8172577792,
-          "dividend_yield": 4.89,
+          "dividend_yield": 4.64,
           "fifty_two_week_high": 41.6,
           "fifty_two_week_low": 32.14,
           "next_earnings": "2027-02-03"
@@ -11679,7 +11789,7 @@
           "prev_close": 30.97,
           "pct_change": 1.84,
           "market_cap": 7846521856,
-          "dividend_yield": 7.06,
+          "dividend_yield": 6.75,
           "fifty_two_week_high": 45.75,
           "fifty_two_week_low": 29.155,
           "next_earnings": "2027-03-03"
@@ -11691,7 +11801,7 @@
           "prev_close": 57.16,
           "pct_change": 0.86,
           "market_cap": 7899421696,
-          "dividend_yield": 3.6,
+          "dividend_yield": 3.47,
           "fifty_two_week_high": 69.88,
           "fifty_two_week_low": 53.0,
           "next_earnings": "2027-02-10"
@@ -11703,7 +11813,7 @@
           "prev_close": 37.64,
           "pct_change": 0.72,
           "market_cap": 7459343360,
-          "dividend_yield": 4.24,
+          "dividend_yield": 4.09,
           "fifty_two_week_high": 42.61,
           "fifty_two_week_low": 35.14,
           "next_earnings": "2027-02-10"
@@ -11715,7 +11825,7 @@
           "prev_close": 15.8,
           "pct_change": 0.44,
           "market_cap": 4553077248,
-          "dividend_yield": 6.2,
+          "dividend_yield": 5.8,
           "fifty_two_week_high": 16.92,
           "fifty_two_week_low": 10.7,
           "next_earnings": "2027-02-18"
@@ -11727,7 +11837,7 @@
           "prev_close": 44.47,
           "pct_change": 1.01,
           "market_cap": 1238482944,
-          "dividend_yield": 17.29,
+          "dividend_yield": 16.92,
           "fifty_two_week_high": 65.38,
           "fifty_two_week_low": 42.45,
           "next_earnings": "2027-02-22"
@@ -11739,7 +11849,7 @@
           "prev_close": 6.18,
           "pct_change": 0.65,
           "market_cap": 416633216,
-          "dividend_yield": 4.74,
+          "dividend_yield": 4.82,
           "fifty_two_week_high": 9.43,
           "fifty_two_week_low": 5.13,
           "next_earnings": "2027-02-17"
@@ -11751,7 +11861,7 @@
           "prev_close": 22.78,
           "pct_change": 0.53,
           "market_cap": 6756814336,
-          "dividend_yield": 2.92,
+          "dividend_yield": 2.97,
           "fifty_two_week_high": 26.68,
           "fifty_two_week_low": 17.62,
           "next_earnings": "2027-02-18"
@@ -11763,7 +11873,7 @@
           "prev_close": 222.38,
           "pct_change": 0.56,
           "market_cap": 84647813120,
-          "dividend_yield": 4.15,
+          "dividend_yield": 4.11,
           "fifty_two_week_high": 238.5,
           "fifty_two_week_low": 177.88,
           "next_earnings": "2027-02-01"
@@ -11775,7 +11885,7 @@
           "prev_close": 45.68,
           "pct_change": 0.66,
           "market_cap": 1422657408,
-          "dividend_yield": 5.13,
+          "dividend_yield": 5.44,
           "fifty_two_week_high": 60.4,
           "fifty_two_week_low": 34.1,
           "next_earnings": "2027-02-11"
@@ -11787,7 +11897,7 @@
           "prev_close": 24.85,
           "pct_change": 0.76,
           "market_cap": 16638795776,
-          "dividend_yield": 4.57,
+          "dividend_yield": 4.47,
           "fifty_two_week_high": 26.65,
           "fifty_two_week_low": 19.97,
           "next_earnings": "2027-02-11"
@@ -11799,7 +11909,7 @@
           "prev_close": 72.95,
           "pct_change": 0.85,
           "market_cap": 13754887168,
-          "dividend_yield": 4.38,
+          "dividend_yield": 4.35,
           "fifty_two_week_high": 83.66,
           "fifty_two_week_low": 67.35,
           "next_earnings": "2027-02-04"
@@ -11811,7 +11921,7 @@
           "prev_close": 109.49,
           "pct_change": 0.83,
           "market_cap": 9554895872,
-          "dividend_yield": 4.26,
+          "dividend_yield": 4.2,
           "fifty_two_week_high": 128.21,
           "fifty_two_week_low": 98.33,
           "next_earnings": "2027-02-12"
@@ -11823,7 +11933,7 @@
           "prev_close": 29.62,
           "pct_change": 0.44,
           "market_cap": 9129451520,
-          "dividend_yield": 4.47,
+          "dividend_yield": 4.44,
           "fifty_two_week_high": 32.86,
           "fifty_two_week_low": 25.4,
           "next_earnings": "2027-02-03"
@@ -11835,7 +11945,7 @@
           "prev_close": 24.17,
           "pct_change": 0.54,
           "market_cap": 4939569152,
-          "dividend_yield": 4.82,
+          "dividend_yield": 4.77,
           "fifty_two_week_high": 29.92,
           "fifty_two_week_low": 22.58,
           "next_earnings": "2027-02-16"
@@ -11847,7 +11957,7 @@
           "prev_close": 39.67,
           "pct_change": 0.63,
           "market_cap": 5644687872,
-          "dividend_yield": 3.54,
+          "dividend_yield": 3.46,
           "fifty_two_week_high": 44.375,
           "fifty_two_week_low": 34.575,
           "next_earnings": "2027-02-04"
@@ -11859,7 +11969,7 @@
           "prev_close": 36.99,
           "pct_change": 0.27,
           "market_cap": 4433674752,
-          "dividend_yield": 3.41,
+          "dividend_yield": 3.37,
           "fifty_two_week_high": 42.53,
           "fifty_two_week_low": 31.13,
           "next_earnings": "2027-02-23"
@@ -11871,7 +11981,7 @@
           "prev_close": 19.91,
           "pct_change": 0.9,
           "market_cap": 2945349888,
-          "dividend_yield": 4.11,
+          "dividend_yield": 3.98,
           "fifty_two_week_high": 23.03,
           "fifty_two_week_low": 17.96,
           "next_earnings": "2027-02-09"
@@ -11883,7 +11993,7 @@
           "prev_close": 29.36,
           "pct_change": 1.29,
           "market_cap": 3611155456,
-          "dividend_yield": 2.28,
+          "dividend_yield": 2.29,
           "fifty_two_week_high": 32.15,
           "fifty_two_week_low": 22.84,
           "next_earnings": "2027-02-08"
@@ -11895,7 +12005,7 @@
           "prev_close": 19.91,
           "pct_change": 1.05,
           "market_cap": 2770155520,
-          "dividend_yield": 4.24,
+          "dividend_yield": 4.18,
           "fifty_two_week_high": 24.11,
           "fifty_two_week_low": 18.495,
           "next_earnings": "2027-02-17"
@@ -11907,7 +12017,7 @@
           "prev_close": 30.56,
           "pct_change": 0.62,
           "market_cap": 2397836800,
-          "dividend_yield": 3.33,
+          "dividend_yield": 3.25,
           "fifty_two_week_high": 37.22,
           "fifty_two_week_low": 27.75,
           "next_earnings": "2027-02-09"
@@ -11919,7 +12029,7 @@
           "prev_close": 20.03,
           "pct_change": -0.9,
           "market_cap": 1964573696,
-          "dividend_yield": 2.77,
+          "dividend_yield": 2.82,
           "fifty_two_week_high": 22.71,
           "fifty_two_week_low": 13.915,
           "next_earnings": "2027-02-23"
@@ -11943,7 +12053,7 @@
           "prev_close": 129.34,
           "pct_change": -0.36,
           "market_cap": 8890716160,
-          "dividend_yield": 3.74,
+          "dividend_yield": 3.88,
           "fifty_two_week_high": 142.66,
           "fifty_two_week_low": 89.6,
           "next_earnings": "2027-02-22"
@@ -11955,7 +12065,7 @@
           "prev_close": 18.64,
           "pct_change": -0.38,
           "market_cap": 4384425472,
-          "dividend_yield": 5.1,
+          "dividend_yield": 5.17,
           "fifty_two_week_high": 20.555,
           "fifty_two_week_low": 11.355,
           "next_earnings": "2027-02-22"
@@ -11967,7 +12077,7 @@
           "prev_close": 16.1,
           "pct_change": 0.06,
           "market_cap": 3255543296,
-          "dividend_yield": 6.12,
+          "dividend_yield": 6.21,
           "fifty_two_week_high": 17.52,
           "fifty_two_week_low": 10.14,
           "next_earnings": "2027-02-24"
@@ -11979,7 +12089,7 @@
           "prev_close": 14.04,
           "pct_change": -0.21,
           "market_cap": 2876815104,
-          "dividend_yield": 4.47,
+          "dividend_yield": 4.57,
           "fifty_two_week_high": 15.17,
           "fifty_two_week_low": 8.9,
           "next_earnings": "2027-02-24"
@@ -11991,7 +12101,7 @@
           "prev_close": 12.07,
           "pct_change": 0.33,
           "market_cap": 2138323840,
-          "dividend_yield": 2.9,
+          "dividend_yield": 2.97,
           "fifty_two_week_high": 13.74,
           "fifty_two_week_low": 8.69,
           "next_earnings": "2027-02-25"
@@ -12015,7 +12125,7 @@
           "prev_close": 11.68,
           "pct_change": 0.51,
           "market_cap": 1797483136,
-          "dividend_yield": 4.99,
+          "dividend_yield": 5.11,
           "fifty_two_week_high": 13.4,
           "fifty_two_week_low": 7.15,
           "next_earnings": "2027-02-25"
@@ -12027,7 +12137,7 @@
           "prev_close": 6.9,
           "pct_change": -1.16,
           "market_cap": 1013236736,
-          "dividend_yield": 4.55,
+          "dividend_yield": 4.69,
           "fifty_two_week_high": 7.53,
           "fifty_two_week_low": 3.98,
           "next_earnings": "2027-02-25"
@@ -12039,7 +12149,7 @@
           "prev_close": 12.78,
           "pct_change": 0.23,
           "market_cap": 634575424,
-          "dividend_yield": 3.04,
+          "dividend_yield": 3.12,
           "fifty_two_week_high": 16.61,
           "fifty_two_week_low": 6.69,
           "next_earnings": "2027-02-24"
@@ -12051,7 +12161,7 @@
           "prev_close": 28.68,
           "pct_change": 1.08,
           "market_cap": 6402386944,
-          "dividend_yield": 4.71,
+          "dividend_yield": 4.55,
           "fifty_two_week_high": 34.73,
           "fifty_two_week_low": 24.62,
           "next_earnings": "2027-02-10"
@@ -12063,7 +12173,7 @@
           "prev_close": 59.1,
           "pct_change": 1.4,
           "market_cap": 57153974272,
-          "dividend_yield": 5.62,
+          "dividend_yield": 5.5,
           "fifty_two_week_high": 67.94,
           "fifty_two_week_low": 53.15,
           "next_earnings": "2027-02-23"
@@ -12075,7 +12185,7 @@
           "prev_close": 41.31,
           "pct_change": 0.87,
           "market_cap": 8081893376,
-          "dividend_yield": 6.17,
+          "dividend_yield": 5.95,
           "fifty_two_week_high": 50.0,
           "fifty_two_week_low": 39.15,
           "next_earnings": "2027-02-11"
@@ -12087,7 +12197,7 @@
           "prev_close": 73.1,
           "pct_change": 1.31,
           "market_cap": 9661026304,
-          "dividend_yield": 4.56,
+          "dividend_yield": 4.39,
           "fifty_two_week_high": 82.08,
           "fifty_two_week_low": 64.34,
           "next_earnings": "2027-02-09"
@@ -12099,7 +12209,7 @@
           "prev_close": 22.71,
           "pct_change": 0.92,
           "market_cap": 2518242560,
-          "dividend_yield": 6.76,
+          "dividend_yield": 6.62,
           "fifty_two_week_high": 26.86,
           "fifty_two_week_low": 20.86,
           "next_earnings": "2027-02-10"
@@ -12108,10 +12218,10 @@
           "name": "Getty Realty",
           "ticker": "GTY",
           "price": 28.16,
-          "prev_close": 28.37,
-          "pct_change": -0.74,
+          "prev_close": 27.87,
+          "pct_change": 1.04,
           "market_cap": 1890203776,
-          "dividend_yield": 7.24,
+          "dividend_yield": 7.1,
           "fifty_two_week_high": 36.83,
           "fifty_two_week_low": 27.08,
           "next_earnings": "2027-02-10"
@@ -12123,7 +12233,7 @@
           "prev_close": 19.08,
           "pct_change": 1.42,
           "market_cap": 2438789376,
-          "dividend_yield": 4.82,
+          "dividend_yield": 4.65,
           "fifty_two_week_high": 22.47,
           "fifty_two_week_low": 16.18,
           "next_earnings": "2027-02-09"
@@ -12135,7 +12245,7 @@
           "prev_close": 65.61,
           "pct_change": 1.08,
           "market_cap": 15261458432,
-          "dividend_yield": 5.98,
+          "dividend_yield": 5.79,
           "fifty_two_week_high": 77.22,
           "fifty_two_week_low": 62.19,
           "next_earnings": "2027-02-09"
@@ -12147,7 +12257,7 @@
           "prev_close": 23.77,
           "pct_change": 1.35,
           "market_cap": 26525151232,
-          "dividend_yield": 7.8,
+          "dividend_yield": 7.64,
           "fifty_two_week_high": 30.485,
           "fifty_two_week_low": 22.425,
           "next_earnings": "2027-02-24"
@@ -12159,7 +12269,7 @@
           "prev_close": 37.27,
           "pct_change": 1.18,
           "market_cap": 11290238976,
-          "dividend_yield": 8.78,
+          "dividend_yield": 8.7,
           "fifty_two_week_high": 49.95,
           "fifty_two_week_low": 35.905,
           "next_earnings": "2027-02-18"
@@ -12171,7 +12281,7 @@
           "prev_close": 189.05,
           "pct_change": 1.86,
           "market_cap": 20109699072,
-          "dividend_yield": 2.72,
+          "dividend_yield": 2.6,
           "fifty_two_week_high": 224.46,
           "fifty_two_week_low": 156.6,
           "next_earnings": "2027-03-01"
@@ -12183,7 +12293,7 @@
           "prev_close": 201.18,
           "pct_change": 1.55,
           "market_cap": 94742249472,
-          "dividend_yield": 3.65,
+          "dividend_yield": 3.5,
           "fifty_two_week_high": 204.29,
           "fifty_two_week_low": 160.06,
           "next_earnings": "2027-02-23"
@@ -12195,7 +12305,7 @@
           "prev_close": 90.51,
           "pct_change": 1.52,
           "market_cap": 39097466880,
-          "dividend_yield": 4.82,
+          "dividend_yield": 4.63,
           "fifty_two_week_high": 95.07,
           "fifty_two_week_low": 65.32,
           "next_earnings": "2027-02-03"
@@ -12219,7 +12329,7 @@
           "prev_close": 63.24,
           "pct_change": 0.96,
           "market_cap": 11533937664,
-          "dividend_yield": 4.46,
+          "dividend_yield": 4.39,
           "fifty_two_week_high": 74.94,
           "fifty_two_week_low": 49.72,
           "next_earnings": "2027-01-26"
@@ -12231,7 +12341,7 @@
           "prev_close": 3.06,
           "pct_change": 0.65,
           "market_cap": 525328448,
-          "dividend_yield": 10.85,
+          "dividend_yield": 10.39,
           "fifty_two_week_high": 3.35,
           "fifty_two_week_low": 2.47,
           "next_earnings": "2027-02-03"
@@ -12243,7 +12353,7 @@
           "prev_close": 31.47,
           "pct_change": 1.11,
           "market_cap": 3686435328,
-          "dividend_yield": 4.06,
+          "dividend_yield": 4.02,
           "fifty_two_week_high": 38.9,
           "fifty_two_week_low": 27.06,
           "next_earnings": "2027-02-04"
@@ -12255,7 +12365,7 @@
           "prev_close": 29.77,
           "pct_change": 0.94,
           "market_cap": 4947000832,
-          "dividend_yield": 4.37,
+          "dividend_yield": 4.26,
           "fifty_two_week_high": 32.95,
           "fifty_two_week_low": 21.03,
           "next_earnings": "2027-02-04"
@@ -12267,7 +12377,7 @@
           "prev_close": 20.89,
           "pct_change": 0.38,
           "market_cap": 1027651776,
-          "dividend_yield": 8.77,
+          "dividend_yield": 8.58,
           "fifty_two_week_high": 25.96,
           "fifty_two_week_low": 20.25,
           "next_earnings": "2027-02-22"
@@ -12279,7 +12389,7 @@
           "prev_close": 5.53,
           "pct_change": -0.72,
           "market_cap": 1594345088,
-          "dividend_yield": 2.52,
+          "dividend_yield": 2.55,
           "fifty_two_week_high": 6.91,
           "fifty_two_week_low": 3.93,
           "next_earnings": "2027-02-23"
@@ -12289,7 +12399,7 @@
           "ticker": "FSP",
           "price": 0.36,
           "prev_close": 0.35,
-          "pct_change": 3.71,
+          "pct_change": 2.86,
           "market_cap": 37756252,
           "dividend_yield": 0,
           "fifty_two_week_high": 0.98,
@@ -12303,7 +12413,7 @@
           "prev_close": 28.64,
           "pct_change": 1.4,
           "market_cap": 3262137856,
-          "dividend_yield": 7.04,
+          "dividend_yield": 6.89,
           "fifty_two_week_high": 35.44,
           "fifty_two_week_low": 20.45,
           "next_earnings": "2027-02-09"
@@ -12327,7 +12437,7 @@
           "prev_close": 33.69,
           "pct_change": 1.22,
           "market_cap": 4004790784,
-          "dividend_yield": 6.48,
+          "dividend_yield": 6.33,
           "fifty_two_week_high": 40.85,
           "fifty_two_week_low": 27.36,
           "next_earnings": "2027-02-08"
@@ -12339,7 +12449,7 @@
           "prev_close": 2.55,
           "pct_change": 3.53,
           "market_cap": 150598048,
-          "dividend_yield": 3.35,
+          "dividend_yield": 3.03,
           "fifty_two_week_high": 3.05,
           "fifty_two_week_low": 1.89,
           "next_earnings": "2027-03-04"
@@ -12363,7 +12473,7 @@
           "prev_close": 52.29,
           "pct_change": 0.25,
           "market_cap": 4026822400,
-          "dividend_yield": 4.93,
+          "dividend_yield": 4.71,
           "fifty_two_week_high": 60.09,
           "fifty_two_week_low": 34.77,
           "next_earnings": "2027-01-27"
@@ -12495,7 +12605,7 @@
           "count": 15
         },
         "housing": {
-          "avg_change": 1.32,
+          "avg_change": 1.38,
           "best": {
             "ticker": "NXRT",
             "pct": 3.51
@@ -12543,14 +12653,14 @@
           "count": 11
         },
         "netlease": {
-          "avg_change": 0.99,
+          "avg_change": 1.16,
           "best": {
             "ticker": "NTST",
             "pct": 1.42
           },
           "worst": {
-            "ticker": "GTY",
-            "pct": -0.74
+            "ticker": "NNN",
+            "pct": 0.87
           },
           "count": 10
         },
@@ -12567,10 +12677,10 @@
           "count": 4
         },
         "office": {
-          "avg_change": 1.1,
+          "avg_change": 1.04,
           "best": {
-            "ticker": "FSP",
-            "pct": 3.71
+            "ticker": "ONL",
+            "pct": 3.53
           },
           "worst": {
             "ticker": "ESRT",
@@ -12581,25 +12691,13 @@
       },
       "top_gainers": [
         {
-          "name": "Franklin Street Properties Corp.",
-          "ticker": "FSP",
-          "price": 0.36,
-          "prev_close": 0.35,
-          "pct_change": 3.71,
-          "market_cap": 37756252,
-          "dividend_yield": 0,
-          "fifty_two_week_high": 0.98,
-          "fifty_two_week_low": 0.3,
-          "next_earnings": "2027-02-10"
-        },
-        {
           "name": "Orion Properties Inc.",
           "ticker": "ONL",
           "price": 2.64,
           "prev_close": 2.55,
           "pct_change": 3.53,
           "market_cap": 150598048,
-          "dividend_yield": 3.35,
+          "dividend_yield": 3.03,
           "fifty_two_week_high": 3.05,
           "fifty_two_week_low": 1.89,
           "next_earnings": "2027-03-04"
@@ -12611,10 +12709,22 @@
           "prev_close": 16.26,
           "pct_change": 3.51,
           "market_cap": 868491968,
-          "dividend_yield": 13.87,
+          "dividend_yield": 12.6,
           "fifty_two_week_high": 31.935,
           "fifty_two_week_low": 13.83,
           "next_earnings": "2027-02-23"
+        },
+        {
+          "name": "Franklin Street Properties Corp.",
+          "ticker": "FSP",
+          "price": 0.36,
+          "prev_close": 0.35,
+          "pct_change": 2.86,
+          "market_cap": 37756252,
+          "dividend_yield": 0,
+          "fifty_two_week_high": 0.98,
+          "fifty_two_week_low": 0.3,
+          "next_earnings": "2027-02-10"
         },
         {
           "name": "American Healthcare REIT",
@@ -12623,7 +12733,7 @@
           "prev_close": 65.04,
           "pct_change": 1.95,
           "market_cap": 15388456960,
-          "dividend_yield": 1.58,
+          "dividend_yield": 1.51,
           "fifty_two_week_high": 66.32,
           "fifty_two_week_low": 44.81,
           "next_earnings": "2027-02-25"
@@ -12635,7 +12745,7 @@
           "prev_close": 37.97,
           "pct_change": 1.95,
           "market_cap": 14051295232,
-          "dividend_yield": 4.68,
+          "dividend_yield": 4.5,
           "fifty_two_week_high": 42.0,
           "fifty_two_week_low": 33.1,
           "next_earnings": "2027-02-10"
@@ -12649,7 +12759,7 @@
           "prev_close": 12.2,
           "pct_change": -2.95,
           "market_cap": 672823232,
-          "dividend_yield": 5.83,
+          "dividend_yield": 5.74,
           "fifty_two_week_high": 14.75,
           "fifty_two_week_low": 11.278,
           "next_earnings": "2027-02-18"
@@ -12661,7 +12771,7 @@
           "prev_close": 6.9,
           "pct_change": -1.16,
           "market_cap": 1013236736,
-          "dividend_yield": 4.55,
+          "dividend_yield": 4.69,
           "fifty_two_week_high": 7.53,
           "fifty_two_week_low": 3.98,
           "next_earnings": "2027-02-25"
@@ -12673,7 +12783,7 @@
           "prev_close": 23.66,
           "pct_change": -1.1,
           "market_cap": 3885521152,
-          "dividend_yield": 14.25,
+          "dividend_yield": 13.68,
           "fifty_two_week_high": 32.595,
           "fifty_two_week_low": 21.07,
           "next_earnings": "2027-02-25"
@@ -12685,22 +12795,22 @@
           "prev_close": 20.03,
           "pct_change": -0.9,
           "market_cap": 1964573696,
-          "dividend_yield": 2.77,
+          "dividend_yield": 2.82,
           "fifty_two_week_high": 22.71,
           "fifty_two_week_low": 13.915,
           "next_earnings": "2027-02-23"
         },
         {
-          "name": "Getty Realty",
-          "ticker": "GTY",
-          "price": 28.16,
-          "prev_close": 28.37,
-          "pct_change": -0.74,
-          "market_cap": 1890203776,
-          "dividend_yield": 7.24,
-          "fifty_two_week_high": 36.83,
-          "fifty_two_week_low": 27.08,
-          "next_earnings": "2027-02-10"
+          "name": "Empire State Realty Trust",
+          "ticker": "ESRT",
+          "price": 5.49,
+          "prev_close": 5.53,
+          "pct_change": -0.72,
+          "market_cap": 1594345088,
+          "dividend_yield": 2.55,
+          "fifty_two_week_high": 6.91,
+          "fifty_two_week_low": 3.93,
+          "next_earnings": "2027-02-23"
         }
       ],
       "narrative": null,
