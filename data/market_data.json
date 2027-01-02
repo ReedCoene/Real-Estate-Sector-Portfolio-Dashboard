@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T01:32:43.330556+00:00",
+  "last_updated": "2027-01-02T01:29:13.962450+00:00",
   "market_date": "January 01, 2027",
   "sectors": {
     "healthcare": {
@@ -8,11 +8,11 @@
         "CTRE": {
           "name": "CareTrust REIT",
           "ticker": "CTRE",
-          "price": 38.9,
-          "prev_close": 39.24,
-          "pct_change": -0.87,
+          "price": 37.95,
+          "prev_close": 38.51,
+          "pct_change": -1.45,
           "market_cap": 9778119680,
-          "dividend_yield": 4.01,
+          "dividend_yield": 4.11,
           "fifty_two_week_high": 43.62,
           "fifty_two_week_low": 34.74,
           "next_earnings": "2027-02-18"
@@ -20,11 +20,11 @@
         "WELL": {
           "name": "Welltower",
           "ticker": "WELL",
-          "price": 261.72,
-          "prev_close": 263.08,
-          "pct_change": -0.52,
+          "price": 257.01,
+          "prev_close": 261.72,
+          "pct_change": -1.8,
           "market_cap": 188545073152,
-          "dividend_yield": 1.3,
+          "dividend_yield": 1.32,
           "fifty_two_week_high": 267.67,
           "fifty_two_week_low": 181.47,
           "next_earnings": "2027-02-09"
@@ -32,11 +32,11 @@
         "VTR": {
           "name": "Ventas",
           "ticker": "VTR",
-          "price": 91.25,
-          "prev_close": 92.23,
-          "pct_change": -1.06,
+          "price": 89.39,
+          "prev_close": 90.73,
+          "pct_change": -1.48,
           "market_cap": 47271219200,
-          "dividend_yield": 2.28,
+          "dividend_yield": 2.33,
           "fifty_two_week_high": 101.6,
           "fifty_two_week_low": 73.82,
           "next_earnings": "2027-02-03"
@@ -44,11 +44,11 @@
         "DOC": {
           "name": "Healthpeak Properties",
           "ticker": "DOC",
-          "price": 20.55,
-          "prev_close": 20.77,
-          "pct_change": -1.06,
+          "price": 20.08,
+          "prev_close": 20.55,
+          "pct_change": -2.29,
           "market_cap": 14578456576,
-          "dividend_yield": 5.94,
+          "dividend_yield": 6.08,
           "fifty_two_week_high": 22.95,
           "fifty_two_week_low": 15.7,
           "next_earnings": "2027-02-01"
@@ -56,11 +56,11 @@
         "AHR": {
           "name": "American Healthcare REIT",
           "ticker": "AHR",
-          "price": 64.67,
-          "prev_close": 65.61,
-          "pct_change": -1.43,
+          "price": 63.63,
+          "prev_close": 64.42,
+          "pct_change": -1.23,
           "market_cap": 14766514176,
-          "dividend_yield": 1.55,
+          "dividend_yield": 1.57,
           "fifty_two_week_high": 66.74,
           "fifty_two_week_low": 44.81,
           "next_earnings": "2027-02-25"
@@ -68,11 +68,11 @@
         "ARE": {
           "name": "Alexandria Real Estate Equities",
           "ticker": "ARE",
-          "price": 39.9,
-          "prev_close": 40.24,
-          "pct_change": -0.84,
+          "price": 37.94,
+          "prev_close": 39.18,
+          "pct_change": -3.16,
           "market_cap": 6607654400,
-          "dividend_yield": 7.22,
+          "dividend_yield": 7.59,
           "fifty_two_week_high": 59.76,
           "fifty_two_week_low": 37.4,
           "next_earnings": "2027-01-25"
@@ -80,11 +80,11 @@
         "HR": {
           "name": "Healthcare Realty Trust",
           "ticker": "HR",
-          "price": 20.65,
-          "prev_close": 20.9,
-          "pct_change": -1.2,
+          "price": 20.41,
+          "prev_close": 20.65,
+          "pct_change": -1.16,
           "market_cap": 7083913216,
-          "dividend_yield": 4.65,
+          "dividend_yield": 4.7,
           "fifty_two_week_high": 22.04,
           "fifty_two_week_low": 16.31,
           "next_earnings": "2027-02-11"
@@ -92,11 +92,11 @@
         "SBRA": {
           "name": "Sabra Health Care REIT",
           "ticker": "SBRA",
-          "price": 22.03,
-          "prev_close": 22.24,
-          "pct_change": -0.94,
+          "price": 21.68,
+          "prev_close": 22.03,
+          "pct_change": -1.59,
           "market_cap": 5679324672,
-          "dividend_yield": 5.45,
+          "dividend_yield": 5.54,
           "fifty_two_week_high": 22.87,
           "fifty_two_week_low": 17.54,
           "next_earnings": "2027-02-11"
@@ -104,11 +104,11 @@
         "NHI": {
           "name": "National Health Investors",
           "ticker": "NHI",
-          "price": 64.37,
-          "prev_close": 64.63,
-          "pct_change": -0.4,
+          "price": 62.48,
+          "prev_close": 63.43,
+          "pct_change": -1.5,
           "market_cap": 3068419840,
-          "dividend_yield": 5.84,
+          "dividend_yield": 6.02,
           "fifty_two_week_high": 91.38,
           "fifty_two_week_low": 59.05,
           "next_earnings": "2027-02-25"
@@ -116,11 +116,11 @@
         "OHI": {
           "name": "Omega Healthcare Investors",
           "ticker": "OHI",
-          "price": 47.78,
-          "prev_close": 48.28,
-          "pct_change": -1.04,
+          "price": 47.34,
+          "prev_close": 47.78,
+          "pct_change": -0.92,
           "market_cap": 15065085952,
-          "dividend_yield": 5.69,
+          "dividend_yield": 5.75,
           "fifty_two_week_high": 52.39,
           "fifty_two_week_low": 42.18,
           "next_earnings": "2027-02-04"
@@ -128,11 +128,11 @@
         "LTC": {
           "name": "LTC Properties",
           "ticker": "LTC",
-          "price": 44.22,
-          "prev_close": 44.9,
-          "pct_change": -1.51,
+          "price": 43.31,
+          "prev_close": 44.22,
+          "pct_change": -2.06,
           "market_cap": 2433661184,
-          "dividend_yield": 5.16,
+          "dividend_yield": 5.26,
           "fifty_two_week_high": 46.92,
           "fifty_two_week_low": 33.86,
           "next_earnings": "2027-02-23"
@@ -140,9 +140,9 @@
         "DHC": {
           "name": "Diversified Healthcare Trust",
           "ticker": "DHC",
-          "price": 8.3,
-          "prev_close": 8.29,
-          "pct_change": 0.12,
+          "price": 8.06,
+          "prev_close": 8.3,
+          "pct_change": -2.89,
           "market_cap": 1954785024,
           "dividend_yield": 30,
           "fifty_two_week_high": 9.66,
@@ -152,11 +152,11 @@
         "CHCT": {
           "name": "Community Healthcare Trust",
           "ticker": "CHCT",
-          "price": 15.6,
-          "prev_close": 15.88,
-          "pct_change": -1.76,
+          "price": 15.26,
+          "prev_close": 15.6,
+          "pct_change": -2.18,
           "market_cap": 438563008,
-          "dividend_yield": 10.37,
+          "dividend_yield": 10.6,
           "fifty_two_week_high": 19.165,
           "fifty_two_week_low": 12.58,
           "next_earnings": "2027-02-16"
@@ -164,11 +164,11 @@
         "UHT": {
           "name": "Universal Health Realty Income Trust",
           "ticker": "UHT",
-          "price": 37.57,
-          "prev_close": 38.07,
-          "pct_change": -1.31,
+          "price": 36.75,
+          "prev_close": 37.57,
+          "pct_change": -2.18,
           "market_cap": 510813568,
-          "dividend_yield": 8.04,
+          "dividend_yield": 8.22,
           "fifty_two_week_high": 46.3,
           "fifty_two_week_low": 35.6,
           "next_earnings": "2027-02-24"
@@ -176,11 +176,11 @@
         "STRW": {
           "name": "Strawberry Fields REIT",
           "ticker": "STRW",
-          "price": 12.61,
-          "prev_close": 12.3,
-          "pct_change": 2.52,
+          "price": 12.19,
+          "prev_close": 12.61,
+          "pct_change": -3.33,
           "market_cap": 692712384,
-          "dividend_yield": 5.39,
+          "dividend_yield": 5.58,
           "fifty_two_week_high": 14.75,
           "fifty_two_week_low": 11.278,
           "next_earnings": "2027-02-18"
@@ -324,6 +324,17 @@
           "company": "Healthpeak Properties",
           "source": "DOC",
           "category": "reit",
+          "title": "A 65-Year-Old With $350,000 in Edison International, Clearway Energy and Healthpeak Collects $1,741 a Month in Dividends. How Safe Is Each Check?",
+          "link": "https://www.tikr.com/blog/a-65-year-old-with-350000-in-edison-international-clearway-energy-and-healthpeak-collects-1691-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-270101-m22j5ghw&.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 13:32:48 +0000",
+          "summary": "Key TakeawaysA hypothetical $350,000 portfolio split evenly across Edison International, Clearway Energy and Healthpeak Properties pays about $20,900 a year, or about $1,740 a month, a 6. 0% yield.",
+          "is_signal": true
+        },
+        {
+          "ticker": "DOC",
+          "company": "Healthpeak Properties",
+          "source": "DOC",
+          "category": "reit",
           "title": "Earnings Preview: What to Expect From Healthpeak Properties' Report",
           "link": "https://www.barchart.com/story/news/9492247/earnings-preview-what-to-expect-from-healthpeak-properties-report?.tsrc=rss",
           "published": "Thu, 31 Dec 2026 12:54:58 +0000",
@@ -350,17 +361,6 @@
           "link": "https://247wallst.com/investing/2026/12/29/this-monthly-dividend-stock-could-supplement-social-security-with-24000-a-year-in-passive-income/?.tsrc=rss",
           "published": "Tue, 29 Dec 2026 17:47:49 +0000",
           "summary": "A REIT that finally pays a true monthly check sounds like an easy retirement fix, but its dividend has not grown in years and a $1.4 billion debt wall looms. Is the paycheck safe, and what does a lower yield buy instead?",
-          "is_signal": true
-        },
-        {
-          "ticker": "DOC",
-          "company": "Healthpeak Properties",
-          "source": "DOC",
-          "category": "reit",
-          "title": "A $300,000 Portfolio in Clearway Energy, Healthpeak and National Health Investors Pays $17,317 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-          "link": "https://www.tikr.com/blog/a-300000-portfolio-in-clearway-energy-healthpeak-and-national-health-investors-pays-17798-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261225-wgh6hjp3&.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 22:24:44 +0000",
-          "summary": "Key TakeawaysA $300,000 portfolio split evenly across Clearway Energy, Healthpeak Properties and National Health Investors pays about $17,300 a year in dividends at today\u2019s prices, a 5. 8% yield.",
           "is_signal": true
         },
         {
@@ -445,10 +445,10 @@
           "company": "Alexandria Real Estate Equities",
           "source": "ARE",
           "category": "reit",
-          "title": "Alexandria Real Estate Equities, Inc. to Hold Its Fourth Quarter and Year End 2026 Operating and Financial Results Conference Call and Webcast on January 26, 2027",
-          "link": "https://finance.yahoo.com/real-estate/articles/alexandria-real-estate-equities-inc-133000254.html?.tsrc=rss",
-          "published": "Wed, 09 Dec 2026 13:30:00 +0000",
-          "summary": "Alexandria Real Estate Equities, Inc. (NYSE: ARE) today announced that the company will conduct a conference call and audio webcast on Tuesday, January 26, 2027, at 2:00 p.m. Eastern Time (ET), in conjunction with the release of its fourth quarter and year end 2026 operating and financial results. A\u2026",
+          "title": "Alexandria Stock Fell 11% in a Week. These 3 High-Yield REITs Are Showing Warning Signs",
+          "link": "https://247wallst.com/investing/2026/12/08/alexandria-stock-fell-11-in-a-week-these-3-high-yield-reits-are-showing-warning-signs/?.tsrc=rss",
+          "published": "Tue, 08 Dec 2026 17:17:50 +0000",
+          "summary": "Three office and lab landlords dangle yields near 7%, yet the headline dividend math hides a tougher story in cash flow. One simple test separates comfortable payouts from risky ones, and these REITs don't all pass it.",
           "is_signal": true
         },
         {
@@ -588,6 +588,17 @@
           "company": "Omega Healthcare Investors",
           "source": "OHI",
           "category": "reit",
+          "title": "A $1,200,000 Portfolio in Realty Income, Omega Healthcare and Verizon Pays $67,919 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-realty-income-omega-healthcare-and-verizon-pays-66171-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-270101-5g3g74ph&.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 14:01:18 +0000",
+          "summary": "Key TakeawaysA hypothetical $1,200,000 portfolio split evenly across Realty Income, Omega Healthcare Investors and Verizon pays about $66,200 a year in dividends at today\u2019s prices. Verizon\u2019s dividend is the best covered of the three, using 52% of free cash flow over the twelve months to September 20\u2026",
+          "is_signal": true
+        },
+        {
+          "ticker": "OHI",
+          "company": "Omega Healthcare Investors",
+          "source": "OHI",
+          "category": "reit",
           "title": "Omega Healthcare's Earnings Call: Restructuring Its Future",
           "link": "https://www.fool.com/earnings/takeaways/2026/12/30/omega-healthcare-s-earnings-call-restructuring-its-future/?.tsrc=rss",
           "published": "Wed, 30 Dec 2026 20:20:02 +0000",
@@ -614,17 +625,6 @@
           "link": "https://www.tikr.com/blog/a-65-year-old-with-1000000-in-omega-healthcare-edison-international-and-ups-collects-4819-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261223-cqxq9xpj&.tsrc=rss",
           "published": "Wed, 23 Dec 2026 11:21:03 +0000",
           "summary": "Key TakeawaysA hypothetical $1,000,000 split evenly across Omega Healthcare Investors, Edison International and UPS pays about $57,300 a year in dividends, a 5. 7% yield.",
-          "is_signal": true
-        },
-        {
-          "ticker": "OHI",
-          "company": "Omega Healthcare Investors",
-          "source": "OHI",
-          "category": "reit",
-          "title": "Omega Healthcare Investors (OHI) Upgraded to Buy: Here's Why",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/omega-healthcare-investors-ohi-upgraded-160002409.html?.tsrc=rss",
-          "published": "Tue, 22 Dec 2026 16:00:02 +0000",
-          "summary": "Omega Healthcare Investors (OHI) has been upgraded to a Zacks Rank #2 (Buy), reflecting growing optimism about the company's earnings prospects. This might drive the stock higher in the near term.",
           "is_signal": true
         },
         {
@@ -786,10 +786,10 @@
           "company": "Universal Health Realty Income Trust",
           "source": "UHT",
           "category": "reit",
-          "title": "UNIVERSAL HEALTH REALTY INCOME TRUST REPORTS FINANCIAL RESULTS FOR THE THREE AND NINE-MONTH PERIODS ENDED SEPTEMBER 30, 2026",
-          "link": "https://finance.yahoo.com/healthcare/articles/universal-health-realty-income-trust-202100172.html?.tsrc=rss",
-          "published": "Tue, 27 Oct 2026 20:21:00 +0000",
-          "summary": "Universal Health Realty Income Trust (NYSE:UHT) announced today that for the three-month period ended September 30, 2026, net income was $4.9 million, or $.35 per diluted share, as compared to $4.0 million, or $.29 per diluted share, during the third quarter of 2025.",
+          "title": "Universal Health Realty Income Trust's Dividend Analysis",
+          "link": "https://finance.yahoo.com/healthcare/articles/universal-health-realty-income-trusts-110915437.html?.tsrc=rss",
+          "published": "Mon, 21 Sep 2026 11:09:15 +0000",
+          "summary": "Universal Health Realty Income Trust (NYSE:UHT) recently announced a total dividend of $0.75 per share, with the ex-dividend date set for 2026-09-21.  This includes a $0.75 per share cash dividend payable on 2026-09-30.  As investors look forward to this upcoming payment, the spotlight also shines o\u2026",
           "is_signal": true
         },
         {
@@ -797,10 +797,10 @@
           "company": "Universal Health Realty Income Trust",
           "source": "UHT",
           "category": "reit",
-          "title": "Universal Health Realty Income Trust's Dividend Analysis",
-          "link": "https://finance.yahoo.com/healthcare/articles/universal-health-realty-income-trusts-110915437.html?.tsrc=rss",
-          "published": "Mon, 21 Sep 2026 11:09:15 +0000",
-          "summary": "Universal Health Realty Income Trust (NYSE:UHT) recently announced a total dividend of $0.75 per share, with the ex-dividend date set for 2026-09-21.  This includes a $0.75 per share cash dividend payable on 2026-09-30.  As investors look forward to this upcoming payment, the spotlight also shines o\u2026",
+          "title": "Universal Health Realty Stock Slips Post Q1 Earnings, FFO Rises",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/universal-health-realty-stock-slips-165300063.html?.tsrc=rss",
+          "published": "Thu, 30 Apr 2026 16:53:00 +0000",
+          "summary": "UHT posts higher first-quarter 2026 profit and FFO on lower interest costs, lifts dividend, expands credit line and advances a pre-leased medical office project.",
           "is_signal": true
         },
         {
@@ -1114,6 +1114,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Galileonet.it",
+          "category": "broad",
+          "title": "La migrazione dimenticata dei primi Sapiens",
+          "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/",
+          "published": "2026-12-31T07:20:18Z",
+          "summary": "Uno studio su Science descrive un gruppo di sapiens provenienti dall'Africa che abit\u00f2 l'Oman per 14mila anni, in un periodo precedente alla della migrazione che port\u00f2 la nostra specie a colonizzare l\u2019intero pianeta\nL'articolo La migrazione dimenticata dei pri\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Real Capital Solutions Buys D.C. Office Tower for Nearly 70% Discount",
@@ -1209,17 +1220,6 @@
           "published": "2026-12-24T23:20:26Z",
           "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
           "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Commercial Observer",
-          "category": "broad",
-          "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
-          "link": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/",
-          "published": "2026-12-23T18:30:34Z",
-          "summary": "A joint venture led by Macerich bought the Westland Mall in suburban Miami-Dade County for $125 million, landing a nearly $25 million discount from its last trade just five years earlier. The enclosed shopping center at 1675 West 49th Street sits adjacent to \u2026",
-          "is_signal": true
         },
         {
           "ticker": "CTRE",
@@ -1783,11 +1783,11 @@
         "MRP": {
           "name": "Millrose Properties",
           "ticker": "MRP",
-          "price": 21.97,
-          "prev_close": 22.65,
-          "pct_change": -3.0,
+          "price": 22.15,
+          "prev_close": 21.97,
+          "pct_change": 0.82,
           "market_cap": 3677961472,
-          "dividend_yield": 14.57,
+          "dividend_yield": 14.45,
           "fifty_two_week_high": 32.595,
           "fifty_two_week_low": 21.07,
           "next_earnings": "2027-02-25"
@@ -1795,11 +1795,11 @@
         "ESS": {
           "name": "Essex Property Trust",
           "ticker": "ESS",
-          "price": 275.63,
-          "prev_close": 279.66,
-          "pct_change": -1.44,
+          "price": 271.7,
+          "prev_close": 275.63,
+          "pct_change": -1.43,
           "market_cap": 18747834368,
-          "dividend_yield": 3.76,
+          "dividend_yield": 3.81,
           "fifty_two_week_high": 303.35,
           "fifty_two_week_low": 238.46,
           "next_earnings": "2027-02-03"
@@ -1807,11 +1807,11 @@
         "MAA": {
           "name": "Mid-America Apartment Communities",
           "ticker": "MAA",
-          "price": 119.91,
-          "prev_close": 121.98,
-          "pct_change": -1.7,
+          "price": 118.41,
+          "prev_close": 119.91,
+          "pct_change": -1.25,
           "market_cap": 14081697792,
-          "dividend_yield": 5.12,
+          "dividend_yield": 5.19,
           "fifty_two_week_high": 144.41,
           "fifty_two_week_low": 111.71,
           "next_earnings": "2027-02-03"
@@ -1819,11 +1819,11 @@
         "UDR": {
           "name": "UDR Inc",
           "ticker": "UDR",
-          "price": 37.66,
-          "prev_close": 38.3,
-          "pct_change": -1.67,
+          "price": 37.31,
+          "prev_close": 37.66,
+          "pct_change": -0.93,
           "market_cap": 13543111680,
-          "dividend_yield": 4.62,
+          "dividend_yield": 4.66,
           "fifty_two_week_high": 42.0,
           "fifty_two_week_low": 33.1,
           "next_earnings": "2027-02-10"
@@ -1831,11 +1831,11 @@
         "CPT": {
           "name": "Camden Property Trust",
           "ticker": "CPT",
-          "price": 99.28,
-          "prev_close": 100.92,
-          "pct_change": -1.63,
+          "price": 97.83,
+          "prev_close": 99.28,
+          "pct_change": -1.46,
           "market_cap": 9789816832,
-          "dividend_yield": 4.27,
+          "dividend_yield": 4.33,
           "fifty_two_week_high": 119.81,
           "fifty_two_week_low": 94.9,
           "next_earnings": "2027-02-04"
@@ -1843,11 +1843,11 @@
         "IRT": {
           "name": "Independence Realty Trust",
           "ticker": "IRT",
-          "price": 15.39,
-          "prev_close": 15.59,
-          "pct_change": -1.28,
+          "price": 15.09,
+          "prev_close": 15.39,
+          "pct_change": -1.95,
           "market_cap": 3648933632,
-          "dividend_yield": 4.68,
+          "dividend_yield": 4.77,
           "fifty_two_week_high": 17.7,
           "fifty_two_week_low": 14.33,
           "next_earnings": "2027-02-10"
@@ -1855,11 +1855,11 @@
         "CSR": {
           "name": "Centerspace",
           "ticker": "CSR",
-          "price": 58.8,
-          "prev_close": 59.37,
-          "pct_change": -0.96,
+          "price": 57.27,
+          "prev_close": 58.8,
+          "pct_change": -2.6,
           "market_cap": 1975873664,
-          "dividend_yield": 5.24,
+          "dividend_yield": 5.38,
           "fifty_two_week_high": 69.61,
           "fifty_two_week_low": 52.0,
           "next_earnings": "2027-02-16"
@@ -1868,8 +1868,8 @@
           "name": "Apartment Investment and Management",
           "ticker": "AIV",
           "price": 1.3,
-          "prev_close": 1.22,
-          "pct_change": 6.56,
+          "prev_close": 1.3,
+          "pct_change": 0.0,
           "market_cap": 201380832,
           "dividend_yield": 0,
           "fifty_two_week_high": 6.04,
@@ -1879,11 +1879,11 @@
         "NXRT": {
           "name": "NexPoint Residential Trust",
           "ticker": "NXRT",
-          "price": 15.84,
-          "prev_close": 15.93,
-          "pct_change": -0.56,
+          "price": 15.57,
+          "prev_close": 15.84,
+          "pct_change": -1.7,
           "market_cap": 803471168,
-          "dividend_yield": 13.38,
+          "dividend_yield": 13.62,
           "fifty_two_week_high": 31.935,
           "fifty_two_week_low": 13.83,
           "next_earnings": "2027-02-23"
@@ -1891,11 +1891,11 @@
         "AMH": {
           "name": "American Homes 4 Rent",
           "ticker": "AMH",
-          "price": 33.26,
-          "prev_close": 33.64,
-          "pct_change": -1.13,
+          "price": 32.82,
+          "prev_close": 33.26,
+          "pct_change": -1.32,
           "market_cap": 13378513920,
-          "dividend_yield": 3.97,
+          "dividend_yield": 4.02,
           "fifty_two_week_high": 35.07,
           "fifty_two_week_low": 27.22,
           "next_earnings": "2027-02-18"
@@ -1903,11 +1903,11 @@
         "INVH": {
           "name": "Invitation Homes",
           "ticker": "INVH",
-          "price": 27.28,
-          "prev_close": 27.53,
-          "pct_change": -0.91,
+          "price": 26.93,
+          "prev_close": 27.28,
+          "pct_change": -1.28,
           "market_cap": 15574994944,
-          "dividend_yield": 4.55,
+          "dividend_yield": 4.6,
           "fifty_two_week_high": 30.893,
           "fifty_two_week_low": 24.25,
           "next_earnings": "2027-02-17"
@@ -1915,11 +1915,11 @@
         "SUI": {
           "name": "Sun Communities",
           "ticker": "SUI",
-          "price": 121.24,
-          "prev_close": 123.47,
-          "pct_change": -1.81,
+          "price": 119.39,
+          "prev_close": 120.12,
+          "pct_change": -0.61,
           "market_cap": 14816034816,
-          "dividend_yield": 3.7,
+          "dividend_yield": 3.75,
           "fifty_two_week_high": 137.85,
           "fifty_two_week_low": 109.77,
           "next_earnings": "2027-02-23"
@@ -1927,11 +1927,11 @@
         "ELS": {
           "name": "Equity LifeStyle Properties",
           "ticker": "ELS",
-          "price": 61.97,
-          "prev_close": 63.18,
-          "pct_change": -1.92,
+          "price": 61.29,
+          "prev_close": 61.97,
+          "pct_change": -1.1,
           "market_cap": 12333504512,
-          "dividend_yield": 3.5,
+          "dividend_yield": 3.54,
           "fifty_two_week_high": 69.0,
           "fifty_two_week_low": 57.46,
           "next_earnings": "2027-01-27"
@@ -1939,11 +1939,11 @@
         "UMH": {
           "name": "UMH Properties",
           "ticker": "UMH",
-          "price": 14.34,
-          "prev_close": 14.57,
-          "pct_change": -1.58,
+          "price": 14.24,
+          "prev_close": 14.34,
+          "pct_change": -0.7,
           "market_cap": 1220793600,
-          "dividend_yield": 6.28,
+          "dividend_yield": 6.32,
           "fifty_two_week_high": 16.77,
           "fifty_two_week_low": 13.81,
           "next_earnings": "2027-02-24"
@@ -1951,9 +1951,9 @@
         "LEN": {
           "name": "Lennar",
           "ticker": "LEN",
-          "price": 60.63,
-          "prev_close": 63.29,
-          "pct_change": -4.2,
+          "price": 60.54,
+          "prev_close": 60.63,
+          "pct_change": -0.15,
           "market_cap": 14402481152,
           "dividend_yield": 3.3,
           "fifty_two_week_high": 124.16,
@@ -1964,8 +1964,8 @@
           "name": "Five Point Holdings",
           "ticker": "FPH",
           "price": 3.96,
-          "prev_close": 4.06,
-          "pct_change": -2.46,
+          "prev_close": 3.96,
+          "pct_change": 0.0,
           "market_cap": 586236672,
           "dividend_yield": 0,
           "fifty_two_week_high": 5.97,
@@ -2177,10 +2177,10 @@
           "company": "Mid-America Apartment Communities",
           "source": "MAA",
           "category": "reit",
-          "title": "MAA Announces Increase to Quarterly Common Dividend",
-          "link": "https://finance.yahoo.com/real-estate/articles/maa-announces-increase-quarterly-common-211500634.html?.tsrc=rss",
-          "published": "Tue, 08 Dec 2026 21:15:00 +0000",
-          "summary": "Mid-America Apartment Communities, Inc., or MAA (NYSE: MAA), today announced that its board of directors approved a quarterly dividend payment of $1.535 per share of common stock to be paid on January 29, 2027, to shareholders of record on January 15, 2027.",
+          "title": "Mid-America Apartment's Refinancing Challenges Could Impact Bottom-Line, BofA Says in Downgrade",
+          "link": "https://finance.yahoo.com/real-estate/articles/mid-america-apartment-apos-refinancing-203522984.html?.tsrc=rss",
+          "published": "Mon, 30 Nov 2026 20:35:22 +0000",
+          "summary": "Mid-America Apartment Communities' (MAA) refinancing headwinds could offset its improving fundamenta",
           "is_signal": true
         },
         {
@@ -2188,10 +2188,21 @@
           "company": "Mid-America Apartment Communities",
           "source": "MAA",
           "category": "reit",
-          "title": "Mid-America Apartment's Refinancing Challenges Could Impact Bottom-Line, BofA Says in Downgrade",
-          "link": "https://finance.yahoo.com/real-estate/articles/mid-america-apartment-apos-refinancing-203522984.html?.tsrc=rss",
-          "published": "Mon, 30 Nov 2026 20:35:22 +0000",
-          "summary": "Mid-America Apartment Communities' (MAA) refinancing headwinds could offset its improving fundamenta",
+          "title": "Mid-America Apartment Communities (MAA) Stock May Be 40% Cheap On Cash Flow",
+          "link": "https://finance.yahoo.com/real-estate/articles/mid-america-apartment-communities-maa-080841643.html?.tsrc=rss",
+          "published": "Sat, 28 Nov 2026 08:08:41 +0000",
+          "summary": "Mid-America Apartment Communities has seen a mixed share price record, and the question now is whether the current US$117.49 level is properly anchored in the cash it can generate for investors over time. With a Discounted Cash Flow (DCF) estimate available, the focus turns to how that cash flow pro\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": "UDR",
+          "company": "UDR Inc",
+          "source": "UDR",
+          "category": "reit",
+          "title": "An $850,000 Portfolio in KeyCorp, Lincoln National and UDR Pays $39,459 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/an-850000-portfolio-in-keycorp-lincoln-national-and-udr-pays-38330-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-270101-3x5wc3f5&.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 11:32:31 +0000",
+          "summary": "Key TakeawaysA hypothetical $850,000 portfolio split evenly across KeyCorp, Lincoln National and UDR pays $39,459 a year in dividends at today\u2019s prices, or about $3,290 a month. Each stock yields 4.",
           "is_signal": true
         },
         {
@@ -2225,17 +2236,6 @@
           "link": "https://finance.yahoo.com/real-estate/articles/udr-udr-stock-may-39-190827104.html?.tsrc=rss",
           "published": "Mon, 28 Dec 2026 19:08:27 +0000",
           "summary": "UDR has delivered mixed share-price results, with short term gains sitting alongside a longer stretch of weaker performance, which puts the focus squarely on what investors are paying for its future cash flows. With the stock last closing at US$38.71, the key issue is how that price lines up with th\u2026",
-          "is_signal": false
-        },
-        {
-          "ticker": "UDR",
-          "company": "UDR Inc",
-          "source": "UDR",
-          "category": "reit",
-          "title": "UDR (UDR) Could Be 4% Undervalued Following Its Recent Share Price Rebound",
-          "link": "https://finance.yahoo.com/real-estate/articles/udr-udr-could-4-undervalued-180541812.html?.tsrc=rss",
-          "published": "Mon, 28 Dec 2026 18:05:41 +0000",
-          "summary": "UDR (UDR) has attracted fresh attention after recent share price gains, with the stock up 1.9% over the past day and about 5% over the past month as investors reassess this multifamily REIT. That recent move in UDR\u2019s share price comes on top of a 14.0% 90 day share price return and a 10.8% 1 year to\u2026",
           "is_signal": false
         },
         {
@@ -2298,17 +2298,6 @@
           "company": "Independence Realty Trust",
           "source": "IRT",
           "category": "reit",
-          "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
-          "link": "https://finance.yahoo.com/real-estate/articles/centerspace-announces-anticipated-closing-date-180500064.html?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 18:05:00 +0000",
-          "summary": "Centerspace (NYSE: CSR) announced today that it expects its previously announced merger (the \"Merger\") with Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\") to be completed on, or about, January 4, 2027, after market close, subject to the satisfaction or waiver of the remaining customary closing \u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "IRT",
-          "company": "Independence Realty Trust",
-          "source": "IRT",
-          "category": "reit",
           "title": "Independence Realty Trust Declares Fourth Quarter 2026 Dividend",
           "link": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-declares-fourth-130000013.html?.tsrc=rss",
           "published": "Fri, 18 Dec 2026 13:00:00 +0000",
@@ -2324,6 +2313,17 @@
           "link": "https://www.fool.com/earnings/takeaways/2026/12/14/independence-realty-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
           "published": "Tue, 15 Dec 2026 01:01:02 +0000",
           "summary": "Winter leasing is being used to fill units now so rent increases can follow in 2027.",
+          "is_signal": true
+        },
+        {
+          "ticker": "IRT",
+          "company": "Independence Realty Trust",
+          "source": "IRT",
+          "category": "reit",
+          "title": "Independence Realty Trust (IRT) Stock Looks Below Fair Value On Cash Flow",
+          "link": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-irt-stock-091322869.html?.tsrc=rss",
+          "published": "Wed, 09 Dec 2026 09:13:22 +0000",
+          "summary": "Independence Realty Trust has had a choppy run over the past few years, and that history puts extra focus on whether the current share price lines up with the cash the real estate investment trust can generate. With the stock last closing at US$14.93, the key issue for investors is how that market t\u2026",
           "is_signal": true
         },
         {
@@ -2386,28 +2386,6 @@
           "company": "Centerspace",
           "source": "CSR",
           "category": "reit",
-          "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
-          "link": "https://finance.yahoo.com/real-estate/articles/centerspace-announces-anticipated-closing-date-180500064.html?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 18:05:00 +0000",
-          "summary": "Centerspace (NYSE: CSR) announced today that it expects its previously announced merger (the \"Merger\") with Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\") to be completed on, or about, January 4, 2027, after market close, subject to the satisfaction or waiver of the remaining customary closing \u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "CSR",
-          "company": "Centerspace",
-          "source": "CSR",
-          "category": "reit",
-          "title": "Centerspace Declares Fourth Quarter 2026 Dividend",
-          "link": "https://finance.yahoo.com/real-estate/articles/centerspace-declares-fourth-quarter-2026-130000102.html?.tsrc=rss",
-          "published": "Fri, 18 Dec 2026 13:00:00 +0000",
-          "summary": "Centerspace's (NYSE: CSR) Board of Trustees has declared a regular quarterly distribution of $0.77 per share/unit, payable December 30, 2026, to common shareholders and unitholders of record at the close of business on December 28, 2026.",
-          "is_signal": true
-        },
-        {
-          "ticker": "CSR",
-          "company": "Centerspace",
-          "source": "CSR",
-          "category": "reit",
           "title": "Independence Realty: 3 Key Takeaways for Long-Term Investors",
           "link": "https://www.fool.com/earnings/takeaways/2026/12/14/independence-realty-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
           "published": "Tue, 15 Dec 2026 01:01:02 +0000",
@@ -2415,25 +2393,25 @@
           "is_signal": true
         },
         {
-          "ticker": "AIV",
-          "company": "Apartment Investment and Management",
-          "source": "AIV",
+          "ticker": "CSR",
+          "company": "Centerspace",
+          "source": "CSR",
           "category": "reit",
-          "title": "Aimco Declares a $1.30 per Share Partial Liquidating Distribution",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/aimco-declares-1-30-per-201500967.html?.tsrc=rss",
-          "published": "Thu, 30 Apr 2026 20:15:00 +0000",
-          "summary": "Apartment Investment and Management Company (\"Aimco\" or the \"Company\") (NYSE: AIV) announced today that Aimco's Board of Directors (the \"Board\") declared a $1.30 per share liquidating distribution to be paid on June 3, 2026, to stockholders of record as of May 15, 2026.",
+          "title": "Is Independence Realty Trust (IRT) Undervalued Following Irenic Capital's Push To Scrap The Centerspace Deal?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/independence-realty-trust-irt-undervalued-061536825.html?.tsrc=rss",
+          "published": "Wed, 11 Nov 2026 06:15:36 +0000",
+          "summary": "Irenic Capital just put Independence Realty Trust (IRT) at a crossroads. The activist fund wants the board to drop the proposed Centerspace acquisition, consider an outright sale, and refocus on shareholder value. Investors watching Independence Realty Trust have seen the share price slip around 10%\u2026",
           "is_signal": true
         },
         {
-          "ticker": "AIV",
-          "company": "Apartment Investment and Management",
-          "source": "AIV",
+          "ticker": "CSR",
+          "company": "Centerspace",
+          "source": "CSR",
           "category": "reit",
-          "title": "Aimco Provides Update on Liquidation Activities",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/aimco-provides-liquidation-activities-203000795.html?.tsrc=rss",
-          "published": "Mon, 30 Mar 2026 20:30:00 +0000",
-          "summary": "Apartment Investment and Management Company (\"Aimco\" or the \"Company\") today provided an update regarding the status of ongoing liquidation activities under the Company's Plan of Sale and Liquidation approved by Aimco stockholders on February 6, 2026.",
+          "title": "Independence Realty Trust Stockholders and Centerspace Shareholders Approve Merger",
+          "link": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-stockholders-centerspace-210500535.html?.tsrc=rss",
+          "published": "Tue, 10 Nov 2026 21:05:00 +0000",
+          "summary": "PHILADELPHIA & MINNEAPOLIS, November 10, 2026--Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\"), a multifamily real estate investment trust (\"REIT\") included in the S&amp;P MidCap 400 Index, and Centerspace (NYSE: CSR) (\"Centerspace\"), a multifamily REIT, today announced that, at their respective\u2026",
           "is_signal": true
         },
         {
@@ -2456,6 +2434,28 @@
           "link": "https://www.fool.com/coverage/filings/2026/05/18/landmark-investment-partners-reduces-douglas-emmett-stake-according-to-recent-sec-filing/?.tsrc=rss",
           "published": "Mon, 18 May 2026 17:12:06 +0000",
           "summary": "Douglas Emmett (NYSE: DEI) is seeing better office leasing across its Los Angeles and Honolulu portfolio, but investors still need evidence that tenant activity is lifting cash flow at the office-heavy REIT.",
+          "is_signal": true
+        },
+        {
+          "ticker": "AIV",
+          "company": "Apartment Investment and Management",
+          "source": "AIV",
+          "category": "reit",
+          "title": "Landmark Investment Partners Cuts Howard Hughes Holdings Stake, According to Recent SEC Filing",
+          "link": "https://www.fool.com/coverage/filings/2026/05/19/landmark-investment-partners-cuts-howard-hughes-holdings-stake-according-to-recent-sec-filing/?.tsrc=rss",
+          "published": "Tue, 19 May 2026 18:43:17 +0000",
+          "summary": "Howard Hughes is built on master-planned communities that can create value over decades and the pending Vantage deal could change how investors value that real estate engine.",
+          "is_signal": true
+        },
+        {
+          "ticker": "AIV",
+          "company": "Apartment Investment and Management",
+          "source": "AIV",
+          "category": "reit",
+          "title": "Promising Penny Stocks To Watch In April 2026",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/promising-penny-stocks-watch-april-180555128.html?.tsrc=rss",
+          "published": "Mon, 20 Apr 2026 18:05:55 +0000",
+          "summary": "The market has climbed 4.0% in the last 7 days and 39% over the past year, with earnings forecast to grow by 16% annually. Though often considered outdated, penny stocks still hold potential when supported by robust financials, offering opportunities that larger firms might overlook. We'll explore s\u2026",
           "is_signal": true
         },
         {
@@ -2507,6 +2507,17 @@
           "company": "American Homes 4 Rent",
           "source": "AMH",
           "category": "reit",
+          "title": "A 72-Year-Old With $350,000 in Dominion, H&R Block and American Homes 4 Rent Collects $1,169 a Month in Dividends. How Safe Is Each Check?",
+          "link": "https://www.tikr.com/blog/a-72-year-old-with-350000-in-dominion-hr-block-and-american-homes-4-rent-collects-1139-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-270101-wgqj89fv&.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 12:32:45 +0000",
+          "summary": "Key TakeawaysA $350,000 portfolio split evenly across Dominion Energy, H&amp;R Block and American Homes 4 Rent pays about $14,000 a year in dividends at today\u2019s prices, a 4. 0% yield.",
+          "is_signal": true
+        },
+        {
+          "ticker": "AMH",
+          "company": "American Homes 4 Rent",
+          "source": "AMH",
+          "category": "reit",
           "title": "Are Options Traders Betting on a Big Move in American Homes 4 Rent Stock?",
           "link": "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-185200087.html?.tsrc=rss",
           "published": "Thu, 31 Dec 2026 18:52:00 +0000",
@@ -2533,17 +2544,6 @@
           "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-american-homes-4-rent-ingredion-and-associated-banc-corp-pays-47368-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261228-9vfvh38x&.tsrc=rss",
           "published": "Mon, 28 Dec 2026 19:02:50 +0000",
           "summary": "Key TakeawaysA hypothetical $1,200,000 portfolio split evenly across American Homes 4 Rent, Ingredion and Associated Banc-Corp pays about $46,100 a year in dividends at today\u2019s prices, or about $3,840 a month. American Homes 4 Rent is the least covered of the three, paying out 71% of its fiscal 2025\u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "AMH",
-          "company": "American Homes 4 Rent",
-          "source": "AMH",
-          "category": "reit",
-          "title": "A 65-Year-Old With $1,250,000 in Dominion, American Homes 4 Rent and Ingredion Collects $4,041 a Month in Dividends. How Safe Is Each Check?",
-          "link": "https://www.tikr.com/blog/a-65-year-old-with-1250000-in-dominion-american-homes-4-rent-and-ingredion-collects-4169-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261227-xq7fx3p4&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 18:33:15 +0000",
-          "summary": "Key TakeawaysA hypothetical $1,250,000 portfolio split evenly across Dominion Energy, American Homes 4 Rent and Ingredion pays about $48,500 a year in dividends at today\u2019s prices, a 3. 9% yield.",
           "is_signal": true
         },
         {
@@ -2683,17 +2683,6 @@
           "company": "UMH Properties",
           "source": "UMH",
           "category": "reit",
-          "title": "Erez Asset Management Releases Sixth Installment of Its \"Right Horse, Wrong Jockey: The Case for Change at UMH Properties\" Series",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/erez-asset-management-releases-sixth-213600908.html?.tsrc=rss",
-          "published": "Thu, 17 Dec 2026 21:36:00 +0000",
-          "summary": "Erez Asset Management, LLC (\"Erez\"), which owns approximately 5.95% of the outstanding shares of UMH Properties, Inc. (NYSE: UMH) (\"UMH\" or the \"Company\"), today released the sixth installment of its series, \"Right Horse, Wrong Jockey: The Case for Change at UMH Properties.\" The new presentation det\u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "UMH",
-          "company": "UMH Properties",
-          "source": "UMH",
-          "category": "reit",
           "title": "UMH Properties (UMH) Stock May Trade At A Premium Despite Credit Facility Expansion",
           "link": "https://finance.yahoo.com/real-estate/articles/umh-properties-umh-stock-may-071215392.html?.tsrc=rss",
           "published": "Sat, 12 Dec 2026 07:12:15 +0000",
@@ -2719,6 +2708,17 @@
           "title": "UPDATED: UMH PROPERTIES, INC. AMENDS UNSECURED REVOLVING CREDIT AGREEMENT, EXPANDING ITS LENDING GROUP AND INCREASING CAPACITY",
           "link": "https://finance.yahoo.com/real-estate/articles/updated-umh-properties-inc-amends-230800642.html?.tsrc=rss",
           "published": "Wed, 09 Dec 2026 23:08:00 +0000",
+          "summary": "FREEHOLD, NJ, Dec. 09, 2026 (GLOBE NEWSWIRE) -- UMH Properties, Inc. (NYSE: UMH; TASE: UMH), announced today that it has entered into a Fourth Amendment to its Amended and Restated Credit Agreement (the \u201cAmendment\u201d) to add Bank of America and expand its existing unsecured revolving credit facility (\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": "UMH",
+          "company": "UMH Properties",
+          "source": "UMH",
+          "category": "reit",
+          "title": "UMH PROPERTIES, INC. AMENDS UNSECURED REVOLVING CREDIT AGREEMENT, EXPANDING ITS LENDING GROUP AND INCREASING CAPICITY",
+          "link": "https://finance.yahoo.com/real-estate/articles/umh-properties-inc-amends-unsecured-221700434.html?.tsrc=rss",
+          "published": "Wed, 09 Dec 2026 22:17:00 +0000",
           "summary": "FREEHOLD, NJ, Dec. 09, 2026 (GLOBE NEWSWIRE) -- UMH Properties, Inc. (NYSE: UMH; TASE: UMH), announced today that it has entered into a Fourth Amendment to its Amended and Restated Credit Agreement (the \u201cAmendment\u201d) to add Bank of America and expand its existing unsecured revolving credit facility (\u2026",
           "is_signal": false
         },
@@ -3033,6 +3033,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Galileonet.it",
+          "category": "broad",
+          "title": "La migrazione dimenticata dei primi Sapiens",
+          "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/",
+          "published": "2026-12-31T07:20:18Z",
+          "summary": "Uno studio su Science descrive un gruppo di sapiens provenienti dall'Africa che abit\u00f2 l'Oman per 14mila anni, in un periodo precedente alla della migrazione che port\u00f2 la nostra specie a colonizzare l\u2019intero pianeta\nL'articolo La migrazione dimenticata dei pri\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Real Capital Solutions Buys D.C. Office Tower for Nearly 70% Discount",
@@ -3128,17 +3139,6 @@
           "published": "2026-12-24T23:20:26Z",
           "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
           "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Commercial Observer",
-          "category": "broad",
-          "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
-          "link": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/",
-          "published": "2026-12-23T18:30:34Z",
-          "summary": "A joint venture led by Macerich bought the Westland Mall in suburban Miami-Dade County for $125 million, landing a nearly $25 million discount from its last trade just five years earlier. The enclosed shopping center at 1675 West 49th Street sits adjacent to \u2026",
-          "is_signal": true
         },
         {
           "ticker": "MRP",
@@ -3643,11 +3643,11 @@
         "TRNO": {
           "name": "Terreno Realty",
           "ticker": "TRNO",
-          "price": 64.18,
-          "prev_close": 65.13,
-          "pct_change": -1.46,
+          "price": 63.2,
+          "prev_close": 64.18,
+          "pct_change": -1.53,
           "market_cap": 6936009728,
-          "dividend_yield": 3.55,
+          "dividend_yield": 3.61,
           "fifty_two_week_high": 78.94,
           "fifty_two_week_low": 57.95,
           "next_earnings": "2027-02-03"
@@ -3655,11 +3655,11 @@
         "PLD": {
           "name": "Prologis",
           "ticker": "PLD",
-          "price": 129.58,
-          "prev_close": 131.64,
-          "pct_change": -1.56,
+          "price": 127.84,
+          "prev_close": 129.58,
+          "pct_change": -1.34,
           "market_cap": 124295118848,
-          "dividend_yield": 3.3,
+          "dividend_yield": 3.35,
           "fifty_two_week_high": 153.35,
           "fifty_two_week_low": 122.18,
           "next_earnings": "2027-01-21"
@@ -3667,11 +3667,11 @@
         "EGP": {
           "name": "EastGroup Properties",
           "ticker": "EGP",
-          "price": 199.2,
-          "prev_close": 202.15,
-          "pct_change": -1.46,
+          "price": 195.77,
+          "prev_close": 197.45,
+          "pct_change": -0.85,
           "market_cap": 10527462400,
-          "dividend_yield": 3.51,
+          "dividend_yield": 3.58,
           "fifty_two_week_high": 226.71,
           "fifty_two_week_low": 176.7,
           "next_earnings": "2027-02-03"
@@ -3679,11 +3679,11 @@
         "REXR": {
           "name": "Rexford Industrial",
           "ticker": "REXR",
-          "price": 36.69,
-          "prev_close": 37.42,
-          "pct_change": -1.95,
+          "price": 35.82,
+          "prev_close": 36.25,
+          "pct_change": -1.2,
           "market_cap": 7800206336,
-          "dividend_yield": 4.74,
+          "dividend_yield": 4.86,
           "fifty_two_week_high": 41.6,
           "fifty_two_week_low": 32.14,
           "next_earnings": "2027-02-03"
@@ -3691,11 +3691,11 @@
         "LINE": {
           "name": "Lineage Inc",
           "ticker": "LINE",
-          "price": 30.54,
-          "prev_close": 31.45,
-          "pct_change": -2.89,
+          "price": 29.29,
+          "prev_close": 30.01,
+          "pct_change": -2.39,
           "market_cap": 7286767104,
-          "dividend_yield": 6.97,
+          "dividend_yield": 7.27,
           "fifty_two_week_high": 45.75,
           "fifty_two_week_low": 28.92,
           "next_earnings": "2027-03-03"
@@ -3703,11 +3703,11 @@
         "FR": {
           "name": "First Industrial Realty Trust",
           "ticker": "FR",
-          "price": 56.08,
-          "prev_close": 56.8,
-          "pct_change": -1.27,
+          "price": 54.91,
+          "prev_close": 55.58,
+          "pct_change": -1.21,
           "market_cap": 7523976192,
-          "dividend_yield": 3.57,
+          "dividend_yield": 3.64,
           "fifty_two_week_high": 69.88,
           "fifty_two_week_low": 53.0,
           "next_earnings": "2027-02-10"
@@ -3715,11 +3715,11 @@
         "STAG": {
           "name": "STAG Industrial",
           "ticker": "STAG",
-          "price": 36.99,
-          "prev_close": 37.62,
-          "pct_change": -1.67,
+          "price": 36.17,
+          "prev_close": 36.6,
+          "pct_change": -1.18,
           "market_cap": 7116972544,
-          "dividend_yield": 4.19,
+          "dividend_yield": 4.29,
           "fifty_two_week_high": 42.61,
           "fifty_two_week_low": 35.14,
           "next_earnings": "2027-02-10"
@@ -3727,11 +3727,11 @@
         "COLD": {
           "name": "Americold Realty Trust",
           "ticker": "COLD",
-          "price": 15.61,
-          "prev_close": 16.11,
-          "pct_change": -3.1,
+          "price": 14.99,
+          "prev_close": 15.38,
+          "pct_change": -2.54,
           "market_cap": 4300606464,
-          "dividend_yield": 5.89,
+          "dividend_yield": 6.14,
           "fifty_two_week_high": 16.92,
           "fifty_two_week_low": 10.7,
           "next_earnings": "2027-02-18"
@@ -3739,23 +3739,23 @@
         "IIPR": {
           "name": "Innovative Industrial Properties",
           "ticker": "IIPR",
-          "price": 44.04,
-          "prev_close": 44.95,
-          "pct_change": -2.02,
+          "price": 40.77,
+          "prev_close": 42.14,
+          "pct_change": -3.25,
           "market_cap": 1124064000,
-          "dividend_yield": 17.26,
+          "dividend_yield": 18.64,
           "fifty_two_week_high": 65.38,
-          "fifty_two_week_low": 40.6,
+          "fifty_two_week_low": 40.59,
           "next_earnings": "2027-02-22"
         },
         "ILPT": {
           "name": "Industrial Logistics Properties Trust",
           "ticker": "ILPT",
-          "price": 6.05,
-          "prev_close": 6.33,
-          "pct_change": -4.42,
+          "price": 6.01,
+          "prev_close": 6.05,
+          "pct_change": -0.66,
           "market_cap": 402566848,
-          "dividend_yield": 4.96,
+          "dividend_yield": 4.99,
           "fifty_two_week_high": 9.43,
           "fifty_two_week_low": 5.13,
           "next_earnings": "2027-02-17"
@@ -3811,6 +3811,28 @@
           "company": "Prologis",
           "source": "PLD",
           "category": "reit",
+          "title": "These 2 Warehouse Dividend Stocks Could Pay Retirees Over $38,000 a Year Tax-Free Inside a Roth IRA",
+          "link": "https://247wallst.com/investing/2027/01/01/these-2-warehouse-dividend-stocks-could-pay-retirees-over-38000-a-year-tax-free-inside-a-roth-ira/?.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 18:07:08 +0000",
+          "summary": "Two warehouse REITs hand investors generous paychecks, but the IRS treats most of that income harshly outside the right account. Find out how much a single tax-bracket choice quietly siphons away from PLD and STAG holders every year.",
+          "is_signal": true
+        },
+        {
+          "ticker": "PLD",
+          "company": "Prologis",
+          "source": "PLD",
+          "category": "reit",
+          "title": "Is Prologis (PLD) a Buy as Wall Street Analysts Look Optimistic?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/prologis-pld-buy-wall-street-133003535.html?.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 13:30:03 +0000",
+          "summary": "According to the average brokerage recommendation (ABR), one should invest in Prologis (PLD). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
+          "is_signal": false
+        },
+        {
+          "ticker": "PLD",
+          "company": "Prologis",
+          "source": "PLD",
+          "category": "reit",
           "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
           "link": "https://finance.yahoo.com/markets/stocks/articles/dimensional-fund-advisors-ltd-form-101900530.html?.tsrc=rss",
           "published": "Thu, 31 Dec 2026 10:19:00 +0000",
@@ -3826,28 +3848,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/prologis-pld-dips-more-broader-221503067.html?.tsrc=rss",
           "published": "Wed, 30 Dec 2026 22:15:03 +0000",
           "summary": "Prologis (PLD) concluded the recent trading session at $129.58, signifying a -1.56% move from its prior day's close.",
-          "is_signal": false
-        },
-        {
-          "ticker": "PLD",
-          "company": "Prologis",
-          "source": "PLD",
-          "category": "reit",
-          "title": "Form 8.3 Prologis, Inc",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/form-8-3-prologis-inc-142000978.html?.tsrc=rss",
-          "published": "Wed, 30 Dec 2026 14:20:00 +0000",
-          "summary": "LONDON, December 30, 2026-- FORM 8.3",
-          "is_signal": false
-        },
-        {
-          "ticker": "PLD",
-          "company": "Prologis",
-          "source": "PLD",
-          "category": "reit",
-          "title": "Form 8.3",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/form-8-3-115400344.html?.tsrc=rss",
-          "published": "Wed, 30 Dec 2026 11:54:00 +0000",
-          "summary": "LONDON, December 30, 2026-- FORM 8.3",
           "is_signal": false
         },
         {
@@ -3877,22 +3877,22 @@
           "company": "EastGroup Properties",
           "source": "EGP",
           "category": "reit",
-          "title": "EastGroup Properties Announces 188th Consecutive Quarterly Cash Dividend",
-          "link": "https://finance.yahoo.com/real-estate/articles/eastgroup-properties-announces-188th-consecutive-211500573.html?.tsrc=rss",
-          "published": "Tue, 15 Dec 2026 21:15:00 +0000",
-          "summary": "EastGroup Properties, Inc. (NYSE: EGP) (the \"Company\" or \"EastGroup\") announced today that its Board of Directors declared a quarterly cash dividend of $1.75 per share/unit payable on January 15, 2027, to common shareholders and common unit holders of record as of December 31, 2026. This dividend is\u2026",
-          "is_signal": true
+          "title": "SHO or EGP: Which Is the Better Value Stock Right Now?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sho-egp-better-value-stock-154003426.html?.tsrc=rss",
+          "published": "Tue, 15 Dec 2026 15:40:03 +0000",
+          "summary": "SHO vs. EGP: Which Stock Is the Better Value Option?",
+          "is_signal": false
         },
         {
           "ticker": "EGP",
           "company": "EastGroup Properties",
           "source": "EGP",
           "category": "reit",
-          "title": "SHO or EGP: Which Is the Better Value Stock Right Now?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/sho-egp-better-value-stock-154003426.html?.tsrc=rss",
-          "published": "Tue, 15 Dec 2026 15:40:03 +0000",
-          "summary": "SHO vs. EGP: Which Stock Is the Better Value Option?",
-          "is_signal": false
+          "title": "EastGroup Properties (EGP) Raises Fresh Equity And Plans CEO Change, Is The Stock Still Undervalued?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/eastgroup-properties-egp-raises-fresh-101413060.html?.tsrc=rss",
+          "published": "Mon, 07 Dec 2026 10:14:13 +0000",
+          "summary": "EastGroup Properties (EGP) has just paired a completed US$903.5m at-the-market follow-on equity raise with a fresh US$1.5b shelf filing, while also confirming a planned CEO transition. These capital moves and the planned CEO handover come as EastGroup Properties trades at US$201.05, with a 1-month s\u2026",
+          "is_signal": true
         },
         {
           "ticker": "REXR",
@@ -4031,6 +4031,28 @@
           "company": "STAG Industrial",
           "source": "STAG",
           "category": "reit",
+          "title": "These 2 Warehouse Dividend Stocks Could Pay Retirees Over $38,000 a Year Tax-Free Inside a Roth IRA",
+          "link": "https://247wallst.com/investing/2027/01/01/these-2-warehouse-dividend-stocks-could-pay-retirees-over-38000-a-year-tax-free-inside-a-roth-ira/?.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 18:07:08 +0000",
+          "summary": "Two warehouse REITs hand investors generous paychecks, but the IRS treats most of that income harshly outside the right account. Find out how much a single tax-bracket choice quietly siphons away from PLD and STAG holders every year.",
+          "is_signal": true
+        },
+        {
+          "ticker": "STAG",
+          "company": "STAG Industrial",
+          "source": "STAG",
+          "category": "reit",
+          "title": "A $400,000 Portfolio in STAG Industrial, First American Financial and U.S. Bancorp Pays $16,922 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/a-400000-portfolio-in-stag-industrial-first-american-financial-and-u-s-bancorp-pays-16269-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-270101-fg4qp7m4&.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 12:00:39 +0000",
+          "summary": "Key TakeawaysA hypothetical $400,000 portfolio split evenly across STAG Industrial, First American Financial and U. S.",
+          "is_signal": true
+        },
+        {
+          "ticker": "STAG",
+          "company": "STAG Industrial",
+          "source": "STAG",
+          "category": "reit",
           "title": "A $1,500,000 Portfolio in Camden Property Trust, STAG Industrial and First American Financial Pays $63,251 a Year in Dividends. Here\u2019s What Happens if One Cuts",
           "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-camden-property-trust-stag-industrial-and-first-american-financial-pays-61611-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261231-vmp89r76&.tsrc=rss",
           "published": "Thu, 31 Dec 2026 13:32:33 +0000",
@@ -4047,28 +4069,6 @@
           "published": "Wed, 30 Dec 2026 21:06:39 +0000",
           "summary": "Three REITs have raised their payouts in January, but the calendar has quietly shifted for two of them. Before you count on a new year bump, check which landlord still delivers and which one only used to.",
           "is_signal": false
-        },
-        {
-          "ticker": "STAG",
-          "company": "STAG Industrial",
-          "source": "STAG",
-          "category": "reit",
-          "title": "A $600,000 Portfolio in STAG Industrial, First American Financial and U.S. Bancorp Pays $24,382 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-          "link": "https://www.tikr.com/blog/a-600000-portfolio-in-stag-industrial-first-american-financial-and-u-s-bancorp-pays-24940-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261225-39jm259g&.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 20:34:34 +0000",
-          "summary": "Key TakeawaysA hypothetical $600,000 portfolio split evenly across STAG Industrial, First American Financial and U. S.",
-          "is_signal": true
-        },
-        {
-          "ticker": "STAG",
-          "company": "STAG Industrial",
-          "source": "STAG",
-          "category": "reit",
-          "title": "A $400,000 Portfolio in PepsiCo, Franklin Templeton and STAG Industrial Yields 4.2% in Dividends. Here\u2019s What Happens if One Cuts",
-          "link": "https://www.tikr.com/blog/a-400000-portfolio-in-pepsico-franklin-templeton-and-stag-industrial-yields-4-3-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-5hg3v9vw&.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 20:50:54 +0000",
-          "summary": "Key TakeawaysA hypothetical $400,000 portfolio split evenly across PepsiCo, Franklin Templeton and STAG Industrial pays about $16,600 a year in dividends, or about $1,380 a month. STAG Industrial\u2019s dividend has the most room, at 69% of its fiscal 2025 AFFO, but it grew just 0.",
-          "is_signal": true
         },
         {
           "ticker": "COLD",
@@ -4623,6 +4623,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Galileonet.it",
+          "category": "broad",
+          "title": "La migrazione dimenticata dei primi Sapiens",
+          "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/",
+          "published": "2026-12-31T07:20:18Z",
+          "summary": "Uno studio su Science descrive un gruppo di sapiens provenienti dall'Africa che abit\u00f2 l'Oman per 14mila anni, in un periodo precedente alla della migrazione che port\u00f2 la nostra specie a colonizzare l\u2019intero pianeta\nL'articolo La migrazione dimenticata dei pri\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Real Capital Solutions Buys D.C. Office Tower for Nearly 70% Discount",
@@ -4718,17 +4729,6 @@
           "published": "2026-12-24T23:20:26Z",
           "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
           "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Commercial Observer",
-          "category": "broad",
-          "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
-          "link": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/",
-          "published": "2026-12-23T18:30:34Z",
-          "summary": "A joint venture led by Macerich bought the Westland Mall in suburban Miami-Dade County for $125 million, landing a nearly $25 million discount from its last trade just five years earlier. The enclosed shopping center at 1675 West 49th Street sits adjacent to \u2026",
-          "is_signal": true
         },
         {
           "ticker": "TRNO",
@@ -5036,11 +5036,11 @@
         "MAC": {
           "name": "Macerich",
           "ticker": "MAC",
-          "price": 22.57,
-          "prev_close": 23.0,
-          "pct_change": -1.87,
+          "price": 22.13,
+          "prev_close": 22.57,
+          "pct_change": -1.95,
           "market_cap": 6529619968,
-          "dividend_yield": 3.01,
+          "dividend_yield": 3.07,
           "fifty_two_week_high": 26.68,
           "fifty_two_week_low": 17.62,
           "next_earnings": "2027-02-18"
@@ -5048,11 +5048,11 @@
         "SPG": {
           "name": "Simon Property Group",
           "ticker": "SPG",
-          "price": 221.99,
-          "prev_close": 225.13,
-          "pct_change": -1.39,
+          "price": 218.4,
+          "prev_close": 221.99,
+          "pct_change": -1.62,
           "market_cap": 82671861760,
-          "dividend_yield": 4.14,
+          "dividend_yield": 4.21,
           "fifty_two_week_high": 238.5,
           "fifty_two_week_low": 177.88,
           "next_earnings": "2027-02-01"
@@ -5060,11 +5060,11 @@
         "CBL": {
           "name": "CBL Properties",
           "ticker": "CBL",
-          "price": 46.35,
-          "prev_close": 46.04,
-          "pct_change": 0.67,
+          "price": 44.78,
+          "prev_close": 46.35,
+          "pct_change": -3.39,
           "market_cap": 1385528448,
-          "dividend_yield": 5.39,
+          "dividend_yield": 5.58,
           "fifty_two_week_high": 60.4,
           "fifty_two_week_low": 34.1,
           "next_earnings": "2027-02-11"
@@ -5072,11 +5072,11 @@
         "KIM": {
           "name": "Kimco Realty",
           "ticker": "KIM",
-          "price": 24.81,
-          "prev_close": 25.18,
-          "pct_change": -1.47,
+          "price": 24.43,
+          "prev_close": 24.81,
+          "pct_change": -1.53,
           "market_cap": 16233457664,
-          "dividend_yield": 4.51,
+          "dividend_yield": 4.58,
           "fifty_two_week_high": 26.65,
           "fifty_two_week_low": 19.97,
           "next_earnings": "2027-02-11"
@@ -5084,11 +5084,11 @@
         "REG": {
           "name": "Regency Centers",
           "ticker": "REG",
-          "price": 72.67,
-          "prev_close": 73.84,
-          "pct_change": -1.58,
+          "price": 71.9,
+          "prev_close": 72.67,
+          "pct_change": -1.06,
           "market_cap": 13442659328,
-          "dividend_yield": 4.4,
+          "dividend_yield": 4.45,
           "fifty_two_week_high": 83.66,
           "fifty_two_week_low": 67.35,
           "next_earnings": "2027-02-04"
@@ -5096,11 +5096,11 @@
         "FRT": {
           "name": "Federal Realty Investment Trust",
           "ticker": "FRT",
-          "price": 109.41,
-          "prev_close": 110.69,
-          "pct_change": -1.16,
+          "price": 107.66,
+          "prev_close": 109.41,
+          "pct_change": -1.6,
           "market_cap": 9317754880,
-          "dividend_yield": 4.24,
+          "dividend_yield": 4.31,
           "fifty_two_week_high": 128.21,
           "fifty_two_week_low": 98.33,
           "next_earnings": "2027-02-12"
@@ -5108,11 +5108,11 @@
         "BRX": {
           "name": "Brixmor Property Group",
           "ticker": "BRX",
-          "price": 29.52,
-          "prev_close": 29.96,
-          "pct_change": -1.47,
+          "price": 29.04,
+          "prev_close": 29.52,
+          "pct_change": -1.63,
           "market_cap": 8911571968,
-          "dividend_yield": 4.47,
+          "dividend_yield": 4.55,
           "fifty_two_week_high": 32.86,
           "fifty_two_week_low": 25.4,
           "next_earnings": "2027-02-03"
@@ -5120,11 +5120,11 @@
         "KRG": {
           "name": "Kite Realty Group Trust",
           "ticker": "KRG",
-          "price": 24.2,
-          "prev_close": 24.47,
-          "pct_change": -1.1,
+          "price": 23.83,
+          "prev_close": 24.2,
+          "pct_change": -1.53,
           "market_cap": 4844030464,
-          "dividend_yield": 4.79,
+          "dividend_yield": 4.87,
           "fifty_two_week_high": 29.92,
           "fifty_two_week_low": 22.58,
           "next_earnings": "2027-02-16"
@@ -5132,11 +5132,11 @@
         "PECO": {
           "name": "Phillips Edison & Company",
           "ticker": "PECO",
-          "price": 39.63,
-          "prev_close": 40.24,
-          "pct_change": -1.52,
+          "price": 39.04,
+          "prev_close": 39.63,
+          "pct_change": -1.49,
           "market_cap": 5520256000,
-          "dividend_yield": 3.48,
+          "dividend_yield": 3.53,
           "fifty_two_week_high": 44.375,
           "fifty_two_week_low": 34.575,
           "next_earnings": "2027-02-04"
@@ -5144,11 +5144,11 @@
         "SKT": {
           "name": "Tanger Inc",
           "ticker": "SKT",
-          "price": 36.92,
-          "prev_close": 37.47,
-          "pct_change": -1.47,
+          "price": 36.44,
+          "prev_close": 36.92,
+          "pct_change": -1.3,
           "market_cap": 4355974656,
-          "dividend_yield": 3.39,
+          "dividend_yield": 3.43,
           "fifty_two_week_high": 42.53,
           "fifty_two_week_low": 31.13,
           "next_earnings": "2027-02-23"
@@ -5156,11 +5156,11 @@
         "AKR": {
           "name": "Acadia Realty Trust",
           "ticker": "AKR",
-          "price": 19.5,
-          "prev_close": 20.09,
-          "pct_change": -2.94,
+          "price": 19.12,
+          "prev_close": 19.3,
+          "pct_change": -0.93,
           "market_cap": 2803140608,
-          "dividend_yield": 4.1,
+          "dividend_yield": 4.18,
           "fifty_two_week_high": 23.03,
           "fifty_two_week_low": 17.96,
           "next_earnings": "2027-02-09"
@@ -5168,11 +5168,11 @@
         "CURB": {
           "name": "Curbline Properties",
           "ticker": "CURB",
-          "price": 29.02,
-          "prev_close": 29.53,
-          "pct_change": -1.73,
+          "price": 28.57,
+          "prev_close": 29.02,
+          "pct_change": -1.55,
           "market_cap": 3469089024,
-          "dividend_yield": 2.34,
+          "dividend_yield": 2.38,
           "fifty_two_week_high": 32.15,
           "fifty_two_week_low": 22.84,
           "next_earnings": "2027-02-08"
@@ -5180,11 +5180,11 @@
         "UE": {
           "name": "Urban Edge Properties",
           "ticker": "UE",
-          "price": 19.87,
-          "prev_close": 20.3,
-          "pct_change": -2.12,
+          "price": 19.64,
+          "prev_close": 19.87,
+          "pct_change": -1.16,
           "market_cap": 2704068096,
-          "dividend_yield": 4.23,
+          "dividend_yield": 4.28,
           "fifty_two_week_high": 24.11,
           "fifty_two_week_low": 18.495,
           "next_earnings": "2027-02-17"
@@ -5192,11 +5192,11 @@
         "IVT": {
           "name": "InvenTrust Properties",
           "ticker": "IVT",
-          "price": 30.11,
-          "prev_close": 30.54,
-          "pct_change": -1.41,
+          "price": 29.62,
+          "prev_close": 30.11,
+          "pct_change": -1.63,
           "market_cap": 2309721344,
-          "dividend_yield": 3.32,
+          "dividend_yield": 3.38,
           "fifty_two_week_high": 37.22,
           "fifty_two_week_low": 27.75,
           "next_earnings": "2027-02-09"
@@ -5340,6 +5340,17 @@
           "company": "Kimco Realty",
           "source": "KIM",
           "category": "reit",
+          "title": "These 3 Dividend Stocks Turn America\u2019s Grocery Shopping Habits Into Retirement Income",
+          "link": "https://247wallst.com/investing/2027/01/01/these-3-dividend-stocks-turn-americas-grocery-shopping-habits-into-retirement-income/?.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 21:07:20 +0000",
+          "summary": "Three shopping center landlords all raised their dividends this year, and one did it earlier than anyone expected. Their tenants are the businesses online retail cannot touch, but one hidden risk could test the payout of the group's weakest-covered name.",
+          "is_signal": true
+        },
+        {
+          "ticker": "KIM",
+          "company": "Kimco Realty",
+          "source": "KIM",
+          "category": "reit",
           "title": "These 3 Shopping Center REITs Raised Their Dividends in 2026 and One Has Done It for 59 Straight Years",
           "link": "https://247wallst.com/investing/2026/12/23/these-3-shopping-center-reits-raised-their-dividends-in-2026-and-one-has-done-it-for-59-straight-years/?.tsrc=rss",
           "published": "Wed, 23 Dec 2026 19:18:34 +0000",
@@ -5369,14 +5380,14 @@
           "is_signal": true
         },
         {
-          "ticker": "KIM",
-          "company": "Kimco Realty",
-          "source": "KIM",
+          "ticker": "REG",
+          "company": "Regency Centers",
+          "source": "REG",
           "category": "reit",
-          "title": "How Many Shares of Agree Realty or Kimco Realty Pay $1,000 a Month in Dividends?",
-          "link": "https://www.tikr.com/blog/how-many-shares-of-agree-realty-or-kimco-realty-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261219-wjgppw45&.tsrc=rss",
-          "published": "Sat, 19 Dec 2026 12:21:11 +0000",
-          "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 3,693 shares of Agree Realty (about $263,400) or 10,715 shares of Kimco Realty (about $264,600). Agree\u2019s slightly higher yield saves about $1,170 up front, but its dividend took 80% of AFFO in fiscal 2025, compared with 71% at Agree.",
+          "title": "These 3 Dividend Stocks Turn America\u2019s Grocery Shopping Habits Into Retirement Income",
+          "link": "https://247wallst.com/investing/2027/01/01/these-3-dividend-stocks-turn-americas-grocery-shopping-habits-into-retirement-income/?.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 21:07:20 +0000",
+          "summary": "Three shopping center landlords all raised their dividends this year, and one did it earlier than anyone expected. Their tenants are the businesses online retail cannot touch, but one hidden risk could test the payout of the group's weakest-covered name.",
           "is_signal": true
         },
         {
@@ -5413,17 +5424,6 @@
           "is_signal": true
         },
         {
-          "ticker": "REG",
-          "company": "Regency Centers",
-          "source": "REG",
-          "category": "reit",
-          "title": "American Tower or Regency Centers: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-          "link": "https://www.tikr.com/blog/american-tower-or-regency-centers-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261126-qg4m3p87&.tsrc=rss",
-          "published": "Mon, 23 Nov 2026 22:26:22 +0000",
-          "summary": "Key TakeawaysRegency Centers raised its quarterly dividend 6% on Nov. 3, and American Tower\u2019s third-quarter dividend was up 5% from a year earlier.",
-          "is_signal": true
-        },
-        {
           "ticker": "FRT",
           "company": "Federal Realty Investment Trust",
           "source": "FRT",
@@ -5450,10 +5450,10 @@
           "company": "Federal Realty Investment Trust",
           "source": "FRT",
           "category": "reit",
-          "title": "Federal Realty Investment Trust Announces Fourth Quarter 2026 Earnings Release Date and Conference Call Information",
-          "link": "https://finance.yahoo.com/real-estate/articles/federal-realty-investment-trust-announces-210500456.html?.tsrc=rss",
-          "published": "Mon, 21 Dec 2026 21:05:00 +0000",
-          "summary": "Federal Realty Investment Trust (NYSE:FRT) will announce its fourth quarter 2026 earnings results before market open on Friday, February 12, 2027. The Company will host a conference call on Friday, February 12 at 9:00 AM ET.",
+          "title": "Is Federal Realty Investment Trust (FRT) Trading At A Discount To Cash Flow?",
+          "link": "https://finance.yahoo.com/real-estate/articles/federal-realty-investment-trust-frt-231058349.html?.tsrc=rss",
+          "published": "Sun, 20 Dec 2026 23:10:58 +0000",
+          "summary": "Federal Realty Investment Trust has delivered a 3 year gain that puts patient holders comfortably in positive territory, which raises a simple question for anyone looking at the chart today. Is the current US$108.85 share price still aligned with what the real estate trust can generate in cash over \u2026",
           "is_signal": true
         },
         {
@@ -5461,10 +5461,10 @@
           "company": "Federal Realty Investment Trust",
           "source": "FRT",
           "category": "reit",
-          "title": "Is Federal Realty Investment Trust (FRT) Trading At A Discount To Cash Flow?",
-          "link": "https://finance.yahoo.com/real-estate/articles/federal-realty-investment-trust-frt-231058349.html?.tsrc=rss",
-          "published": "Sun, 20 Dec 2026 23:10:58 +0000",
-          "summary": "Federal Realty Investment Trust has delivered a 3 year gain that puts patient holders comfortably in positive territory, which raises a simple question for anyone looking at the chart today. Is the current US$108.85 share price still aligned with what the real estate trust can generate in cash over \u2026",
+          "title": "These 3 Dividend Stocks Turn America\u2019s Grocery Shopping Habits Into Retirement Income",
+          "link": "https://247wallst.com/investing/2027/01/01/these-3-dividend-stocks-turn-americas-grocery-shopping-habits-into-retirement-income/?.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 21:07:20 +0000",
+          "summary": "Three shopping center landlords all raised their dividends this year, and one did it earlier than anyone expected. Their tenants are the businesses online retail cannot touch, but one hidden risk could test the payout of the group's weakest-covered name.",
           "is_signal": true
         },
         {
@@ -5987,6 +5987,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Galileonet.it",
+          "category": "broad",
+          "title": "La migrazione dimenticata dei primi Sapiens",
+          "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/",
+          "published": "2026-12-31T07:20:18Z",
+          "summary": "Uno studio su Science descrive un gruppo di sapiens provenienti dall'Africa che abit\u00f2 l'Oman per 14mila anni, in un periodo precedente alla della migrazione che port\u00f2 la nostra specie a colonizzare l\u2019intero pianeta\nL'articolo La migrazione dimenticata dei pri\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Real Capital Solutions Buys D.C. Office Tower for Nearly 70% Discount",
@@ -6082,17 +6093,6 @@
           "published": "2026-12-24T23:20:26Z",
           "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
           "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Commercial Observer",
-          "category": "broad",
-          "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
-          "link": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/",
-          "published": "2026-12-23T18:30:34Z",
-          "summary": "A joint venture led by Macerich bought the Westland Mall in suburban Miami-Dade County for $125 million, landing a nearly $25 million discount from its last trade just five years earlier. The enclosed shopping center at 1675 West 49th Street sits adjacent to \u2026",
-          "is_signal": true
         },
         {
           "ticker": "MAC",
@@ -6592,11 +6592,11 @@
         "XHR": {
           "name": "Xenia Hotels & Resorts",
           "ticker": "XHR",
-          "price": 20.19,
-          "prev_close": 20.35,
-          "pct_change": -0.79,
+          "price": 19.75,
+          "prev_close": 20.05,
+          "pct_change": -1.5,
           "market_cap": 1954676608,
-          "dividend_yield": 2.77,
+          "dividend_yield": 2.84,
           "fifty_two_week_high": 22.71,
           "fifty_two_week_low": 13.915,
           "next_earnings": "2027-02-23"
@@ -6604,11 +6604,11 @@
         "HST": {
           "name": "Host Hotels & Resorts",
           "ticker": "HST",
-          "price": 24.17,
-          "prev_close": 24.45,
-          "pct_change": -1.15,
+          "price": 23.48,
+          "prev_close": 23.77,
+          "pct_change": -1.22,
           "market_cap": 16308122624,
-          "dividend_yield": 3.31,
+          "dividend_yield": 3.41,
           "fifty_two_week_high": 26.21,
           "fifty_two_week_low": 17.63,
           "next_earnings": "2027-02-10"
@@ -6616,11 +6616,11 @@
         "RHP": {
           "name": "Ryman Hospitality Properties",
           "ticker": "RHP",
-          "price": 130.88,
-          "prev_close": 131.78,
-          "pct_change": -0.68,
+          "price": 127.87,
+          "prev_close": 129.63,
+          "pct_change": -1.36,
           "market_cap": 8821727232,
-          "dividend_yield": 3.82,
+          "dividend_yield": 3.91,
           "fifty_two_week_high": 142.66,
           "fifty_two_week_low": 89.6,
           "next_earnings": "2027-02-22"
@@ -6628,11 +6628,11 @@
         "APLE": {
           "name": "Apple Hospitality REIT",
           "ticker": "APLE",
-          "price": 18.84,
-          "prev_close": 18.95,
-          "pct_change": -0.58,
+          "price": 18.47,
+          "prev_close": 18.76,
+          "pct_change": -1.55,
           "market_cap": 4360815104,
-          "dividend_yield": 5.1,
+          "dividend_yield": 5.2,
           "fifty_two_week_high": 20.555,
           "fifty_two_week_low": 11.355,
           "next_earnings": "2027-02-22"
@@ -6640,11 +6640,11 @@
         "PK": {
           "name": "Park Hotels & Resorts",
           "ticker": "PK",
-          "price": 16.61,
-          "prev_close": 16.73,
-          "pct_change": -0.72,
+          "price": 16.1,
+          "prev_close": 16.36,
+          "pct_change": -1.59,
           "market_cap": 3253522432,
-          "dividend_yield": 6.02,
+          "dividend_yield": 6.21,
           "fifty_two_week_high": 17.52,
           "fifty_two_week_low": 10.14,
           "next_earnings": "2027-02-24"
@@ -6652,11 +6652,11 @@
         "DRH": {
           "name": "DiamondRock Hospitality",
           "ticker": "DRH",
-          "price": 14.16,
-          "prev_close": 14.29,
-          "pct_change": -0.91,
+          "price": 13.88,
+          "prev_close": 14.0,
+          "pct_change": -0.86,
           "market_cap": 2850120704,
-          "dividend_yield": 4.52,
+          "dividend_yield": 4.61,
           "fifty_two_week_high": 15.17,
           "fifty_two_week_low": 8.9,
           "next_earnings": "2027-02-24"
@@ -6664,11 +6664,11 @@
         "SHO": {
           "name": "Sunstone Hotel Investors",
           "ticker": "SHO",
-          "price": 12.26,
-          "prev_close": 12.45,
-          "pct_change": -1.53,
+          "price": 12.07,
+          "prev_close": 12.17,
+          "pct_change": -0.82,
           "market_cap": 2131260928,
-          "dividend_yield": 2.94,
+          "dividend_yield": 2.98,
           "fifty_two_week_high": 13.74,
           "fifty_two_week_low": 8.69,
           "next_earnings": "2027-02-25"
@@ -6676,9 +6676,9 @@
         "PEB": {
           "name": "Pebblebrook Hotel Trust",
           "ticker": "PEB",
-          "price": 20.39,
-          "prev_close": 20.52,
-          "pct_change": -0.63,
+          "price": 20.05,
+          "prev_close": 20.38,
+          "pct_change": -1.62,
           "market_cap": 2239466240,
           "dividend_yield": 20.0,
           "fifty_two_week_high": 22.6,
@@ -6688,11 +6688,11 @@
         "RLJ": {
           "name": "RLJ Lodging Trust",
           "ticker": "RLJ",
-          "price": 11.89,
-          "prev_close": 12.01,
-          "pct_change": -1.0,
+          "price": 11.59,
+          "prev_close": 11.74,
+          "pct_change": -1.28,
           "market_cap": 1774517120,
-          "dividend_yield": 5.05,
+          "dividend_yield": 5.18,
           "fifty_two_week_high": 13.4,
           "fifty_two_week_low": 7.15,
           "next_earnings": "2027-02-25"
@@ -6700,11 +6700,11 @@
         "INN": {
           "name": "Summit Hotel Properties",
           "ticker": "INN",
-          "price": 6.99,
-          "prev_close": 7.04,
-          "pct_change": -0.71,
+          "price": 6.83,
+          "prev_close": 6.99,
+          "pct_change": -2.29,
           "market_cap": 1014722368,
-          "dividend_yield": 4.58,
+          "dividend_yield": 4.69,
           "fifty_two_week_high": 7.53,
           "fifty_two_week_low": 3.98,
           "next_earnings": "2027-02-25"
@@ -6712,11 +6712,11 @@
         "CLDT": {
           "name": "Chatham Lodging Trust",
           "ticker": "CLDT",
-          "price": 12.85,
-          "prev_close": 13.07,
-          "pct_change": -1.68,
+          "price": 12.52,
+          "prev_close": 12.75,
+          "pct_change": -1.8,
           "market_cap": 620209600,
-          "dividend_yield": 3.11,
+          "dividend_yield": 3.19,
           "fifty_two_week_high": 16.61,
           "fifty_two_week_low": 6.69,
           "next_earnings": "2027-02-24"
@@ -6732,17 +6732,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/xenia-hotels-resorts-xhr-stock-110712583.html?.tsrc=rss",
           "published": "Fri, 25 Dec 2026 11:07:12 +0000",
           "summary": "Xenia Hotels & Resorts has delivered a strong run for long term holders, yet recent short term weakness raises a sharper question for you as an investor. With the share price now reflecting a mix of optimism and caution, the key issue is whether the current valuation lines up with the cash the busin\u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "XHR",
-          "company": "Xenia Hotels & Resorts",
-          "source": "XHR",
-          "category": "reit",
-          "title": "Xenia Hotels & Resorts Announces Timing of Fourth Quarter and Full Year 2026 Earnings Release and Conference Call",
-          "link": "https://finance.yahoo.com/real-estate/articles/xenia-hotels-resorts-announces-timing-113000134.html?.tsrc=rss",
-          "published": "Thu, 17 Dec 2026 11:30:00 +0000",
-          "summary": "Xenia Hotels & Resorts, Inc. (NYSE: XHR) (\"Xenia\" or the \"Company\") will report financial results for the fourth quarter and full year 2026 after the market closes on Tuesday, February 23, 2027. Management will discuss the Company's results during a conference call the following day Wednesday, Febru\u2026",
           "is_signal": true
         },
         {
@@ -6766,6 +6755,28 @@
           "published": "Thu, 26 Nov 2026 12:12:17 +0000",
           "summary": "If you had paused on 25 November 2025 and asked whether upgraded amenities and exposure to tech hubs were enough to outweigh softer leisure trends and climate concerns at Xenia Hotels & Resorts, the answer was anything but clear. Holding Xenia Hotels & Resorts over the past year would have returned \u2026",
           "is_signal": true
+        },
+        {
+          "ticker": "XHR",
+          "company": "Xenia Hotels & Resorts",
+          "source": "XHR",
+          "category": "reit",
+          "title": "Xenia Hotels & Resorts Q3 Earnings Call Highlights",
+          "link": "https://www.marketbeat.com/instant-alerts/transcript-xenia-hotels-resorts-q3-earnings-call-highlights-2026-11-04/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+          "published": "Wed, 04 Nov 2026 13:14:14 +0000",
+          "summary": "Xenia Hotels & Resorts (NYSE:XHR) reported third-quarter results that exceeded its prior expectations, citing broad-based demand growth across group, corporate transient and higher-end leisure travel. The company raised its full-year outlook for a third consecutive quarter after same-property RevPAR",
+          "is_signal": true
+        },
+        {
+          "ticker": "HST",
+          "company": "Host Hotels & Resorts",
+          "source": "HST",
+          "category": "reit",
+          "title": "HST vs. CUBE: Which Stock Should Value Investors Buy Now?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/hst-vs-cube-stock-value-154002854.html?.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 15:40:02 +0000",
+          "summary": "HST vs. CUBE: Which Stock Is the Better Value Option?",
+          "is_signal": false
         },
         {
           "ticker": "HST",
@@ -6798,17 +6809,6 @@
           "link": "https://finance.yahoo.com/real-estate/articles/host-hotels-expands-charlotte-presence-171500162.html?.tsrc=rss",
           "published": "Fri, 18 Dec 2026 17:15:00 +0000",
           "summary": "HST's Charlotte ventures add two convention-area properties, with a $104 million investment and an estimated $12 million in pro-rata FFO.",
-          "is_signal": true
-        },
-        {
-          "ticker": "HST",
-          "company": "Host Hotels & Resorts",
-          "source": "HST",
-          "category": "reit",
-          "title": "How Dividend Payouts At Host Hotels & Resorts (HST) Have Changed Its Investment Story",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/dividend-payouts-host-hotels-resorts-071311966.html?.tsrc=rss",
-          "published": "Fri, 18 Dec 2026 07:13:11 +0000",
-          "summary": "Host Hotels & Resorts declared a regular quarterly dividend of $0.20 per share and a special $0.20 dividend for January 15, 2027, while also entering joint venture investments in the Westin Charlotte and JW Marriott Charlotte with White Lodging managing both properties. The combination of extra cash\u2026",
           "is_signal": true
         },
         {
@@ -6981,10 +6981,10 @@
           "company": "DiamondRock Hospitality",
           "source": "DRH",
           "category": "reit",
-          "title": "DIAMONDROCK HOSPITALITY DECLARES FOURTH QUARTER DIVIDEND",
-          "link": "https://finance.yahoo.com/real-estate/articles/diamondrock-hospitality-declares-fourth-quarter-210500460.html?.tsrc=rss",
-          "published": "Wed, 02 Dec 2026 21:05:00 +0000",
-          "summary": "DiamondRock Hospitality Company (the \"Company\" or \"DiamondRock\") announced that its Board of Directors has declared a fourth quarter dividend of $0.16 per common share, which includes the Company's regular quarterly dividend of $0.11 per common share, along with a supplemental dividend of $0.05 per \u2026",
+          "title": "DiamondRock: 3 Key Takeaways for Long-Term Investors",
+          "link": "https://www.fool.com/earnings/takeaways/2026/11/27/diamondrock-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+          "published": "Fri, 27 Nov 2026 14:48:02 +0000",
+          "summary": "Low leverage gives DiamondRock room to pursue deals without straining its balance sheet, while each hotel gets its own value playbook.",
           "is_signal": true
         },
         {
@@ -7135,31 +7135,31 @@
           "company": "Summit Hotel Properties",
           "source": "INN",
           "category": "reit",
-          "title": "SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PRICING OF COMMON STOCK OFFERING",
-          "link": "https://finance.yahoo.com/real-estate/articles/summit-hotel-properties-inc-announces-113000675.html?.tsrc=rss",
-          "published": "Wed, 02 Dec 2026 11:30:00 +0000",
-          "summary": "Summit Hotel Properties, Inc. (\"Summit\" or the \"Company\") (NYSE: INN) today announced it has priced an underwritten registered public offering of 24,000,000 shares of its common stock at a price to the public of $6.55 per share for total gross proceeds of $157,200,000. As part of the offering, the C\u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "INN",
-          "company": "Summit Hotel Properties",
-          "source": "INN",
-          "category": "reit",
-          "title": "SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PUBLIC OFFERING OF COMMON STOCK",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/summit-hotel-properties-inc-announces-210100064.html?.tsrc=rss",
-          "published": "Tue, 01 Dec 2026 21:01:00 +0000",
-          "summary": "Summit Hotel Properties, Inc. (\"Summit\" or the \"Company\") (NYSE: INN) today announced that it has commenced an underwritten registered public offering to sell 24,000,000 shares of its common stock. The Company expects to grant the underwriters in the offering a 30-day option to purchase up to an add\u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "INN",
-          "company": "Summit Hotel Properties",
-          "source": "INN",
-          "category": "reit",
           "title": "Should Value Investors Buy Summit Hotel Properties (INN) Stock?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-summit-hotel-134004439.html?.tsrc=rss",
           "published": "Wed, 25 Nov 2026 13:40:04 +0000",
+          "summary": "Here at Zacks, our focus is on the proven Zacks Rank system, which emphasizes earnings estimates and estimate revisions to find great stocks. Nevertheless, we are always paying attention to the latest value, growth, and momentum trends to underscore strong picks.",
+          "is_signal": true
+        },
+        {
+          "ticker": "INN",
+          "company": "Summit Hotel Properties",
+          "source": "INN",
+          "category": "reit",
+          "title": "INN vs. CUBE: Which Stock Is the Better Value Option?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/inn-vs-cube-stock-better-154002752.html?.tsrc=rss",
+          "published": "Mon, 23 Nov 2026 15:40:02 +0000",
+          "summary": "INN vs. CUBE: Which Stock Is the Better Value Option?",
+          "is_signal": false
+        },
+        {
+          "ticker": "INN",
+          "company": "Summit Hotel Properties",
+          "source": "INN",
+          "category": "reit",
+          "title": "Are Investors Undervaluing Summit Hotel Properties (INN) Right Now?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-undervaluing-summit-hotel-properties-134004773.html?.tsrc=rss",
+          "published": "Mon, 09 Nov 2026 13:40:04 +0000",
           "summary": "Here at Zacks, our focus is on the proven Zacks Rank system, which emphasizes earnings estimates and estimate revisions to find great stocks. Nevertheless, we are always paying attention to the latest value, growth, and momentum trends to underscore strong picks.",
           "is_signal": true
         },
@@ -7267,6 +7267,39 @@
           "company": null,
           "source": "Skift",
           "category": "hospitality",
+          "title": "How I Discovered the Strange Economics of Weightlessness, 15 Years Into Skift",
+          "link": "https://skift.com/2027/01/01/how-i-discovered-the-strange-economics-of-weightlessness-15-years-into-skift/",
+          "published": "Fri, 01 Jan 2027 21:19:55 +0000",
+          "summary": "Fifteen years into Skift, I\u2019d like to spend more of 2027 thinking about the creative possibilities of travel. I suspect a lot of those possibilities lie well outside the confines of what we know as the travel industry.",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Skift",
+          "category": "hospitality",
+          "title": "U.S. Hotels Face a Profit Squeeze in 2027 Despite More Business Travelers",
+          "link": "https://skift.com/2027/01/01/u-s-hotels-face-a-profit-squeeze-in-2027-despite-more-business-travelers/",
+          "published": "Fri, 01 Jan 2027 12:58:00 +0000",
+          "summary": "More business travelers and barely any new hotels ought to be a recipe for bumper profits. Instead, U.S. hotel owners may spend 2027 fighting to hold on to their margins.",
+          "is_signal": true
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Skift",
+          "category": "hospitality",
+          "title": "How Residents, Airline Hubs and State Money Kept Gulf Tourism Afloat in 2026",
+          "link": "https://skift.com/2027/01/01/how-residents-airline-hubs-and-state-money-kept-gulf-tourism-afloat-in-2026/",
+          "published": "Fri, 01 Jan 2027 06:01:00 +0000",
+          "summary": "Gulf tourism got through 2026 without collapsing, but not without damage: hotel rates and profits fell sharply even where rooms stayed full. No Gulf hotel market is expected to regain its 2025 occupancy in 2027, and the pace of recovery depends on the conflict, not the region\u2019s ambitions.",
+          "is_signal": true
+        },
+        {
+          "ticker": null,
+          "company": null,
+          "source": "Skift",
+          "category": "hospitality",
           "title": "Five Things I Learned From Skift Research in 2026",
           "link": "https://skift.com/2026/12/31/five-things-i-learned-from-skift-research-in-2026/",
           "published": "Thu, 31 Dec 2026 13:10:32 +0000",
@@ -7283,39 +7316,6 @@
           "published": "Thu, 31 Dec 2026 13:00:00 +0000",
           "summary": "The U.S. is losing international travelers. Industry leaders have ambitious plans for recovery, but the nation faces tough competition from Japan and other destinations.",
           "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Skift",
-          "category": "hospitality",
-          "title": "Inside Ixigo\u2019s Yatra Deal and the $18 Million Holdback",
-          "link": "https://skift.com/2026/12/30/inside-ixigos-yatra-deal-and-the-18-million-holdback/",
-          "published": "Thu, 31 Dec 2026 04:44:39 +0000",
-          "summary": "Ixigo had already secured exclusive talks with Yatra when it told investors it was exploring corporate travel. The terms it negotiated show who pays if customers are slow to settle their bills.",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Skift",
-          "category": "hospitality",
-          "title": "Starlink Is the Selling Point Airlines Are Fighting Over in 2027",
-          "link": "https://skift.com/2026/12/30/in-flight-wi-fi-is-airlines-new-battleground-in-2027/",
-          "published": "Wed, 30 Dec 2026 13:00:00 +0000",
-          "summary": "U.S. passengers now check whether a flight has fast Wi-Fi before they book. Airlines that finish Starlink and Amazon Leo installations first expect to win customers in 2027.",
-          "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Skift",
-          "category": "hospitality",
-          "title": "India\u2019s 2026 Hotel Signings Still Have to Turn Into Openings",
-          "link": "https://skift.com/2026/12/30/indias-2026-hotel-signings-still-have-to-turn-into-openings/",
-          "published": "Wed, 30 Dec 2026 06:01:00 +0000",
-          "summary": "Global hotel chains signed deals across India in 2026 without putting up much capital, leaving local owners to fund construction. Their growth now depends on how quickly those owners build, and on the domestic travelers who dominate demand.",
-          "is_signal": true
         },
         {
           "ticker": null,
@@ -7430,6 +7430,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Galileonet.it",
+          "category": "broad",
+          "title": "La migrazione dimenticata dei primi Sapiens",
+          "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/",
+          "published": "2026-12-31T07:20:18Z",
+          "summary": "Uno studio su Science descrive un gruppo di sapiens provenienti dall'Africa che abit\u00f2 l'Oman per 14mila anni, in un periodo precedente alla della migrazione che port\u00f2 la nostra specie a colonizzare l\u2019intero pianeta\nL'articolo La migrazione dimenticata dei pri\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Real Capital Solutions Buys D.C. Office Tower for Nearly 70% Discount",
@@ -7525,17 +7536,6 @@
           "published": "2026-12-24T23:20:26Z",
           "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
           "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Commercial Observer",
-          "category": "broad",
-          "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
-          "link": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/",
-          "published": "2026-12-23T18:30:34Z",
-          "summary": "A joint venture led by Macerich bought the Westland Mall in suburban Miami-Dade County for $125 million, landing a nearly $25 million discount from its last trade just five years earlier. The enclosed shopping center at 1675 West 49th Street sits adjacent to \u2026",
-          "is_signal": true
         },
         {
           "ticker": "XHR",
@@ -7931,11 +7931,11 @@
         "EPRT": {
           "name": "Essential Properties Realty Trust",
           "ticker": "EPRT",
-          "price": 28.54,
-          "prev_close": 28.92,
-          "pct_change": -1.31,
+          "price": 27.79,
+          "prev_close": 28.21,
+          "pct_change": -1.49,
           "market_cap": 6137369088,
-          "dividend_yield": 4.63,
+          "dividend_yield": 4.75,
           "fifty_two_week_high": 34.73,
           "fifty_two_week_low": 24.62,
           "next_earnings": "2027-02-10"
@@ -7943,11 +7943,11 @@
         "O": {
           "name": "Realty Income",
           "ticker": "O",
-          "price": 58.91,
-          "prev_close": 59.71,
-          "pct_change": -1.34,
+          "price": 57.68,
+          "prev_close": 58.64,
+          "pct_change": -1.63,
           "market_cap": 55008194560,
-          "dividend_yield": 5.59,
+          "dividend_yield": 5.71,
           "fifty_two_week_high": 67.94,
           "fifty_two_week_low": 53.15,
           "next_earnings": "2027-02-23"
@@ -7955,11 +7955,11 @@
         "NNN": {
           "name": "NNN REIT",
           "ticker": "NNN",
-          "price": 40.83,
-          "prev_close": 41.41,
+          "price": 40.26,
+          "prev_close": 40.83,
           "pct_change": -1.4,
           "market_cap": 7808423936,
-          "dividend_yield": 6.07,
+          "dividend_yield": 6.16,
           "fifty_two_week_high": 50.0,
           "fifty_two_week_low": 39.15,
           "next_earnings": "2027-02-11"
@@ -7967,11 +7967,11 @@
         "ADC": {
           "name": "Agree Realty",
           "ticker": "ADC",
-          "price": 72.7,
-          "prev_close": 73.89,
-          "pct_change": -1.61,
+          "price": 71.46,
+          "prev_close": 72.43,
+          "pct_change": -1.34,
           "market_cap": 9321860096,
-          "dividend_yield": 4.47,
+          "dividend_yield": 4.55,
           "fifty_two_week_high": 82.08,
           "fifty_two_week_low": 64.34,
           "next_earnings": "2027-02-09"
@@ -7979,11 +7979,11 @@
         "FCPT": {
           "name": "Four Corners Property Trust",
           "ticker": "FCPT",
-          "price": 22.56,
-          "prev_close": 22.93,
-          "pct_change": -1.61,
+          "price": 22.11,
+          "prev_close": 22.43,
+          "pct_change": -1.44,
           "market_cap": 2429247232,
-          "dividend_yield": 6.73,
+          "dividend_yield": 6.87,
           "fifty_two_week_high": 26.86,
           "fifty_two_week_low": 20.86,
           "next_earnings": "2027-02-10"
@@ -7991,11 +7991,11 @@
         "GTY": {
           "name": "Getty Realty",
           "ticker": "GTY",
-          "price": 27.86,
-          "prev_close": 28.39,
-          "pct_change": -1.87,
+          "price": 27.62,
+          "prev_close": 27.86,
+          "pct_change": -0.86,
           "market_cap": 1853956992,
-          "dividend_yield": 7.18,
+          "dividend_yield": 7.24,
           "fifty_two_week_high": 36.83,
           "fifty_two_week_low": 27.08,
           "next_earnings": "2027-02-10"
@@ -8003,11 +8003,11 @@
         "NTST": {
           "name": "NETSTREIT Corp",
           "ticker": "NTST",
-          "price": 18.93,
-          "prev_close": 19.34,
-          "pct_change": -2.12,
+          "price": 18.56,
+          "prev_close": 18.93,
+          "pct_change": -1.95,
           "market_cap": 2339220992,
-          "dividend_yield": 4.75,
+          "dividend_yield": 4.85,
           "fifty_two_week_high": 22.47,
           "fifty_two_week_low": 16.18,
           "next_earnings": "2027-02-09"
@@ -8015,23 +8015,23 @@
         "WPC": {
           "name": "W. P. Carey",
           "ticker": "WPC",
-          "price": 64.53,
-          "prev_close": 65.34,
-          "pct_change": -1.24,
+          "price": 62.21,
+          "prev_close": 63.57,
+          "pct_change": -2.14,
           "market_cap": 14315671552,
-          "dividend_yield": 5.95,
+          "dividend_yield": 6.17,
           "fifty_two_week_high": 77.22,
-          "fifty_two_week_low": 62.0401,
+          "fifty_two_week_low": 62.04,
           "next_earnings": "2027-02-09"
         },
         "VICI": {
           "name": "VICI Properties",
           "ticker": "VICI",
-          "price": 23.55,
-          "prev_close": 24.08,
-          "pct_change": -2.2,
+          "price": 23.23,
+          "prev_close": 23.55,
+          "pct_change": -1.36,
           "market_cap": 25578217472,
-          "dividend_yield": 7.81,
+          "dividend_yield": 7.92,
           "fifty_two_week_high": 30.485,
           "fifty_two_week_low": 22.425,
           "next_earnings": "2027-02-24"
@@ -8039,11 +8039,11 @@
         "GLPI": {
           "name": "Gaming and Leisure Properties",
           "ticker": "GLPI",
-          "price": 36.54,
-          "prev_close": 37.64,
-          "pct_change": -2.92,
+          "price": 36.38,
+          "prev_close": 36.54,
+          "pct_change": -0.44,
           "market_cap": 10892042240,
-          "dividend_yield": 8.98,
+          "dividend_yield": 9.02,
           "fifty_two_week_high": 49.95,
           "fifty_two_week_low": 35.905,
           "next_earnings": "2027-02-18"
@@ -8099,43 +8099,43 @@
           "company": "Realty Income",
           "source": "O",
           "category": "reit",
+          "title": "A $1 Million IRA in Realty Income, a Fidelity Dividend Fund and Goldman\u2019s GPIQ, Plus Social Security, Pays About $7,570 a Month. After Federal Tax and Medicare, $6,660 Is Left",
+          "link": "https://247wallst.com/personal-finance/2027/01/01/a-1-million-ira-in-realty-income-a-fidelity-dividend-fund-and-goldmans-gpiq-plus-social-security-pays-about-7570-a-month-after-federal-tax-and-medicare-6660-is-left/?.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 18:11:56 +0000",
+          "summary": "A $1 million IRA looks like a fat monthly paycheck until Social Security, the IRS, and Medicare each take a turn. One hidden tax rule turns her withdrawals into a bigger bill than the fund labels suggest.",
+          "is_signal": true
+        },
+        {
+          "ticker": "O",
+          "company": "Realty Income",
+          "source": "O",
+          "category": "reit",
+          "title": "Want $32,000 In Passive Income? Invest $200,000 In Each of These 3 Dividend Stocks",
+          "link": "https://247wallst.com/investing/2027/01/01/want-32000-in-passive-income-invest-200000-in-each-of-these-3-dividend-stocks/?.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 16:07:33 +0000",
+          "summary": "Retirement paychecks stop, but the bills keep arriving. Three landlords collect rent from Walmart, 7-Eleven and thousands of other tenants, then pass it to shareholders, and two of them send deposits every month. Which ones earn the spot?",
+          "is_signal": true
+        },
+        {
+          "ticker": "O",
+          "company": "Realty Income",
+          "source": "O",
+          "category": "reit",
+          "title": "A $1,200,000 Portfolio in Realty Income, Omega Healthcare and Verizon Pays $67,919 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-realty-income-omega-healthcare-and-verizon-pays-66171-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-270101-5g3g74ph&.tsrc=rss",
+          "published": "Fri, 01 Jan 2027 14:01:18 +0000",
+          "summary": "Key TakeawaysA hypothetical $1,200,000 portfolio split evenly across Realty Income, Omega Healthcare Investors and Verizon pays about $66,200 a year in dividends at today\u2019s prices. Verizon\u2019s dividend is the best covered of the three, using 52% of free cash flow over the twelve months to September 20\u2026",
+          "is_signal": true
+        },
+        {
+          "ticker": "O",
+          "company": "Realty Income",
+          "source": "O",
+          "category": "reit",
           "title": "3 High-Yield Dividend Stocks to Buy for 2027 as Interest Rates Rise",
           "link": "https://www.fool.com/investing/2026/12/31/3-high-yield-dividend-stocks-to-buy-for-2027-as-interest-rates-rise/?.tsrc=rss",
           "published": "Fri, 01 Jan 2027 00:05:01 +0000",
           "summary": "Rate increases tend to be bad news for REITs, and you should still consider buying these high-yield REITs anyway.",
-          "is_signal": true
-        },
-        {
-          "ticker": "O",
-          "company": "Realty Income",
-          "source": "O",
-          "category": "reit",
-          "title": "Here's Why Realty Income Corp. (O) Fell More Than Broader Market",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-realty-income-corp-214503521.html?.tsrc=rss",
-          "published": "Thu, 31 Dec 2026 21:45:03 +0000",
-          "summary": "In the most recent trading session, Realty Income Corp. (O) closed at $57.68, indicating a -2.09% shift from the previous trading day.",
-          "is_signal": false
-        },
-        {
-          "ticker": "O",
-          "company": "Realty Income",
-          "source": "O",
-          "category": "reit",
-          "title": "When Treasuries Yield 5%, Is Realty Income\u2019s Monthly Dividend Still Worth It?",
-          "link": "https://www.marketbeat.com/articles/when-treasuries-yield-5-is-realty-incomes-monthly-dividend-still-worth-it/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "published": "Tue, 29 Dec 2026 14:55:00 +0000",
-          "summary": "Realty Income's roughly 5.5% yield and monthly dividend face new competition from 10-year Treasuries near 5%, even as AFFO growth and analyst price targets suggest modest further upside.",
-          "is_signal": true
-        },
-        {
-          "ticker": "O",
-          "company": "Realty Income",
-          "source": "O",
-          "category": "reit",
-          "title": "Want Over $12,000 in Passive Income? Invest $100,000 Into These 4 Unstoppable Dividend Giants.",
-          "link": "https://247wallst.com/investing/2026/12/29/want-over-12000-in-passive-income-invest-100000-into-these-4-unstoppable-dividend-giants/?.tsrc=rss",
-          "published": "Tue, 29 Dec 2026 13:32:32 +0000",
-          "summary": "Retirees who stop drawing a paycheck need cash flow that survives a market slump. One drugmaker, one bank, one biopharma leader, and one monthly payer promise to deliver it, but only one carries a yield far above the rest.",
           "is_signal": true
         },
         {
@@ -8363,17 +8363,6 @@
           "company": "W. P. Carey",
           "source": "WPC",
           "category": "reit",
-          "title": "W. P. Carey Increases Quarterly Dividend to $0.960 per Share",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/w-p-carey-increases-quarterly-213000735.html?.tsrc=rss",
-          "published": "Thu, 10 Dec 2026 21:30:00 +0000",
-          "summary": "W. P. Carey Inc. (W. P. Carey, NYSE: WPC) reported today that its Board of Directors increased its quarterly cash dividend to $0.960 per share, equivalent to an annualized dividend rate of $3.84 per share. The dividend is payable on January 15, 2027 to stockholders of record as of December 31, 2026.",
-          "is_signal": true
-        },
-        {
-          "ticker": "WPC",
-          "company": "W. P. Carey",
-          "source": "WPC",
-          "category": "reit",
           "title": "A $435,000 Portfolio of These 2 REITs Could Pay $25,000 a Year in Dividends",
           "link": "https://247wallst.com/investing/2026/12/04/a-435000-portfolio-of-these-2-reits-could-pay-25000-a-year-in-dividends/?.tsrc=rss",
           "published": "Fri, 04 Dec 2026 18:22:50 +0000",
@@ -8400,6 +8389,17 @@
           "link": "https://247wallst.com/investing/2026/12/31/3-high-yield-real-estate-dividend-stocks-to-buy-in-january-including-one-yielding-nearly-8/?.tsrc=rss",
           "published": "Thu, 31 Dec 2026 13:47:17 +0000",
           "summary": "Casino resorts, premium malls, and warehouses all pay rising dividends, yet each carries a catch that could trip up income investors. One tenant concentration and one past payout cut show where the real risks hide.",
+          "is_signal": true
+        },
+        {
+          "ticker": "WPC",
+          "company": "W. P. Carey",
+          "source": "WPC",
+          "category": "reit",
+          "title": "W. P. Carey (WPC) Stock May Be Undervalued Given Its Earnings Profile",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/w-p-carey-wpc-stock-100608909.html?.tsrc=rss",
+          "published": "Sat, 26 Dec 2026 10:06:08 +0000",
+          "summary": "W. P. Carey has delivered a 20.0% share price gain over the past three years, which puts fresh focus on whether the current US$66.32 level lines up with what its earnings can support. For investors who own the stock or are simply tracking real estate income plays, the real issue is how much of that \u2026",
           "is_signal": true
         },
         {
@@ -8658,6 +8658,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Galileonet.it",
+          "category": "broad",
+          "title": "La migrazione dimenticata dei primi Sapiens",
+          "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/",
+          "published": "2026-12-31T07:20:18Z",
+          "summary": "Uno studio su Science descrive un gruppo di sapiens provenienti dall'Africa che abit\u00f2 l'Oman per 14mila anni, in un periodo precedente alla della migrazione che port\u00f2 la nostra specie a colonizzare l\u2019intero pianeta\nL'articolo La migrazione dimenticata dei pri\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Real Capital Solutions Buys D.C. Office Tower for Nearly 70% Discount",
@@ -8753,17 +8764,6 @@
           "published": "2026-12-24T23:20:26Z",
           "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
           "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Commercial Observer",
-          "category": "broad",
-          "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
-          "link": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/",
-          "published": "2026-12-23T18:30:34Z",
-          "summary": "A joint venture led by Macerich bought the Westland Mall in suburban Miami-Dade County for $125 million, landing a nearly $25 million discount from its last trade just five years earlier. The enclosed shopping center at 1675 West 49th Street sits adjacent to \u2026",
-          "is_signal": true
         },
         {
           "ticker": "EPRT",
@@ -9199,11 +9199,11 @@
         "SBAC": {
           "name": "SBA Communications",
           "ticker": "SBAC",
-          "price": 184.57,
-          "prev_close": 189.2,
-          "pct_change": -2.45,
+          "price": 183.42,
+          "prev_close": 184.57,
+          "pct_change": -0.62,
           "market_cap": 19154182144,
-          "dividend_yield": 2.71,
+          "dividend_yield": 2.73,
           "fifty_two_week_high": 224.46,
           "fifty_two_week_low": 156.6,
           "next_earnings": "2027-03-01"
@@ -9211,11 +9211,11 @@
         "AMT": {
           "name": "American Tower",
           "ticker": "AMT",
-          "price": 196.76,
-          "prev_close": 200.89,
-          "pct_change": -2.06,
+          "price": 195.84,
+          "prev_close": 196.76,
+          "pct_change": -0.47,
           "market_cap": 90823450624,
-          "dividend_yield": 3.64,
+          "dividend_yield": 3.66,
           "fifty_two_week_high": 205.38,
           "fifty_two_week_low": 160.06,
           "next_earnings": "2027-02-23"
@@ -9223,11 +9223,11 @@
         "CCI": {
           "name": "Crown Castle",
           "ticker": "CCI",
-          "price": 89.15,
-          "prev_close": 90.98,
-          "pct_change": -2.01,
+          "price": 88.85,
+          "prev_close": 89.15,
+          "pct_change": -0.34,
           "market_cap": 37804003328,
-          "dividend_yield": 4.77,
+          "dividend_yield": 4.78,
           "fifty_two_week_high": 95.07,
           "fifty_two_week_low": 65.32,
           "next_earnings": "2027-02-03"
@@ -9235,9 +9235,9 @@
         "UNIT": {
           "name": "Uniti Group",
           "ticker": "UNIT",
-          "price": 3.89,
-          "prev_close": 4.13,
-          "pct_change": -5.81,
+          "price": 3.9,
+          "prev_close": 3.89,
+          "pct_change": 0.26,
           "market_cap": 947024576,
           "dividend_yield": 0,
           "fifty_two_week_high": 12.938,
@@ -9328,10 +9328,10 @@
           "company": "American Tower",
           "source": "AMT",
           "category": "reit",
-          "title": "American Tower Stock Is Up 10 Days in a Row, Tying Its Longest Streak Ever",
-          "link": "https://247wallst.com/investing/2026/12/25/american-tower-stock-is-up-10-days-in-a-row-tying-its-longest-streak-ever/?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 17:43:39 +0000",
-          "summary": "A $525 million Dish settlement is landing just as this tower giant chases a record, yet the last three streaks this long all ended badly. What happens next may hinge on one Monday close and a rival's very different deal.",
+          "title": "How a Roth IRA Could Protect Thousands in Annual Dividends From These 2 Tower REITs",
+          "link": "https://247wallst.com/investing/2026/12/15/how-a-roth-ira-could-protect-thousands-in-annual-dividends-from-these-2-tower-reits/?.tsrc=rss",
+          "published": "Tue, 15 Dec 2026 15:17:40 +0000",
+          "summary": "Two cell tower REITs pay out generous cash every year, yet the IRS treats most of it as ordinary income. Where you hold American Tower and SBA Communications could decide how much of that money ever reaches you.",
           "is_signal": true
         },
         {
@@ -9383,17 +9383,6 @@
           "company": "Uniti Group",
           "source": "UNIT",
           "category": "reit",
-          "title": "Why Uniti Group (UNIT) Fell Even As Sales Rose",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-uniti-group-unit-fell-200833547.html?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 20:08:33 +0000",
-          "summary": "Uniti Group has just wrapped up a year packed with headlines, from a planned merger with Windstream to fresh concerns over heavy debt and refinancing. Investors who held Uniti Group over the past year are down 41.6%, including dividends. If you were weighing a position back on 24 December 2025, that\u2026",
-          "is_signal": true
-        },
-        {
-          "ticker": "UNIT",
-          "company": "Uniti Group",
-          "source": "UNIT",
-          "category": "reit",
           "title": "Uniti Group (UNIT) Stock Still Looks Undervalued As Shares Fell 75%",
           "link": "https://finance.yahoo.com/markets/stocks/articles/uniti-group-unit-stock-still-081124286.html?.tsrc=rss",
           "published": "Fri, 18 Dec 2026 08:11:24 +0000",
@@ -9420,6 +9409,17 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/why-uniti-group-fell-even-052211528.html?.tsrc=rss",
           "published": "Thu, 10 Dec 2026 05:22:11 +0000",
           "summary": "Uniti Group has spent 2026 in the headlines for its Windstream merger, major fiber expansions and fresh financing, yet the shareholder story over the same stretch reads very differently. Investors who held Uniti Group from the start of the year are down 41.9%, including dividends. If you had made th\u2026",
+          "is_signal": true
+        },
+        {
+          "ticker": "UNIT",
+          "company": "Uniti Group",
+          "source": "UNIT",
+          "category": "reit",
+          "title": "Why Elliott Backed the Uniti (UNIT) and Windstream Merger",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-elliott-backed-uniti-unit-035820511.html?.tsrc=rss",
+          "published": "Fri, 04 Dec 2026 03:58:20 +0000",
+          "summary": "Uniti Group Inc. (NASDAQ:UNIT) holds seventh place in 10 Best Stocks to Buy for 2027 According to Billionaire Singer. Elliott Investment Management\u2019s November 16 filing put Paul Singer\u2019s holdings in focus as investors look toward 2027. The billionaire founded Elliott in 1977 after earning his law de\u2026",
           "is_signal": true
         },
         {
@@ -9700,6 +9700,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Galileonet.it",
+          "category": "broad",
+          "title": "La migrazione dimenticata dei primi Sapiens",
+          "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/",
+          "published": "2026-12-31T07:20:18Z",
+          "summary": "Uno studio su Science descrive un gruppo di sapiens provenienti dall'Africa che abit\u00f2 l'Oman per 14mila anni, in un periodo precedente alla della migrazione che port\u00f2 la nostra specie a colonizzare l\u2019intero pianeta\nL'articolo La migrazione dimenticata dei pri\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Real Capital Solutions Buys D.C. Office Tower for Nearly 70% Discount",
@@ -9795,17 +9806,6 @@
           "published": "2026-12-24T23:20:26Z",
           "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
           "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Commercial Observer",
-          "category": "broad",
-          "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
-          "link": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/",
-          "published": "2026-12-23T18:30:34Z",
-          "summary": "A joint venture led by Macerich bought the Westland Mall in suburban Miami-Dade County for $125 million, landing a nearly $25 million discount from its last trade just five years earlier. The enclosed shopping center at 1675 West 49th Street sits adjacent to \u2026",
-          "is_signal": true
         },
         {
           "ticker": "SBAC",
@@ -10165,11 +10165,11 @@
         "BXP": {
           "name": "BXP",
           "ticker": "BXP",
-          "price": 62.58,
-          "prev_close": 63.57,
-          "pct_change": -1.56,
+          "price": 60.77,
+          "prev_close": 61.88,
+          "pct_change": -1.79,
           "market_cap": 10977562624,
-          "dividend_yield": 4.47,
+          "dividend_yield": 4.61,
           "fifty_two_week_high": 74.94,
           "fifty_two_week_low": 49.72,
           "next_earnings": "2027-01-26"
@@ -10177,11 +10177,11 @@
         "BDN": {
           "name": "Brandywine Realty Trust",
           "ticker": "BDN",
-          "price": 2.97,
-          "prev_close": 3.07,
-          "pct_change": -3.26,
+          "price": 2.87,
+          "prev_close": 2.97,
+          "pct_change": -3.37,
           "market_cap": 489510592,
-          "dividend_yield": 10.77,
+          "dividend_yield": 11.15,
           "fifty_two_week_high": 3.35,
           "fifty_two_week_low": 2.47,
           "next_earnings": "2027-02-03"
@@ -10189,11 +10189,11 @@
         "CDP": {
           "name": "COPT Defense Properties",
           "ticker": "CDP",
-          "price": 31.21,
-          "prev_close": 31.8,
-          "pct_change": -1.86,
+          "price": 30.8,
+          "prev_close": 30.89,
+          "pct_change": -0.29,
           "market_cap": 3568265472,
-          "dividend_yield": 4.1,
+          "dividend_yield": 4.16,
           "fifty_two_week_high": 38.9,
           "fifty_two_week_low": 27.06,
           "next_earnings": "2027-02-04"
@@ -10201,11 +10201,11 @@
         "CUZ": {
           "name": "Cousins Properties",
           "ticker": "CUZ",
-          "price": 29.26,
-          "prev_close": 29.95,
-          "pct_change": -2.3,
+          "price": 29.24,
+          "prev_close": 29.26,
+          "pct_change": -0.07,
           "market_cap": 4813654016,
-          "dividend_yield": 4.37,
+          "dividend_yield": 4.38,
           "fifty_two_week_high": 32.95,
           "fifty_two_week_low": 21.03,
           "next_earnings": "2027-02-04"
@@ -10213,11 +10213,11 @@
         "DEA": {
           "name": "Easterly Government Properties",
           "ticker": "DEA",
-          "price": 20.65,
-          "prev_close": 21.08,
-          "pct_change": -2.04,
+          "price": 20.29,
+          "prev_close": 20.65,
+          "pct_change": -1.74,
           "market_cap": 994327872,
-          "dividend_yield": 8.72,
+          "dividend_yield": 8.87,
           "fifty_two_week_high": 25.96,
           "fifty_two_week_low": 20.25,
           "next_earnings": "2027-02-22"
@@ -10225,11 +10225,11 @@
         "ESRT": {
           "name": "Empire State Realty Trust",
           "ticker": "ESRT",
-          "price": 5.14,
-          "prev_close": 5.26,
-          "pct_change": -2.28,
+          "price": 5.08,
+          "prev_close": 5.14,
+          "pct_change": -1.17,
           "market_cap": 1475277440,
-          "dividend_yield": 2.72,
+          "dividend_yield": 2.76,
           "fifty_two_week_high": 6.91,
           "fifty_two_week_low": 3.93,
           "next_earnings": "2027-02-23"
@@ -10237,9 +10237,9 @@
         "FSP": {
           "name": "Franklin Street Properties Corp.",
           "ticker": "FSP",
-          "price": 0.31,
-          "prev_close": 0.33,
-          "pct_change": -6.06,
+          "price": 0.33,
+          "prev_close": 0.31,
+          "pct_change": 6.45,
           "market_cap": 34833520,
           "dividend_yield": 0,
           "fifty_two_week_high": 0.98,
@@ -10249,11 +10249,11 @@
         "HIW": {
           "name": "Highwoods Properties",
           "ticker": "HIW",
-          "price": 28.32,
-          "prev_close": 28.9,
-          "pct_change": -2.01,
+          "price": 27.91,
+          "prev_close": 28.32,
+          "pct_change": -1.45,
           "market_cap": 3135202048,
-          "dividend_yield": 7.06,
+          "dividend_yield": 7.17,
           "fifty_two_week_high": 35.44,
           "fifty_two_week_low": 20.45,
           "next_earnings": "2027-02-09"
@@ -10261,9 +10261,9 @@
         "HPP": {
           "name": "Hudson Pacific Properties",
           "ticker": "HPP",
-          "price": 7.48,
-          "prev_close": 7.82,
-          "pct_change": -4.35,
+          "price": 7.33,
+          "prev_close": 7.48,
+          "pct_change": -2.01,
           "market_cap": 397789856,
           "dividend_yield": 0,
           "fifty_two_week_high": 17.2,
@@ -10273,11 +10273,11 @@
         "KRC": {
           "name": "Kilroy Realty Corporation",
           "ticker": "KRC",
-          "price": 32.98,
-          "prev_close": 33.99,
-          "pct_change": -2.97,
+          "price": 32.33,
+          "prev_close": 32.44,
+          "pct_change": -0.34,
           "market_cap": 3796918016,
-          "dividend_yield": 6.55,
+          "dividend_yield": 6.68,
           "fifty_two_week_high": 40.85,
           "fifty_two_week_low": 27.36,
           "next_earnings": "2027-02-08"
@@ -10285,11 +10285,11 @@
         "ONL": {
           "name": "Orion Properties Inc.",
           "ticker": "ONL",
-          "price": 2.51,
-          "prev_close": 2.59,
-          "pct_change": -3.09,
+          "price": 2.45,
+          "prev_close": 2.49,
+          "pct_change": -1.61,
           "market_cap": 139759552,
-          "dividend_yield": 3.19,
+          "dividend_yield": 3.27,
           "fifty_two_week_high": 3.05,
           "fifty_two_week_low": 1.89,
           "next_earnings": "2027-03-04"
@@ -10297,9 +10297,9 @@
         "PDM": {
           "name": "Piedmont Realty Trust",
           "ticker": "PDM",
-          "price": 9.15,
-          "prev_close": 9.41,
-          "pct_change": -2.76,
+          "price": 9.0,
+          "prev_close": 9.15,
+          "pct_change": -1.64,
           "market_cap": 1114422016,
           "dividend_yield": 0,
           "fifty_two_week_high": 10.23,
@@ -10309,11 +10309,11 @@
         "SLG": {
           "name": "SL Green Realty Corp.",
           "ticker": "SLG",
-          "price": 51.24,
-          "prev_close": 52.47,
-          "pct_change": -2.34,
+          "price": 48.77,
+          "prev_close": 50.62,
+          "pct_change": -3.66,
           "market_cap": 3746435328,
-          "dividend_yield": 4.82,
+          "dividend_yield": 5.06,
           "fifty_two_week_high": 60.09,
           "fifty_two_week_low": 34.77,
           "next_earnings": "2027-01-27"
@@ -10468,17 +10468,6 @@
           "company": "Cousins Properties",
           "source": "CUZ",
           "category": "reit",
-          "title": "Cousins Properties Announces Its Fourth Quarter 2026 Common Stock Dividend",
-          "link": "https://finance.yahoo.com/real-estate/articles/cousins-properties-announces-fourth-quarter-211500427.html?.tsrc=rss",
-          "published": "Thu, 17 Dec 2026 21:15:00 +0000",
-          "summary": "Cousins Properties (NYSE: CUZ) announced today that its Board of Directors has declared a cash dividend of $0.32 per common share for the fourth quarter of 2026. The fourth quarter dividend will be payable on January 13, 2027 to common shareholders of record on January 4, 2027.",
-          "is_signal": true
-        },
-        {
-          "ticker": "CUZ",
-          "company": "Cousins Properties",
-          "source": "CUZ",
-          "category": "reit",
           "title": "Cousins Properties: 3 Key Takeaways for Long-Term Investors",
           "link": "https://www.fool.com/earnings/takeaways/2026/12/08/cousins-properties-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
           "published": "Wed, 09 Dec 2026 01:57:02 +0000",
@@ -10495,6 +10484,17 @@
           "published": "Sun, 29 Nov 2026 16:05:28 +0000",
           "summary": "Cousins Properties has ridden a strong three year run, and the share price now puts a clear question on the table for investors who focus on cash flows. After that kind of climb, the issue is whether the current US$30.41 price fairly reflects the cash the business can generate over time. The stock i\u2026",
           "is_signal": false
+        },
+        {
+          "ticker": "CUZ",
+          "company": "Cousins Properties",
+          "source": "CUZ",
+          "category": "reit",
+          "title": "Cousins Joins Trammell Crow on Uptown Dallas Tower Site",
+          "link": "https://www.credaily.com/briefs/cousins-joins-trammell-crow-on-uptown-dallas-tower-site/?.tsrc=rss",
+          "published": "Tue, 03 Nov 2026 16:35:32 +0000",
+          "summary": "Cousins Properties teamed up with Trammell Crow to buy the 2.3-acre site for Morgan Stanley's planned $1.2 billion Uptown Dallas tower.",
+          "is_signal": true
         },
         {
           "ticker": "DEA",
@@ -11060,6 +11060,17 @@
         {
           "ticker": null,
           "company": null,
+          "source": "Galileonet.it",
+          "category": "broad",
+          "title": "La migrazione dimenticata dei primi Sapiens",
+          "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/",
+          "published": "2026-12-31T07:20:18Z",
+          "summary": "Uno studio su Science descrive un gruppo di sapiens provenienti dall'Africa che abit\u00f2 l'Oman per 14mila anni, in un periodo precedente alla della migrazione che port\u00f2 la nostra specie a colonizzare l\u2019intero pianeta\nL'articolo La migrazione dimenticata dei pri\u2026",
+          "is_signal": false
+        },
+        {
+          "ticker": null,
+          "company": null,
           "source": "Commercial Observer",
           "category": "broad",
           "title": "Real Capital Solutions Buys D.C. Office Tower for Nearly 70% Discount",
@@ -11155,17 +11166,6 @@
           "published": "2026-12-24T23:20:26Z",
           "summary": "Bremencito, \u00a1bienvenide a OpenStreetMap! Como una contribuidora de OpenStreetMap que valora profundamente la precisi\u00f3n, not\u00e9 que en Penonom\u00e9 algunas ediciones de tu local presentan ciertos detallitos que podr\u00edamos mejorar.\n\nNot\u00e9 que la edificaci\u00f3n qued\u00f3 un po\u2026",
           "is_signal": false
-        },
-        {
-          "ticker": null,
-          "company": null,
-          "source": "Commercial Observer",
-          "category": "broad",
-          "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
-          "link": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/",
-          "published": "2026-12-23T18:30:34Z",
-          "summary": "A joint venture led by Macerich bought the Westland Mall in suburban Miami-Dade County for $125 million, landing a nearly $25 million discount from its last trade just five years earlier. The enclosed shopping center at 1675 West 49th Street sits adjacent to \u2026",
-          "is_signal": true
         },
         {
           "ticker": "BXP",
@@ -11373,11 +11373,11 @@
         "CTRE": {
           "name": "CareTrust REIT",
           "ticker": "CTRE",
-          "price": 38.9,
-          "prev_close": 39.24,
-          "pct_change": -0.87,
+          "price": 37.95,
+          "prev_close": 38.51,
+          "pct_change": -1.45,
           "market_cap": 9778119680,
-          "dividend_yield": 4.01,
+          "dividend_yield": 4.11,
           "fifty_two_week_high": 43.62,
           "fifty_two_week_low": 34.74,
           "next_earnings": "2027-02-18"
@@ -11385,11 +11385,11 @@
         "WELL": {
           "name": "Welltower",
           "ticker": "WELL",
-          "price": 261.72,
-          "prev_close": 263.08,
-          "pct_change": -0.52,
+          "price": 257.01,
+          "prev_close": 261.72,
+          "pct_change": -1.8,
           "market_cap": 188545073152,
-          "dividend_yield": 1.3,
+          "dividend_yield": 1.32,
           "fifty_two_week_high": 267.67,
           "fifty_two_week_low": 181.47,
           "next_earnings": "2027-02-09"
@@ -11397,11 +11397,11 @@
         "VTR": {
           "name": "Ventas",
           "ticker": "VTR",
-          "price": 91.25,
-          "prev_close": 92.23,
-          "pct_change": -1.06,
+          "price": 89.39,
+          "prev_close": 90.73,
+          "pct_change": -1.48,
           "market_cap": 47271219200,
-          "dividend_yield": 2.28,
+          "dividend_yield": 2.33,
           "fifty_two_week_high": 101.6,
           "fifty_two_week_low": 73.82,
           "next_earnings": "2027-02-03"
@@ -11409,11 +11409,11 @@
         "DOC": {
           "name": "Healthpeak Properties",
           "ticker": "DOC",
-          "price": 20.55,
-          "prev_close": 20.77,
-          "pct_change": -1.06,
+          "price": 20.08,
+          "prev_close": 20.55,
+          "pct_change": -2.29,
           "market_cap": 14578456576,
-          "dividend_yield": 5.94,
+          "dividend_yield": 6.08,
           "fifty_two_week_high": 22.95,
           "fifty_two_week_low": 15.7,
           "next_earnings": "2027-02-01"
@@ -11421,11 +11421,11 @@
         "AHR": {
           "name": "American Healthcare REIT",
           "ticker": "AHR",
-          "price": 64.67,
-          "prev_close": 65.61,
-          "pct_change": -1.43,
+          "price": 63.63,
+          "prev_close": 64.42,
+          "pct_change": -1.23,
           "market_cap": 14766514176,
-          "dividend_yield": 1.55,
+          "dividend_yield": 1.57,
           "fifty_two_week_high": 66.74,
           "fifty_two_week_low": 44.81,
           "next_earnings": "2027-02-25"
@@ -11433,11 +11433,11 @@
         "ARE": {
           "name": "Alexandria Real Estate Equities",
           "ticker": "ARE",
-          "price": 39.9,
-          "prev_close": 40.24,
-          "pct_change": -0.84,
+          "price": 37.94,
+          "prev_close": 39.18,
+          "pct_change": -3.16,
           "market_cap": 6607654400,
-          "dividend_yield": 7.22,
+          "dividend_yield": 7.59,
           "fifty_two_week_high": 59.76,
           "fifty_two_week_low": 37.4,
           "next_earnings": "2027-01-25"
@@ -11445,11 +11445,11 @@
         "HR": {
           "name": "Healthcare Realty Trust",
           "ticker": "HR",
-          "price": 20.65,
-          "prev_close": 20.9,
-          "pct_change": -1.2,
+          "price": 20.41,
+          "prev_close": 20.65,
+          "pct_change": -1.16,
           "market_cap": 7083913216,
-          "dividend_yield": 4.65,
+          "dividend_yield": 4.7,
           "fifty_two_week_high": 22.04,
           "fifty_two_week_low": 16.31,
           "next_earnings": "2027-02-11"
@@ -11457,11 +11457,11 @@
         "SBRA": {
           "name": "Sabra Health Care REIT",
           "ticker": "SBRA",
-          "price": 22.03,
-          "prev_close": 22.24,
-          "pct_change": -0.94,
+          "price": 21.68,
+          "prev_close": 22.03,
+          "pct_change": -1.59,
           "market_cap": 5679324672,
-          "dividend_yield": 5.45,
+          "dividend_yield": 5.54,
           "fifty_two_week_high": 22.87,
           "fifty_two_week_low": 17.54,
           "next_earnings": "2027-02-11"
@@ -11469,11 +11469,11 @@
         "NHI": {
           "name": "National Health Investors",
           "ticker": "NHI",
-          "price": 64.37,
-          "prev_close": 64.63,
-          "pct_change": -0.4,
+          "price": 62.48,
+          "prev_close": 63.43,
+          "pct_change": -1.5,
           "market_cap": 3068419840,
-          "dividend_yield": 5.84,
+          "dividend_yield": 6.02,
           "fifty_two_week_high": 91.38,
           "fifty_two_week_low": 59.05,
           "next_earnings": "2027-02-25"
@@ -11481,11 +11481,11 @@
         "OHI": {
           "name": "Omega Healthcare Investors",
           "ticker": "OHI",
-          "price": 47.78,
-          "prev_close": 48.28,
-          "pct_change": -1.04,
+          "price": 47.34,
+          "prev_close": 47.78,
+          "pct_change": -0.92,
           "market_cap": 15065085952,
-          "dividend_yield": 5.69,
+          "dividend_yield": 5.75,
           "fifty_two_week_high": 52.39,
           "fifty_two_week_low": 42.18,
           "next_earnings": "2027-02-04"
@@ -11493,11 +11493,11 @@
         "LTC": {
           "name": "LTC Properties",
           "ticker": "LTC",
-          "price": 44.22,
-          "prev_close": 44.9,
-          "pct_change": -1.51,
+          "price": 43.31,
+          "prev_close": 44.22,
+          "pct_change": -2.06,
           "market_cap": 2433661184,
-          "dividend_yield": 5.16,
+          "dividend_yield": 5.26,
           "fifty_two_week_high": 46.92,
           "fifty_two_week_low": 33.86,
           "next_earnings": "2027-02-23"
@@ -11505,9 +11505,9 @@
         "DHC": {
           "name": "Diversified Healthcare Trust",
           "ticker": "DHC",
-          "price": 8.3,
-          "prev_close": 8.29,
-          "pct_change": 0.12,
+          "price": 8.06,
+          "prev_close": 8.3,
+          "pct_change": -2.89,
           "market_cap": 1954785024,
           "dividend_yield": 30,
           "fifty_two_week_high": 9.66,
@@ -11517,11 +11517,11 @@
         "CHCT": {
           "name": "Community Healthcare Trust",
           "ticker": "CHCT",
-          "price": 15.6,
-          "prev_close": 15.88,
-          "pct_change": -1.76,
+          "price": 15.26,
+          "prev_close": 15.6,
+          "pct_change": -2.18,
           "market_cap": 438563008,
-          "dividend_yield": 10.37,
+          "dividend_yield": 10.6,
           "fifty_two_week_high": 19.165,
           "fifty_two_week_low": 12.58,
           "next_earnings": "2027-02-16"
@@ -11529,11 +11529,11 @@
         "UHT": {
           "name": "Universal Health Realty Income Trust",
           "ticker": "UHT",
-          "price": 37.57,
-          "prev_close": 38.07,
-          "pct_change": -1.31,
+          "price": 36.75,
+          "prev_close": 37.57,
+          "pct_change": -2.18,
           "market_cap": 510813568,
-          "dividend_yield": 8.04,
+          "dividend_yield": 8.22,
           "fifty_two_week_high": 46.3,
           "fifty_two_week_low": 35.6,
           "next_earnings": "2027-02-24"
@@ -11541,11 +11541,11 @@
         "STRW": {
           "name": "Strawberry Fields REIT",
           "ticker": "STRW",
-          "price": 12.61,
-          "prev_close": 12.3,
-          "pct_change": 2.52,
+          "price": 12.19,
+          "prev_close": 12.61,
+          "pct_change": -3.33,
           "market_cap": 692712384,
-          "dividend_yield": 5.39,
+          "dividend_yield": 5.58,
           "fifty_two_week_high": 14.75,
           "fifty_two_week_low": 11.278,
           "next_earnings": "2027-02-18"
@@ -11553,11 +11553,11 @@
         "MRP": {
           "name": "Millrose Properties",
           "ticker": "MRP",
-          "price": 21.97,
-          "prev_close": 22.65,
-          "pct_change": -3.0,
+          "price": 22.15,
+          "prev_close": 21.97,
+          "pct_change": 0.82,
           "market_cap": 3677961472,
-          "dividend_yield": 14.57,
+          "dividend_yield": 14.45,
           "fifty_two_week_high": 32.595,
           "fifty_two_week_low": 21.07,
           "next_earnings": "2027-02-25"
@@ -11565,11 +11565,11 @@
         "ESS": {
           "name": "Essex Property Trust",
           "ticker": "ESS",
-          "price": 275.63,
-          "prev_close": 279.66,
-          "pct_change": -1.44,
+          "price": 271.7,
+          "prev_close": 275.63,
+          "pct_change": -1.43,
           "market_cap": 18747834368,
-          "dividend_yield": 3.76,
+          "dividend_yield": 3.81,
           "fifty_two_week_high": 303.35,
           "fifty_two_week_low": 238.46,
           "next_earnings": "2027-02-03"
@@ -11577,11 +11577,11 @@
         "MAA": {
           "name": "Mid-America Apartment Communities",
           "ticker": "MAA",
-          "price": 119.91,
-          "prev_close": 121.98,
-          "pct_change": -1.7,
+          "price": 118.41,
+          "prev_close": 119.91,
+          "pct_change": -1.25,
           "market_cap": 14081697792,
-          "dividend_yield": 5.12,
+          "dividend_yield": 5.19,
           "fifty_two_week_high": 144.41,
           "fifty_two_week_low": 111.71,
           "next_earnings": "2027-02-03"
@@ -11589,11 +11589,11 @@
         "UDR": {
           "name": "UDR Inc",
           "ticker": "UDR",
-          "price": 37.66,
-          "prev_close": 38.3,
-          "pct_change": -1.67,
+          "price": 37.31,
+          "prev_close": 37.66,
+          "pct_change": -0.93,
           "market_cap": 13543111680,
-          "dividend_yield": 4.62,
+          "dividend_yield": 4.66,
           "fifty_two_week_high": 42.0,
           "fifty_two_week_low": 33.1,
           "next_earnings": "2027-02-10"
@@ -11601,11 +11601,11 @@
         "CPT": {
           "name": "Camden Property Trust",
           "ticker": "CPT",
-          "price": 99.28,
-          "prev_close": 100.92,
-          "pct_change": -1.63,
+          "price": 97.83,
+          "prev_close": 99.28,
+          "pct_change": -1.46,
           "market_cap": 9789816832,
-          "dividend_yield": 4.27,
+          "dividend_yield": 4.33,
           "fifty_two_week_high": 119.81,
           "fifty_two_week_low": 94.9,
           "next_earnings": "2027-02-04"
@@ -11613,11 +11613,11 @@
         "IRT": {
           "name": "Independence Realty Trust",
           "ticker": "IRT",
-          "price": 15.39,
-          "prev_close": 15.59,
-          "pct_change": -1.28,
+          "price": 15.09,
+          "prev_close": 15.39,
+          "pct_change": -1.95,
           "market_cap": 3648933632,
-          "dividend_yield": 4.68,
+          "dividend_yield": 4.77,
           "fifty_two_week_high": 17.7,
           "fifty_two_week_low": 14.33,
           "next_earnings": "2027-02-10"
@@ -11625,11 +11625,11 @@
         "CSR": {
           "name": "Centerspace",
           "ticker": "CSR",
-          "price": 58.8,
-          "prev_close": 59.37,
-          "pct_change": -0.96,
+          "price": 57.27,
+          "prev_close": 58.8,
+          "pct_change": -2.6,
           "market_cap": 1975873664,
-          "dividend_yield": 5.24,
+          "dividend_yield": 5.38,
           "fifty_two_week_high": 69.61,
           "fifty_two_week_low": 52.0,
           "next_earnings": "2027-02-16"
@@ -11638,8 +11638,8 @@
           "name": "Apartment Investment and Management",
           "ticker": "AIV",
           "price": 1.3,
-          "prev_close": 1.22,
-          "pct_change": 6.56,
+          "prev_close": 1.3,
+          "pct_change": 0.0,
           "market_cap": 201380832,
           "dividend_yield": 0,
           "fifty_two_week_high": 6.04,
@@ -11649,11 +11649,11 @@
         "NXRT": {
           "name": "NexPoint Residential Trust",
           "ticker": "NXRT",
-          "price": 15.84,
-          "prev_close": 15.93,
-          "pct_change": -0.56,
+          "price": 15.57,
+          "prev_close": 15.84,
+          "pct_change": -1.7,
           "market_cap": 803471168,
-          "dividend_yield": 13.38,
+          "dividend_yield": 13.62,
           "fifty_two_week_high": 31.935,
           "fifty_two_week_low": 13.83,
           "next_earnings": "2027-02-23"
@@ -11661,11 +11661,11 @@
         "AMH": {
           "name": "American Homes 4 Rent",
           "ticker": "AMH",
-          "price": 33.26,
-          "prev_close": 33.64,
-          "pct_change": -1.13,
+          "price": 32.82,
+          "prev_close": 33.26,
+          "pct_change": -1.32,
           "market_cap": 13378513920,
-          "dividend_yield": 3.97,
+          "dividend_yield": 4.02,
           "fifty_two_week_high": 35.07,
           "fifty_two_week_low": 27.22,
           "next_earnings": "2027-02-18"
@@ -11673,11 +11673,11 @@
         "INVH": {
           "name": "Invitation Homes",
           "ticker": "INVH",
-          "price": 27.28,
-          "prev_close": 27.53,
-          "pct_change": -0.91,
+          "price": 26.93,
+          "prev_close": 27.28,
+          "pct_change": -1.28,
           "market_cap": 15574994944,
-          "dividend_yield": 4.55,
+          "dividend_yield": 4.6,
           "fifty_two_week_high": 30.893,
           "fifty_two_week_low": 24.25,
           "next_earnings": "2027-02-17"
@@ -11685,11 +11685,11 @@
         "SUI": {
           "name": "Sun Communities",
           "ticker": "SUI",
-          "price": 121.24,
-          "prev_close": 123.47,
-          "pct_change": -1.81,
+          "price": 119.39,
+          "prev_close": 120.12,
+          "pct_change": -0.61,
           "market_cap": 14816034816,
-          "dividend_yield": 3.7,
+          "dividend_yield": 3.75,
           "fifty_two_week_high": 137.85,
           "fifty_two_week_low": 109.77,
           "next_earnings": "2027-02-23"
@@ -11697,11 +11697,11 @@
         "ELS": {
           "name": "Equity LifeStyle Properties",
           "ticker": "ELS",
-          "price": 61.97,
-          "prev_close": 63.18,
-          "pct_change": -1.92,
+          "price": 61.29,
+          "prev_close": 61.97,
+          "pct_change": -1.1,
           "market_cap": 12333504512,
-          "dividend_yield": 3.5,
+          "dividend_yield": 3.54,
           "fifty_two_week_high": 69.0,
           "fifty_two_week_low": 57.46,
           "next_earnings": "2027-01-27"
@@ -11709,11 +11709,11 @@
         "UMH": {
           "name": "UMH Properties",
           "ticker": "UMH",
-          "price": 14.34,
-          "prev_close": 14.57,
-          "pct_change": -1.58,
+          "price": 14.24,
+          "prev_close": 14.34,
+          "pct_change": -0.7,
           "market_cap": 1220793600,
-          "dividend_yield": 6.28,
+          "dividend_yield": 6.32,
           "fifty_two_week_high": 16.77,
           "fifty_two_week_low": 13.81,
           "next_earnings": "2027-02-24"
@@ -11721,9 +11721,9 @@
         "LEN": {
           "name": "Lennar",
           "ticker": "LEN",
-          "price": 60.63,
-          "prev_close": 63.29,
-          "pct_change": -4.2,
+          "price": 60.54,
+          "prev_close": 60.63,
+          "pct_change": -0.15,
           "market_cap": 14402481152,
           "dividend_yield": 3.3,
           "fifty_two_week_high": 124.16,
@@ -11734,8 +11734,8 @@
           "name": "Five Point Holdings",
           "ticker": "FPH",
           "price": 3.96,
-          "prev_close": 4.06,
-          "pct_change": -2.46,
+          "prev_close": 3.96,
+          "pct_change": 0.0,
           "market_cap": 586236672,
           "dividend_yield": 0,
           "fifty_two_week_high": 5.97,
@@ -11745,11 +11745,11 @@
         "TRNO": {
           "name": "Terreno Realty",
           "ticker": "TRNO",
-          "price": 64.18,
-          "prev_close": 65.13,
-          "pct_change": -1.46,
+          "price": 63.2,
+          "prev_close": 64.18,
+          "pct_change": -1.53,
           "market_cap": 6936009728,
-          "dividend_yield": 3.55,
+          "dividend_yield": 3.61,
           "fifty_two_week_high": 78.94,
           "fifty_two_week_low": 57.95,
           "next_earnings": "2027-02-03"
@@ -11757,11 +11757,11 @@
         "PLD": {
           "name": "Prologis",
           "ticker": "PLD",
-          "price": 129.58,
-          "prev_close": 131.64,
-          "pct_change": -1.56,
+          "price": 127.84,
+          "prev_close": 129.58,
+          "pct_change": -1.34,
           "market_cap": 124295118848,
-          "dividend_yield": 3.3,
+          "dividend_yield": 3.35,
           "fifty_two_week_high": 153.35,
           "fifty_two_week_low": 122.18,
           "next_earnings": "2027-01-21"
@@ -11769,11 +11769,11 @@
         "EGP": {
           "name": "EastGroup Properties",
           "ticker": "EGP",
-          "price": 199.2,
-          "prev_close": 202.15,
-          "pct_change": -1.46,
+          "price": 195.77,
+          "prev_close": 197.45,
+          "pct_change": -0.85,
           "market_cap": 10527462400,
-          "dividend_yield": 3.51,
+          "dividend_yield": 3.58,
           "fifty_two_week_high": 226.71,
           "fifty_two_week_low": 176.7,
           "next_earnings": "2027-02-03"
@@ -11781,11 +11781,11 @@
         "REXR": {
           "name": "Rexford Industrial",
           "ticker": "REXR",
-          "price": 36.69,
-          "prev_close": 37.42,
-          "pct_change": -1.95,
+          "price": 35.82,
+          "prev_close": 36.25,
+          "pct_change": -1.2,
           "market_cap": 7800206336,
-          "dividend_yield": 4.74,
+          "dividend_yield": 4.86,
           "fifty_two_week_high": 41.6,
           "fifty_two_week_low": 32.14,
           "next_earnings": "2027-02-03"
@@ -11793,11 +11793,11 @@
         "LINE": {
           "name": "Lineage Inc",
           "ticker": "LINE",
-          "price": 30.54,
-          "prev_close": 31.45,
-          "pct_change": -2.89,
+          "price": 29.29,
+          "prev_close": 30.01,
+          "pct_change": -2.39,
           "market_cap": 7286767104,
-          "dividend_yield": 6.97,
+          "dividend_yield": 7.27,
           "fifty_two_week_high": 45.75,
           "fifty_two_week_low": 28.92,
           "next_earnings": "2027-03-03"
@@ -11805,11 +11805,11 @@
         "FR": {
           "name": "First Industrial Realty Trust",
           "ticker": "FR",
-          "price": 56.08,
-          "prev_close": 56.8,
-          "pct_change": -1.27,
+          "price": 54.91,
+          "prev_close": 55.58,
+          "pct_change": -1.21,
           "market_cap": 7523976192,
-          "dividend_yield": 3.57,
+          "dividend_yield": 3.64,
           "fifty_two_week_high": 69.88,
           "fifty_two_week_low": 53.0,
           "next_earnings": "2027-02-10"
@@ -11817,11 +11817,11 @@
         "STAG": {
           "name": "STAG Industrial",
           "ticker": "STAG",
-          "price": 36.99,
-          "prev_close": 37.62,
-          "pct_change": -1.67,
+          "price": 36.17,
+          "prev_close": 36.6,
+          "pct_change": -1.18,
           "market_cap": 7116972544,
-          "dividend_yield": 4.19,
+          "dividend_yield": 4.29,
           "fifty_two_week_high": 42.61,
           "fifty_two_week_low": 35.14,
           "next_earnings": "2027-02-10"
@@ -11829,11 +11829,11 @@
         "COLD": {
           "name": "Americold Realty Trust",
           "ticker": "COLD",
-          "price": 15.61,
-          "prev_close": 16.11,
-          "pct_change": -3.1,
+          "price": 14.99,
+          "prev_close": 15.38,
+          "pct_change": -2.54,
           "market_cap": 4300606464,
-          "dividend_yield": 5.89,
+          "dividend_yield": 6.14,
           "fifty_two_week_high": 16.92,
           "fifty_two_week_low": 10.7,
           "next_earnings": "2027-02-18"
@@ -11841,23 +11841,23 @@
         "IIPR": {
           "name": "Innovative Industrial Properties",
           "ticker": "IIPR",
-          "price": 44.04,
-          "prev_close": 44.95,
-          "pct_change": -2.02,
+          "price": 40.77,
+          "prev_close": 42.14,
+          "pct_change": -3.25,
           "market_cap": 1124064000,
-          "dividend_yield": 17.26,
+          "dividend_yield": 18.64,
           "fifty_two_week_high": 65.38,
-          "fifty_two_week_low": 40.6,
+          "fifty_two_week_low": 40.59,
           "next_earnings": "2027-02-22"
         },
         "ILPT": {
           "name": "Industrial Logistics Properties Trust",
           "ticker": "ILPT",
-          "price": 6.05,
-          "prev_close": 6.33,
-          "pct_change": -4.42,
+          "price": 6.01,
+          "prev_close": 6.05,
+          "pct_change": -0.66,
           "market_cap": 402566848,
-          "dividend_yield": 4.96,
+          "dividend_yield": 4.99,
           "fifty_two_week_high": 9.43,
           "fifty_two_week_low": 5.13,
           "next_earnings": "2027-02-17"
@@ -11865,11 +11865,11 @@
         "MAC": {
           "name": "Macerich",
           "ticker": "MAC",
-          "price": 22.57,
-          "prev_close": 23.0,
-          "pct_change": -1.87,
+          "price": 22.13,
+          "prev_close": 22.57,
+          "pct_change": -1.95,
           "market_cap": 6529619968,
-          "dividend_yield": 3.01,
+          "dividend_yield": 3.07,
           "fifty_two_week_high": 26.68,
           "fifty_two_week_low": 17.62,
           "next_earnings": "2027-02-18"
@@ -11877,11 +11877,11 @@
         "SPG": {
           "name": "Simon Property Group",
           "ticker": "SPG",
-          "price": 221.99,
-          "prev_close": 225.13,
-          "pct_change": -1.39,
+          "price": 218.4,
+          "prev_close": 221.99,
+          "pct_change": -1.62,
           "market_cap": 82671861760,
-          "dividend_yield": 4.14,
+          "dividend_yield": 4.21,
           "fifty_two_week_high": 238.5,
           "fifty_two_week_low": 177.88,
           "next_earnings": "2027-02-01"
@@ -11889,11 +11889,11 @@
         "CBL": {
           "name": "CBL Properties",
           "ticker": "CBL",
-          "price": 46.35,
-          "prev_close": 46.04,
-          "pct_change": 0.67,
+          "price": 44.78,
+          "prev_close": 46.35,
+          "pct_change": -3.39,
           "market_cap": 1385528448,
-          "dividend_yield": 5.39,
+          "dividend_yield": 5.58,
           "fifty_two_week_high": 60.4,
           "fifty_two_week_low": 34.1,
           "next_earnings": "2027-02-11"
@@ -11901,11 +11901,11 @@
         "KIM": {
           "name": "Kimco Realty",
           "ticker": "KIM",
-          "price": 24.81,
-          "prev_close": 25.18,
-          "pct_change": -1.47,
+          "price": 24.43,
+          "prev_close": 24.81,
+          "pct_change": -1.53,
           "market_cap": 16233457664,
-          "dividend_yield": 4.51,
+          "dividend_yield": 4.58,
           "fifty_two_week_high": 26.65,
           "fifty_two_week_low": 19.97,
           "next_earnings": "2027-02-11"
@@ -11913,11 +11913,11 @@
         "REG": {
           "name": "Regency Centers",
           "ticker": "REG",
-          "price": 72.67,
-          "prev_close": 73.84,
-          "pct_change": -1.58,
+          "price": 71.9,
+          "prev_close": 72.67,
+          "pct_change": -1.06,
           "market_cap": 13442659328,
-          "dividend_yield": 4.4,
+          "dividend_yield": 4.45,
           "fifty_two_week_high": 83.66,
           "fifty_two_week_low": 67.35,
           "next_earnings": "2027-02-04"
@@ -11925,11 +11925,11 @@
         "FRT": {
           "name": "Federal Realty Investment Trust",
           "ticker": "FRT",
-          "price": 109.41,
-          "prev_close": 110.69,
-          "pct_change": -1.16,
+          "price": 107.66,
+          "prev_close": 109.41,
+          "pct_change": -1.6,
           "market_cap": 9317754880,
-          "dividend_yield": 4.24,
+          "dividend_yield": 4.31,
           "fifty_two_week_high": 128.21,
           "fifty_two_week_low": 98.33,
           "next_earnings": "2027-02-12"
@@ -11937,11 +11937,11 @@
         "BRX": {
           "name": "Brixmor Property Group",
           "ticker": "BRX",
-          "price": 29.52,
-          "prev_close": 29.96,
-          "pct_change": -1.47,
+          "price": 29.04,
+          "prev_close": 29.52,
+          "pct_change": -1.63,
           "market_cap": 8911571968,
-          "dividend_yield": 4.47,
+          "dividend_yield": 4.55,
           "fifty_two_week_high": 32.86,
           "fifty_two_week_low": 25.4,
           "next_earnings": "2027-02-03"
@@ -11949,11 +11949,11 @@
         "KRG": {
           "name": "Kite Realty Group Trust",
           "ticker": "KRG",
-          "price": 24.2,
-          "prev_close": 24.47,
-          "pct_change": -1.1,
+          "price": 23.83,
+          "prev_close": 24.2,
+          "pct_change": -1.53,
           "market_cap": 4844030464,
-          "dividend_yield": 4.79,
+          "dividend_yield": 4.87,
           "fifty_two_week_high": 29.92,
           "fifty_two_week_low": 22.58,
           "next_earnings": "2027-02-16"
@@ -11961,11 +11961,11 @@
         "PECO": {
           "name": "Phillips Edison & Company",
           "ticker": "PECO",
-          "price": 39.63,
-          "prev_close": 40.24,
-          "pct_change": -1.52,
+          "price": 39.04,
+          "prev_close": 39.63,
+          "pct_change": -1.49,
           "market_cap": 5520256000,
-          "dividend_yield": 3.48,
+          "dividend_yield": 3.53,
           "fifty_two_week_high": 44.375,
           "fifty_two_week_low": 34.575,
           "next_earnings": "2027-02-04"
@@ -11973,11 +11973,11 @@
         "SKT": {
           "name": "Tanger Inc",
           "ticker": "SKT",
-          "price": 36.92,
-          "prev_close": 37.47,
-          "pct_change": -1.47,
+          "price": 36.44,
+          "prev_close": 36.92,
+          "pct_change": -1.3,
           "market_cap": 4355974656,
-          "dividend_yield": 3.39,
+          "dividend_yield": 3.43,
           "fifty_two_week_high": 42.53,
           "fifty_two_week_low": 31.13,
           "next_earnings": "2027-02-23"
@@ -11985,11 +11985,11 @@
         "AKR": {
           "name": "Acadia Realty Trust",
           "ticker": "AKR",
-          "price": 19.5,
-          "prev_close": 20.09,
-          "pct_change": -2.94,
+          "price": 19.12,
+          "prev_close": 19.3,
+          "pct_change": -0.93,
           "market_cap": 2803140608,
-          "dividend_yield": 4.1,
+          "dividend_yield": 4.18,
           "fifty_two_week_high": 23.03,
           "fifty_two_week_low": 17.96,
           "next_earnings": "2027-02-09"
@@ -11997,11 +11997,11 @@
         "CURB": {
           "name": "Curbline Properties",
           "ticker": "CURB",
-          "price": 29.02,
-          "prev_close": 29.53,
-          "pct_change": -1.73,
+          "price": 28.57,
+          "prev_close": 29.02,
+          "pct_change": -1.55,
           "market_cap": 3469089024,
-          "dividend_yield": 2.34,
+          "dividend_yield": 2.38,
           "fifty_two_week_high": 32.15,
           "fifty_two_week_low": 22.84,
           "next_earnings": "2027-02-08"
@@ -12009,11 +12009,11 @@
         "UE": {
           "name": "Urban Edge Properties",
           "ticker": "UE",
-          "price": 19.87,
-          "prev_close": 20.3,
-          "pct_change": -2.12,
+          "price": 19.64,
+          "prev_close": 19.87,
+          "pct_change": -1.16,
           "market_cap": 2704068096,
-          "dividend_yield": 4.23,
+          "dividend_yield": 4.28,
           "fifty_two_week_high": 24.11,
           "fifty_two_week_low": 18.495,
           "next_earnings": "2027-02-17"
@@ -12021,11 +12021,11 @@
         "IVT": {
           "name": "InvenTrust Properties",
           "ticker": "IVT",
-          "price": 30.11,
-          "prev_close": 30.54,
-          "pct_change": -1.41,
+          "price": 29.62,
+          "prev_close": 30.11,
+          "pct_change": -1.63,
           "market_cap": 2309721344,
-          "dividend_yield": 3.32,
+          "dividend_yield": 3.38,
           "fifty_two_week_high": 37.22,
           "fifty_two_week_low": 27.75,
           "next_earnings": "2027-02-09"
@@ -12033,11 +12033,11 @@
         "XHR": {
           "name": "Xenia Hotels & Resorts",
           "ticker": "XHR",
-          "price": 20.19,
-          "prev_close": 20.35,
-          "pct_change": -0.79,
+          "price": 19.75,
+          "prev_close": 20.05,
+          "pct_change": -1.5,
           "market_cap": 1954676608,
-          "dividend_yield": 2.77,
+          "dividend_yield": 2.84,
           "fifty_two_week_high": 22.71,
           "fifty_two_week_low": 13.915,
           "next_earnings": "2027-02-23"
@@ -12045,11 +12045,11 @@
         "HST": {
           "name": "Host Hotels & Resorts",
           "ticker": "HST",
-          "price": 24.17,
-          "prev_close": 24.45,
-          "pct_change": -1.15,
+          "price": 23.48,
+          "prev_close": 23.77,
+          "pct_change": -1.22,
           "market_cap": 16308122624,
-          "dividend_yield": 3.31,
+          "dividend_yield": 3.41,
           "fifty_two_week_high": 26.21,
           "fifty_two_week_low": 17.63,
           "next_earnings": "2027-02-10"
@@ -12057,11 +12057,11 @@
         "RHP": {
           "name": "Ryman Hospitality Properties",
           "ticker": "RHP",
-          "price": 130.88,
-          "prev_close": 131.78,
-          "pct_change": -0.68,
+          "price": 127.87,
+          "prev_close": 129.63,
+          "pct_change": -1.36,
           "market_cap": 8821727232,
-          "dividend_yield": 3.82,
+          "dividend_yield": 3.91,
           "fifty_two_week_high": 142.66,
           "fifty_two_week_low": 89.6,
           "next_earnings": "2027-02-22"
@@ -12069,11 +12069,11 @@
         "APLE": {
           "name": "Apple Hospitality REIT",
           "ticker": "APLE",
-          "price": 18.84,
-          "prev_close": 18.95,
-          "pct_change": -0.58,
+          "price": 18.47,
+          "prev_close": 18.76,
+          "pct_change": -1.55,
           "market_cap": 4360815104,
-          "dividend_yield": 5.1,
+          "dividend_yield": 5.2,
           "fifty_two_week_high": 20.555,
           "fifty_two_week_low": 11.355,
           "next_earnings": "2027-02-22"
@@ -12081,11 +12081,11 @@
         "PK": {
           "name": "Park Hotels & Resorts",
           "ticker": "PK",
-          "price": 16.61,
-          "prev_close": 16.73,
-          "pct_change": -0.72,
+          "price": 16.1,
+          "prev_close": 16.36,
+          "pct_change": -1.59,
           "market_cap": 3253522432,
-          "dividend_yield": 6.02,
+          "dividend_yield": 6.21,
           "fifty_two_week_high": 17.52,
           "fifty_two_week_low": 10.14,
           "next_earnings": "2027-02-24"
@@ -12093,11 +12093,11 @@
         "DRH": {
           "name": "DiamondRock Hospitality",
           "ticker": "DRH",
-          "price": 14.16,
-          "prev_close": 14.29,
-          "pct_change": -0.91,
+          "price": 13.88,
+          "prev_close": 14.0,
+          "pct_change": -0.86,
           "market_cap": 2850120704,
-          "dividend_yield": 4.52,
+          "dividend_yield": 4.61,
           "fifty_two_week_high": 15.17,
           "fifty_two_week_low": 8.9,
           "next_earnings": "2027-02-24"
@@ -12105,11 +12105,11 @@
         "SHO": {
           "name": "Sunstone Hotel Investors",
           "ticker": "SHO",
-          "price": 12.26,
-          "prev_close": 12.45,
-          "pct_change": -1.53,
+          "price": 12.07,
+          "prev_close": 12.17,
+          "pct_change": -0.82,
           "market_cap": 2131260928,
-          "dividend_yield": 2.94,
+          "dividend_yield": 2.98,
           "fifty_two_week_high": 13.74,
           "fifty_two_week_low": 8.69,
           "next_earnings": "2027-02-25"
@@ -12117,9 +12117,9 @@
         "PEB": {
           "name": "Pebblebrook Hotel Trust",
           "ticker": "PEB",
-          "price": 20.39,
-          "prev_close": 20.52,
-          "pct_change": -0.63,
+          "price": 20.05,
+          "prev_close": 20.38,
+          "pct_change": -1.62,
           "market_cap": 2239466240,
           "dividend_yield": 20.0,
           "fifty_two_week_high": 22.6,
@@ -12129,11 +12129,11 @@
         "RLJ": {
           "name": "RLJ Lodging Trust",
           "ticker": "RLJ",
-          "price": 11.89,
-          "prev_close": 12.01,
-          "pct_change": -1.0,
+          "price": 11.59,
+          "prev_close": 11.74,
+          "pct_change": -1.28,
           "market_cap": 1774517120,
-          "dividend_yield": 5.05,
+          "dividend_yield": 5.18,
           "fifty_two_week_high": 13.4,
           "fifty_two_week_low": 7.15,
           "next_earnings": "2027-02-25"
@@ -12141,11 +12141,11 @@
         "INN": {
           "name": "Summit Hotel Properties",
           "ticker": "INN",
-          "price": 6.99,
-          "prev_close": 7.04,
-          "pct_change": -0.71,
+          "price": 6.83,
+          "prev_close": 6.99,
+          "pct_change": -2.29,
           "market_cap": 1014722368,
-          "dividend_yield": 4.58,
+          "dividend_yield": 4.69,
           "fifty_two_week_high": 7.53,
           "fifty_two_week_low": 3.98,
           "next_earnings": "2027-02-25"
@@ -12153,11 +12153,11 @@
         "CLDT": {
           "name": "Chatham Lodging Trust",
           "ticker": "CLDT",
-          "price": 12.85,
-          "prev_close": 13.07,
-          "pct_change": -1.68,
+          "price": 12.52,
+          "prev_close": 12.75,
+          "pct_change": -1.8,
           "market_cap": 620209600,
-          "dividend_yield": 3.11,
+          "dividend_yield": 3.19,
           "fifty_two_week_high": 16.61,
           "fifty_two_week_low": 6.69,
           "next_earnings": "2027-02-24"
@@ -12165,11 +12165,11 @@
         "EPRT": {
           "name": "Essential Properties Realty Trust",
           "ticker": "EPRT",
-          "price": 28.54,
-          "prev_close": 28.92,
-          "pct_change": -1.31,
+          "price": 27.79,
+          "prev_close": 28.21,
+          "pct_change": -1.49,
           "market_cap": 6137369088,
-          "dividend_yield": 4.63,
+          "dividend_yield": 4.75,
           "fifty_two_week_high": 34.73,
           "fifty_two_week_low": 24.62,
           "next_earnings": "2027-02-10"
@@ -12177,11 +12177,11 @@
         "O": {
           "name": "Realty Income",
           "ticker": "O",
-          "price": 58.91,
-          "prev_close": 59.71,
-          "pct_change": -1.34,
+          "price": 57.68,
+          "prev_close": 58.64,
+          "pct_change": -1.63,
           "market_cap": 55008194560,
-          "dividend_yield": 5.59,
+          "dividend_yield": 5.71,
           "fifty_two_week_high": 67.94,
           "fifty_two_week_low": 53.15,
           "next_earnings": "2027-02-23"
@@ -12189,11 +12189,11 @@
         "NNN": {
           "name": "NNN REIT",
           "ticker": "NNN",
-          "price": 40.83,
-          "prev_close": 41.41,
+          "price": 40.26,
+          "prev_close": 40.83,
           "pct_change": -1.4,
           "market_cap": 7808423936,
-          "dividend_yield": 6.07,
+          "dividend_yield": 6.16,
           "fifty_two_week_high": 50.0,
           "fifty_two_week_low": 39.15,
           "next_earnings": "2027-02-11"
@@ -12201,11 +12201,11 @@
         "ADC": {
           "name": "Agree Realty",
           "ticker": "ADC",
-          "price": 72.7,
-          "prev_close": 73.89,
-          "pct_change": -1.61,
+          "price": 71.46,
+          "prev_close": 72.43,
+          "pct_change": -1.34,
           "market_cap": 9321860096,
-          "dividend_yield": 4.47,
+          "dividend_yield": 4.55,
           "fifty_two_week_high": 82.08,
           "fifty_two_week_low": 64.34,
           "next_earnings": "2027-02-09"
@@ -12213,11 +12213,11 @@
         "FCPT": {
           "name": "Four Corners Property Trust",
           "ticker": "FCPT",
-          "price": 22.56,
-          "prev_close": 22.93,
-          "pct_change": -1.61,
+          "price": 22.11,
+          "prev_close": 22.43,
+          "pct_change": -1.44,
           "market_cap": 2429247232,
-          "dividend_yield": 6.73,
+          "dividend_yield": 6.87,
           "fifty_two_week_high": 26.86,
           "fifty_two_week_low": 20.86,
           "next_earnings": "2027-02-10"
@@ -12225,11 +12225,11 @@
         "GTY": {
           "name": "Getty Realty",
           "ticker": "GTY",
-          "price": 27.86,
-          "prev_close": 28.39,
-          "pct_change": -1.87,
+          "price": 27.62,
+          "prev_close": 27.86,
+          "pct_change": -0.86,
           "market_cap": 1853956992,
-          "dividend_yield": 7.18,
+          "dividend_yield": 7.24,
           "fifty_two_week_high": 36.83,
           "fifty_two_week_low": 27.08,
           "next_earnings": "2027-02-10"
@@ -12237,11 +12237,11 @@
         "NTST": {
           "name": "NETSTREIT Corp",
           "ticker": "NTST",
-          "price": 18.93,
-          "prev_close": 19.34,
-          "pct_change": -2.12,
+          "price": 18.56,
+          "prev_close": 18.93,
+          "pct_change": -1.95,
           "market_cap": 2339220992,
-          "dividend_yield": 4.75,
+          "dividend_yield": 4.85,
           "fifty_two_week_high": 22.47,
           "fifty_two_week_low": 16.18,
           "next_earnings": "2027-02-09"
@@ -12249,23 +12249,23 @@
         "WPC": {
           "name": "W. P. Carey",
           "ticker": "WPC",
-          "price": 64.53,
-          "prev_close": 65.34,
-          "pct_change": -1.24,
+          "price": 62.21,
+          "prev_close": 63.57,
+          "pct_change": -2.14,
           "market_cap": 14315671552,
-          "dividend_yield": 5.95,
+          "dividend_yield": 6.17,
           "fifty_two_week_high": 77.22,
-          "fifty_two_week_low": 62.0401,
+          "fifty_two_week_low": 62.04,
           "next_earnings": "2027-02-09"
         },
         "VICI": {
           "name": "VICI Properties",
           "ticker": "VICI",
-          "price": 23.55,
-          "prev_close": 24.08,
-          "pct_change": -2.2,
+          "price": 23.23,
+          "prev_close": 23.55,
+          "pct_change": -1.36,
           "market_cap": 25578217472,
-          "dividend_yield": 7.81,
+          "dividend_yield": 7.92,
           "fifty_two_week_high": 30.485,
           "fifty_two_week_low": 22.425,
           "next_earnings": "2027-02-24"
@@ -12273,11 +12273,11 @@
         "GLPI": {
           "name": "Gaming and Leisure Properties",
           "ticker": "GLPI",
-          "price": 36.54,
-          "prev_close": 37.64,
-          "pct_change": -2.92,
+          "price": 36.38,
+          "prev_close": 36.54,
+          "pct_change": -0.44,
           "market_cap": 10892042240,
-          "dividend_yield": 8.98,
+          "dividend_yield": 9.02,
           "fifty_two_week_high": 49.95,
           "fifty_two_week_low": 35.905,
           "next_earnings": "2027-02-18"
@@ -12285,11 +12285,11 @@
         "SBAC": {
           "name": "SBA Communications",
           "ticker": "SBAC",
-          "price": 184.57,
-          "prev_close": 189.2,
-          "pct_change": -2.45,
+          "price": 183.42,
+          "prev_close": 184.57,
+          "pct_change": -0.62,
           "market_cap": 19154182144,
-          "dividend_yield": 2.71,
+          "dividend_yield": 2.73,
           "fifty_two_week_high": 224.46,
           "fifty_two_week_low": 156.6,
           "next_earnings": "2027-03-01"
@@ -12297,11 +12297,11 @@
         "AMT": {
           "name": "American Tower",
           "ticker": "AMT",
-          "price": 196.76,
-          "prev_close": 200.89,
-          "pct_change": -2.06,
+          "price": 195.84,
+          "prev_close": 196.76,
+          "pct_change": -0.47,
           "market_cap": 90823450624,
-          "dividend_yield": 3.64,
+          "dividend_yield": 3.66,
           "fifty_two_week_high": 205.38,
           "fifty_two_week_low": 160.06,
           "next_earnings": "2027-02-23"
@@ -12309,11 +12309,11 @@
         "CCI": {
           "name": "Crown Castle",
           "ticker": "CCI",
-          "price": 89.15,
-          "prev_close": 90.98,
-          "pct_change": -2.01,
+          "price": 88.85,
+          "prev_close": 89.15,
+          "pct_change": -0.34,
           "market_cap": 37804003328,
-          "dividend_yield": 4.77,
+          "dividend_yield": 4.78,
           "fifty_two_week_high": 95.07,
           "fifty_two_week_low": 65.32,
           "next_earnings": "2027-02-03"
@@ -12321,9 +12321,9 @@
         "UNIT": {
           "name": "Uniti Group",
           "ticker": "UNIT",
-          "price": 3.89,
-          "prev_close": 4.13,
-          "pct_change": -5.81,
+          "price": 3.9,
+          "prev_close": 3.89,
+          "pct_change": 0.26,
           "market_cap": 947024576,
           "dividend_yield": 0,
           "fifty_two_week_high": 12.938,
@@ -12333,11 +12333,11 @@
         "BXP": {
           "name": "BXP",
           "ticker": "BXP",
-          "price": 62.58,
-          "prev_close": 63.57,
-          "pct_change": -1.56,
+          "price": 60.77,
+          "prev_close": 61.88,
+          "pct_change": -1.79,
           "market_cap": 10977562624,
-          "dividend_yield": 4.47,
+          "dividend_yield": 4.61,
           "fifty_two_week_high": 74.94,
           "fifty_two_week_low": 49.72,
           "next_earnings": "2027-01-26"
@@ -12345,11 +12345,11 @@
         "BDN": {
           "name": "Brandywine Realty Trust",
           "ticker": "BDN",
-          "price": 2.97,
-          "prev_close": 3.07,
-          "pct_change": -3.26,
+          "price": 2.87,
+          "prev_close": 2.97,
+          "pct_change": -3.37,
           "market_cap": 489510592,
-          "dividend_yield": 10.77,
+          "dividend_yield": 11.15,
           "fifty_two_week_high": 3.35,
           "fifty_two_week_low": 2.47,
           "next_earnings": "2027-02-03"
@@ -12357,11 +12357,11 @@
         "CDP": {
           "name": "COPT Defense Properties",
           "ticker": "CDP",
-          "price": 31.21,
-          "prev_close": 31.8,
-          "pct_change": -1.86,
+          "price": 30.8,
+          "prev_close": 30.89,
+          "pct_change": -0.29,
           "market_cap": 3568265472,
-          "dividend_yield": 4.1,
+          "dividend_yield": 4.16,
           "fifty_two_week_high": 38.9,
           "fifty_two_week_low": 27.06,
           "next_earnings": "2027-02-04"
@@ -12369,11 +12369,11 @@
         "CUZ": {
           "name": "Cousins Properties",
           "ticker": "CUZ",
-          "price": 29.26,
-          "prev_close": 29.95,
-          "pct_change": -2.3,
+          "price": 29.24,
+          "prev_close": 29.26,
+          "pct_change": -0.07,
           "market_cap": 4813654016,
-          "dividend_yield": 4.37,
+          "dividend_yield": 4.38,
           "fifty_two_week_high": 32.95,
           "fifty_two_week_low": 21.03,
           "next_earnings": "2027-02-04"
@@ -12381,11 +12381,11 @@
         "DEA": {
           "name": "Easterly Government Properties",
           "ticker": "DEA",
-          "price": 20.65,
-          "prev_close": 21.08,
-          "pct_change": -2.04,
+          "price": 20.29,
+          "prev_close": 20.65,
+          "pct_change": -1.74,
           "market_cap": 994327872,
-          "dividend_yield": 8.72,
+          "dividend_yield": 8.87,
           "fifty_two_week_high": 25.96,
           "fifty_two_week_low": 20.25,
           "next_earnings": "2027-02-22"
@@ -12393,11 +12393,11 @@
         "ESRT": {
           "name": "Empire State Realty Trust",
           "ticker": "ESRT",
-          "price": 5.14,
-          "prev_close": 5.26,
-          "pct_change": -2.28,
+          "price": 5.08,
+          "prev_close": 5.14,
+          "pct_change": -1.17,
           "market_cap": 1475277440,
-          "dividend_yield": 2.72,
+          "dividend_yield": 2.76,
           "fifty_two_week_high": 6.91,
           "fifty_two_week_low": 3.93,
           "next_earnings": "2027-02-23"
@@ -12405,9 +12405,9 @@
         "FSP": {
           "name": "Franklin Street Properties Corp.",
           "ticker": "FSP",
-          "price": 0.31,
-          "prev_close": 0.33,
-          "pct_change": -6.06,
+          "price": 0.33,
+          "prev_close": 0.31,
+          "pct_change": 6.45,
           "market_cap": 34833520,
           "dividend_yield": 0,
           "fifty_two_week_high": 0.98,
@@ -12417,11 +12417,11 @@
         "HIW": {
           "name": "Highwoods Properties",
           "ticker": "HIW",
-          "price": 28.32,
-          "prev_close": 28.9,
-          "pct_change": -2.01,
+          "price": 27.91,
+          "prev_close": 28.32,
+          "pct_change": -1.45,
           "market_cap": 3135202048,
-          "dividend_yield": 7.06,
+          "dividend_yield": 7.17,
           "fifty_two_week_high": 35.44,
           "fifty_two_week_low": 20.45,
           "next_earnings": "2027-02-09"
@@ -12429,9 +12429,9 @@
         "HPP": {
           "name": "Hudson Pacific Properties",
           "ticker": "HPP",
-          "price": 7.48,
-          "prev_close": 7.82,
-          "pct_change": -4.35,
+          "price": 7.33,
+          "prev_close": 7.48,
+          "pct_change": -2.01,
           "market_cap": 397789856,
           "dividend_yield": 0,
           "fifty_two_week_high": 17.2,
@@ -12441,11 +12441,11 @@
         "KRC": {
           "name": "Kilroy Realty Corporation",
           "ticker": "KRC",
-          "price": 32.98,
-          "prev_close": 33.99,
-          "pct_change": -2.97,
+          "price": 32.33,
+          "prev_close": 32.44,
+          "pct_change": -0.34,
           "market_cap": 3796918016,
-          "dividend_yield": 6.55,
+          "dividend_yield": 6.68,
           "fifty_two_week_high": 40.85,
           "fifty_two_week_low": 27.36,
           "next_earnings": "2027-02-08"
@@ -12453,11 +12453,11 @@
         "ONL": {
           "name": "Orion Properties Inc.",
           "ticker": "ONL",
-          "price": 2.51,
-          "prev_close": 2.59,
-          "pct_change": -3.09,
+          "price": 2.45,
+          "prev_close": 2.49,
+          "pct_change": -1.61,
           "market_cap": 139759552,
-          "dividend_yield": 3.19,
+          "dividend_yield": 3.27,
           "fifty_two_week_high": 3.05,
           "fifty_two_week_low": 1.89,
           "next_earnings": "2027-03-04"
@@ -12465,9 +12465,9 @@
         "PDM": {
           "name": "Piedmont Realty Trust",
           "ticker": "PDM",
-          "price": 9.15,
-          "prev_close": 9.41,
-          "pct_change": -2.76,
+          "price": 9.0,
+          "prev_close": 9.15,
+          "pct_change": -1.64,
           "market_cap": 1114422016,
           "dividend_yield": 0,
           "fifty_two_week_high": 10.23,
@@ -12477,11 +12477,11 @@
         "SLG": {
           "name": "SL Green Realty Corp.",
           "ticker": "SLG",
-          "price": 51.24,
-          "prev_close": 52.47,
-          "pct_change": -2.34,
+          "price": 48.77,
+          "prev_close": 50.62,
+          "pct_change": -3.66,
           "market_cap": 3746435328,
-          "dividend_yield": 4.82,
+          "dividend_yield": 5.06,
           "fifty_two_week_high": 60.09,
           "fifty_two_week_low": 34.77,
           "next_earnings": "2027-01-27"
@@ -12601,159 +12601,109 @@
       ],
       "sector_performance": {
         "healthcare": {
-          "avg_change": -0.75,
+          "avg_change": -1.95,
           "best": {
-            "ticker": "STRW",
-            "pct": 2.52
+            "ticker": "OHI",
+            "pct": -0.92
           },
           "worst": {
-            "ticker": "CHCT",
-            "pct": -1.76
+            "ticker": "STRW",
+            "pct": -3.33
           },
           "count": 15
         },
         "housing": {
-          "avg_change": -1.23,
+          "avg_change": -0.98,
           "best": {
-            "ticker": "AIV",
-            "pct": 6.56
+            "ticker": "MRP",
+            "pct": 0.82
           },
           "worst": {
-            "ticker": "LEN",
-            "pct": -4.2
+            "ticker": "CSR",
+            "pct": -2.6
           },
           "count": 16
         },
         "industrial": {
-          "avg_change": -2.18,
+          "avg_change": -1.61,
           "best": {
-            "ticker": "FR",
-            "pct": -1.27
+            "ticker": "ILPT",
+            "pct": -0.66
           },
           "worst": {
-            "ticker": "ILPT",
-            "pct": -4.42
+            "ticker": "IIPR",
+            "pct": -3.25
           },
           "count": 10
         },
         "retail": {
-          "avg_change": -1.47,
+          "avg_change": -1.6,
           "best": {
-            "ticker": "CBL",
-            "pct": 0.67
+            "ticker": "AKR",
+            "pct": -0.93
           },
           "worst": {
-            "ticker": "AKR",
-            "pct": -2.94
+            "ticker": "CBL",
+            "pct": -3.39
           },
           "count": 14
         },
         "hospitality": {
-          "avg_change": -0.94,
+          "avg_change": -1.44,
           "best": {
-            "ticker": "APLE",
-            "pct": -0.58
+            "ticker": "SHO",
+            "pct": -0.82
           },
           "worst": {
-            "ticker": "CLDT",
-            "pct": -1.68
+            "ticker": "INN",
+            "pct": -2.29
           },
           "count": 11
         },
         "netlease": {
-          "avg_change": -1.76,
+          "avg_change": -1.4,
           "best": {
-            "ticker": "WPC",
-            "pct": -1.24
+            "ticker": "GLPI",
+            "pct": -0.44
           },
           "worst": {
-            "ticker": "GLPI",
-            "pct": -2.92
+            "ticker": "WPC",
+            "pct": -2.14
           },
           "count": 10
         },
         "tower": {
-          "avg_change": -3.08,
+          "avg_change": -0.29,
           "best": {
-            "ticker": "CCI",
-            "pct": -2.01
+            "ticker": "UNIT",
+            "pct": 0.26
           },
           "worst": {
-            "ticker": "UNIT",
-            "pct": -5.81
+            "ticker": "SBAC",
+            "pct": -0.62
           },
           "count": 4
         },
         "office": {
-          "avg_change": -2.84,
+          "avg_change": -0.98,
           "best": {
-            "ticker": "BXP",
-            "pct": -1.56
+            "ticker": "FSP",
+            "pct": 6.45
           },
           "worst": {
-            "ticker": "FSP",
-            "pct": -6.06
+            "ticker": "SLG",
+            "pct": -3.66
           },
           "count": 13
         }
       },
       "top_gainers": [
         {
-          "name": "Apartment Investment and Management",
-          "ticker": "AIV",
-          "price": 1.3,
-          "prev_close": 1.22,
-          "pct_change": 6.56,
-          "market_cap": 201380832,
-          "dividend_yield": 0,
-          "fifty_two_week_high": 6.04,
-          "fifty_two_week_low": 1.2,
-          "next_earnings": "2027-03-01"
-        },
-        {
-          "name": "Strawberry Fields REIT",
-          "ticker": "STRW",
-          "price": 12.61,
-          "prev_close": 12.3,
-          "pct_change": 2.52,
-          "market_cap": 692712384,
-          "dividend_yield": 5.39,
-          "fifty_two_week_high": 14.75,
-          "fifty_two_week_low": 11.278,
-          "next_earnings": "2027-02-18"
-        },
-        {
-          "name": "CBL Properties",
-          "ticker": "CBL",
-          "price": 46.35,
-          "prev_close": 46.04,
-          "pct_change": 0.67,
-          "market_cap": 1385528448,
-          "dividend_yield": 5.39,
-          "fifty_two_week_high": 60.4,
-          "fifty_two_week_low": 34.1,
-          "next_earnings": "2027-02-11"
-        },
-        {
-          "name": "Diversified Healthcare Trust",
-          "ticker": "DHC",
-          "price": 8.3,
-          "prev_close": 8.29,
-          "pct_change": 0.12,
-          "market_cap": 1954785024,
-          "dividend_yield": 30,
-          "fifty_two_week_high": 9.66,
-          "fifty_two_week_low": 4.83,
-          "next_earnings": "2027-02-22"
-        }
-      ],
-      "top_losers": [
-        {
           "name": "Franklin Street Properties Corp.",
           "ticker": "FSP",
-          "price": 0.31,
-          "prev_close": 0.33,
-          "pct_change": -6.06,
+          "price": 0.33,
+          "prev_close": 0.31,
+          "pct_change": 6.45,
           "market_cap": 34833520,
           "dividend_yield": 0,
           "fifty_two_week_high": 0.98,
@@ -12761,52 +12711,90 @@
           "next_earnings": "2027-02-10"
         },
         {
+          "name": "Millrose Properties",
+          "ticker": "MRP",
+          "price": 22.15,
+          "prev_close": 21.97,
+          "pct_change": 0.82,
+          "market_cap": 3677961472,
+          "dividend_yield": 14.45,
+          "fifty_two_week_high": 32.595,
+          "fifty_two_week_low": 21.07,
+          "next_earnings": "2027-02-25"
+        },
+        {
           "name": "Uniti Group",
           "ticker": "UNIT",
-          "price": 3.89,
-          "prev_close": 4.13,
-          "pct_change": -5.81,
+          "price": 3.9,
+          "prev_close": 3.89,
+          "pct_change": 0.26,
           "market_cap": 947024576,
           "dividend_yield": 0,
           "fifty_two_week_high": 12.938,
           "fifty_two_week_low": 3.46,
           "next_earnings": "2027-03-01"
+        }
+      ],
+      "top_losers": [
+        {
+          "name": "SL Green Realty Corp.",
+          "ticker": "SLG",
+          "price": 48.77,
+          "prev_close": 50.62,
+          "pct_change": -3.66,
+          "market_cap": 3746435328,
+          "dividend_yield": 5.06,
+          "fifty_two_week_high": 60.09,
+          "fifty_two_week_low": 34.77,
+          "next_earnings": "2027-01-27"
         },
         {
-          "name": "Industrial Logistics Properties Trust",
-          "ticker": "ILPT",
-          "price": 6.05,
-          "prev_close": 6.33,
-          "pct_change": -4.42,
-          "market_cap": 402566848,
-          "dividend_yield": 4.96,
-          "fifty_two_week_high": 9.43,
-          "fifty_two_week_low": 5.13,
-          "next_earnings": "2027-02-17"
+          "name": "CBL Properties",
+          "ticker": "CBL",
+          "price": 44.78,
+          "prev_close": 46.35,
+          "pct_change": -3.39,
+          "market_cap": 1385528448,
+          "dividend_yield": 5.58,
+          "fifty_two_week_high": 60.4,
+          "fifty_two_week_low": 34.1,
+          "next_earnings": "2027-02-11"
         },
         {
-          "name": "Hudson Pacific Properties",
-          "ticker": "HPP",
-          "price": 7.48,
-          "prev_close": 7.82,
-          "pct_change": -4.35,
-          "market_cap": 397789856,
-          "dividend_yield": 0,
-          "fifty_two_week_high": 17.2,
-          "fifty_two_week_low": 5.26,
-          "next_earnings": "2027-02-25"
+          "name": "Brandywine Realty Trust",
+          "ticker": "BDN",
+          "price": 2.87,
+          "prev_close": 2.97,
+          "pct_change": -3.37,
+          "market_cap": 489510592,
+          "dividend_yield": 11.15,
+          "fifty_two_week_high": 3.35,
+          "fifty_two_week_low": 2.47,
+          "next_earnings": "2027-02-03"
         },
         {
-          "name": "Lennar",
-          "ticker": "LEN",
-          "price": 60.63,
-          "prev_close": 63.29,
-          "pct_change": -4.2,
-          "market_cap": 14402481152,
-          "dividend_yield": 3.3,
-          "fifty_two_week_high": 124.16,
-          "fifty_two_week_low": 59.73,
-          "next_earnings": "2027-03-11"
+          "name": "Strawberry Fields REIT",
+          "ticker": "STRW",
+          "price": 12.19,
+          "prev_close": 12.61,
+          "pct_change": -3.33,
+          "market_cap": 692712384,
+          "dividend_yield": 5.58,
+          "fifty_two_week_high": 14.75,
+          "fifty_two_week_low": 11.278,
+          "next_earnings": "2027-02-18"
+        },
+        {
+          "name": "Innovative Industrial Properties",
+          "ticker": "IIPR",
+          "price": 40.77,
+          "prev_close": 42.14,
+          "pct_change": -3.25,
+          "market_cap": 1124064000,
+          "dividend_yield": 18.64,
+          "fifty_two_week_high": 65.38,
+          "fifty_two_week_low": 40.59,
+          "next_earnings": "2027-02-22"
         }
       ],
       "narrative": null,
